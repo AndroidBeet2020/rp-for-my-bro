@@ -27,7 +27,7 @@
     },
     {
       "type": "bitmap",
-      "file": "stormrise:gui/else/confirm/frame.png",
+      "file": "stormrise:gui/common/frame_r3.png",
       "ascent": 36,
       "height": 95,
       "chars": [
@@ -36,11 +36,20 @@
     },
     {
       "type": "bitmap",
-      "file": "stormrise:gui/else/confirm/header.png",
+      "file": "stormrise:gui/menu_header/else/confirm.png",
       "ascent": 17,
       "height": 21,
       "chars": [
         "\ue001"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stormrise:gui/slots/else/confirm.png",
+      "ascent": 13,
+      "height": 72,
+      "chars": [
+        "\ue004"
       ]
     },
     {

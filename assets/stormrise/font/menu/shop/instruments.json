@@ -27,9 +27,9 @@
     },
     {
       "type": "bitmap",
-      "file": "stormrise:gui/common/frame_r6.png",
+      "file": "stormrise:gui/common/frame_r3.png",
       "ascent": 36,
-      "height": 149,
+      "height": 95,
       "chars": [
         "\ue000"
       ]
@@ -38,7 +38,7 @@
       "type": "bitmap",
       "file": "stormrise:gui/slots/shop/instruments.png",
       "ascent": 13,
-      "height": 126,
+      "height": 72,
       "chars": [
         "\ue001"
       ]

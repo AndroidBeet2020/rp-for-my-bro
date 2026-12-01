@@ -1,0 +1,1 @@
+{"model":{"type":"minecraft:select","block_state_property":"honey_level","cases":[{"model":{"type":"minecraft:model","model":"stormduels:pop/m/block_beehive_honey"},"when":"5"}],"fallback":{"type":"minecraft:model","model":"stormduels:pop/m/block_beehive_empty"},"property":"minecraft:block_state"}}

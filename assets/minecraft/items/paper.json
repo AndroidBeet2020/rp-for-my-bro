@@ -1,0 +1,419 @@
+{
+ "model": {
+  "type": "minecraft:range_dispatch",
+  "property": "minecraft:custom_model_data",
+  "index": 0,
+  "fallback": {
+   "type": "minecraft:model",
+   "model": "minecraft:item/paper"
+  },
+  "entries": [
+   {
+    "threshold": 19000,
+    "model": {
+     "type": "minecraft:model",
+     "model": "stormwinter:item/blank"
+    }
+   },
+   {
+    "threshold": 19001,
+    "model": {
+     "type": "minecraft:model",
+     "model": "stormwinter:item/snowflake"
+    }
+   },
+   {
+    "threshold": 19002,
+    "model": {
+     "type": "minecraft:model",
+     "model": "stormwinter:item/snow_pile"
+    }
+   },
+   {
+    "threshold": 19003,
+    "model": {
+     "type": "minecraft:model",
+     "model": "minecraft:item/paper"
+    }
+   },
+   {
+    "threshold": 19010,
+    "model": {
+     "type": "minecraft:model",
+     "model": "stormwinter:item/box_locked"
+    }
+   },
+   {
+    "threshold": 19011,
+    "model": {
+     "type": "minecraft:model",
+     "model": "stormwinter:item/box_tomorrow"
+    }
+   },
+   {
+    "threshold": 19012,
+    "model": {
+     "type": "minecraft:model",
+     "model": "stormwinter:item/box_ready"
+    }
+   },
+   {
+    "threshold": 19013,
+    "model": {
+     "type": "minecraft:model",
+     "model": "stormwinter:item/box_claimed"
+    }
+   },
+   {
+    "threshold": 19014,
+    "model": {
+     "type": "minecraft:model",
+     "model": "stormwinter:item/box_missed"
+    }
+   },
+   {
+    "threshold": 19015,
+    "model": {
+     "type": "minecraft:model",
+     "model": "stormwinter:item/box_big"
+    }
+   },
+   {
+    "threshold": 19016,
+    "model": {
+     "type": "minecraft:model",
+     "model": "minecraft:item/paper"
+    }
+   },
+   {
+    "threshold": 19020,
+    "model": {
+     "type": "minecraft:model",
+     "model": "stormwinter:item/btn_back"
+    }
+   },
+   {
+    "threshold": 19021,
+    "model": {
+     "type": "minecraft:model",
+     "model": "stormwinter:item/btn_prev"
+    }
+   },
+   {
+    "threshold": 19022,
+    "model": {
+     "type": "minecraft:model",
+     "model": "stormwinter:item/btn_next"
+    }
+   },
+   {
+    "threshold": 19023,
+    "model": {
+     "type": "minecraft:model",
+     "model": "stormwinter:item/btn_close"
+    }
+   },
+   {
+    "threshold": 19024,
+    "model": {
+     "type": "minecraft:model",
+     "model": "stormwinter:item/btn_info"
+    }
+   },
+   {
+    "threshold": 19025,
+    "model": {
+     "type": "minecraft:model",
+     "model": "stormwinter:item/btn_claim"
+    }
+   },
+   {
+    "threshold": 19026,
+    "model": {
+     "type": "minecraft:model",
+     "model": "stormwinter:item/btn_star"
+    }
+   },
+   {
+    "threshold": 19027,
+    "model": {
+     "type": "minecraft:model",
+     "model": "stormwinter:item/btn_quests"
+    }
+   },
+   {
+    "threshold": 19028,
+    "model": {
+     "type": "minecraft:model",
+     "model": "stormwinter:item/btn_shop"
+    }
+   },
+   {
+    "threshold": 19029,
+    "model": {
+     "type": "minecraft:model",
+     "model": "stormwinter:item/btn_calendar"
+    }
+   },
+   {
+    "threshold": 19030,
+    "model": {
+     "type": "minecraft:model",
+     "model": "stormwinter:item/btn_stash"
+    }
+   },
+   {
+    "threshold": 19031,
+    "model": {
+     "type": "minecraft:model",
+     "model": "stormwinter:item/btn_newyear"
+    }
+   },
+   {
+    "threshold": 19032,
+    "model": {
+     "type": "minecraft:model",
+     "model": "stormwinter:item/btn_season"
+    }
+   },
+   {
+    "threshold": 19033,
+    "model": {
+     "type": "minecraft:model",
+     "model": "stormwinter:item/btn_boss"
+    }
+   },
+   {
+    "threshold": 19034,
+    "model": {
+     "type": "minecraft:model",
+     "model": "minecraft:item/paper"
+    }
+   },
+   {
+    "threshold": 19040,
+    "model": {
+     "type": "minecraft:model",
+     "model": "stormwinter:item/cell_empty"
+    }
+   },
+   {
+    "threshold": 19041,
+    "model": {
+     "type": "minecraft:model",
+     "model": "stormwinter:item/cell_current"
+    }
+   },
+   {
+    "threshold": 19042,
+    "model": {
+     "type": "minecraft:model",
+     "model": "stormwinter:item/cell_done"
+    }
+   },
+   {
+    "threshold": 19043,
+    "model": {
+     "type": "minecraft:model",
+     "model": "minecraft:item/paper"
+    }
+   },
+   {
+    "threshold": 19044,
+    "model": {
+     "type": "minecraft:model",
+     "model": "stormwinter:item/quest_done"
+    }
+   },
+   {
+    "threshold": 19045,
+    "model": {
+     "type": "minecraft:model",
+     "model": "minecraft:item/paper"
+    }
+   },
+   {
+    "threshold": 19046,
+    "model": {
+     "type": "minecraft:model",
+     "model": "stormwinter:item/quest_lock"
+    }
+   },
+   {
+    "threshold": 19047,
+    "model": {
+     "type": "minecraft:model",
+     "model": "stormwinter:item/claimed"
+    }
+   },
+   {
+    "threshold": 19048,
+    "model": {
+     "type": "minecraft:model",
+     "model": "stormwinter:item/clock"
+    }
+   },
+   {
+    "threshold": 19049,
+    "model": {
+     "type": "minecraft:model",
+     "model": "minecraft:item/paper"
+    }
+   },
+   {
+    "threshold": 19050,
+    "model": {
+     "type": "minecraft:model",
+     "model": "stormwinter:item/adv_ready"
+    }
+   },
+   {
+    "threshold": 19051,
+    "model": {
+     "type": "minecraft:model",
+     "model": "stormwinter:item/adv_tomorrow"
+    }
+   },
+   {
+    "threshold": 19052,
+    "model": {
+     "type": "minecraft:model",
+     "model": "stormwinter:item/adv_missed"
+    }
+   },
+   {
+    "threshold": 19053,
+    "model": {
+     "type": "minecraft:model",
+     "model": "stormwinter:item/adv_open_red"
+    }
+   },
+   {
+    "threshold": 19054,
+    "model": {
+     "type": "minecraft:model",
+     "model": "stormwinter:item/adv_open_green"
+    }
+   },
+   {
+    "threshold": 19055,
+    "model": {
+     "type": "minecraft:model",
+     "model": "stormwinter:item/adv_open_blue"
+    }
+   },
+   {
+    "threshold": 19056,
+    "model": {
+     "type": "minecraft:model",
+     "model": "stormwinter:item/adv_open_gold"
+    }
+   },
+   {
+    "threshold": 19057,
+    "model": {
+     "type": "minecraft:model",
+     "model": "stormwinter:item/menu_shard"
+    }
+   },
+   {
+    "threshold": 19058,
+    "model": {
+     "type": "minecraft:model",
+     "model": "minecraft:item/paper"
+    }
+   },
+   {
+    "threshold": 19100,
+    "model": {
+     "type": "minecraft:model",
+     "model": "stormwinter:item/nutcracker"
+    }
+   },
+   {
+    "threshold": 19101,
+    "model": {
+     "type": "minecraft:model",
+     "model": "stormwinter:item/gift"
+    }
+   },
+   {
+    "threshold": 19102,
+    "model": {
+     "type": "minecraft:model",
+     "model": "stormwinter:item/gift_rare"
+    }
+   },
+   {
+    "threshold": 19103,
+    "model": {
+     "type": "minecraft:model",
+     "model": "stormwinter:item/gift_legendary"
+    }
+   },
+   {
+    "threshold": 19104,
+    "model": {
+     "type": "minecraft:model",
+     "model": "minecraft:item/paper"
+    }
+   },
+   {
+    "threshold": 19110,
+    "model": {
+     "type": "minecraft:model",
+     "model": "winter_friend:red_nutcracker/part_0"
+    }
+   },
+   {
+    "threshold": 19111,
+    "model": {
+     "type": "minecraft:model",
+     "model": "winter_friend:red_nutcracker/part_1"
+    }
+   },
+   {
+    "threshold": 19112,
+    "model": {
+     "type": "minecraft:model",
+     "model": "winter_friend:red_nutcracker/part_2"
+    }
+   },
+   {
+    "threshold": 19113,
+    "model": {
+     "type": "minecraft:model",
+     "model": "winter_friend:red_nutcracker/part_3"
+    }
+   },
+   {
+    "threshold": 19114,
+    "model": {
+     "type": "minecraft:model",
+     "model": "winter_friend:red_nutcracker/part_4"
+    }
+   },
+   {
+    "threshold": 19115,
+    "model": {
+     "type": "minecraft:model",
+     "model": "minecraft:item/paper"
+    }
+   },
+   {
+    "threshold": 19200,
+    "model": {
+     "type": "minecraft:model",
+     "model": "stormrise:item/menu_close"
+    }
+   },
+   {
+    "threshold": 19201,
+    "model": {
+     "type": "minecraft:model",
+     "model": "minecraft:item/paper"
+    }
+   }
+  ]
+ }
+}

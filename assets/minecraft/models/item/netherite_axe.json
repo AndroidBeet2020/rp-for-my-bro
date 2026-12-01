@@ -1,0 +1,20 @@
+{
+ "parent": "item/generated",
+ "textures": {
+  "layer0": "item/netherite_axe"
+ },
+ "overrides": [
+  {
+   "predicate": {
+    "custom_model_data": 1000
+   },
+   "model": "item/mace"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7102
+   },
+   "model": "stormwinter:item/season/axe"
+  }
+ ]
+}

@@ -27,20 +27,29 @@
     },
     {
       "type": "bitmap",
-      "file": "stormrise:gui/slots/shop/premium_kits.png",
-      "ascent": 13,
-      "height": 108,
+      "file": "stormrise:gui/common/frame_r5.png",
+      "ascent": 36,
+      "height": 131,
       "chars": [
         "\ue000"
       ]
     },
     {
       "type": "bitmap",
-      "file": "icons:gui/headers/kits.png",
-      "ascent": 84,
-      "height": 88,
+      "file": "stormrise:gui/slots/shop/premium_kits.png",
+      "ascent": 13,
+      "height": 108,
       "chars": [
         "\ue001"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stormrise:gui/menu_header/shop/premium_kits.png",
+      "ascent": 17,
+      "height": 21,
+      "chars": [
+        "\ue002"
       ]
     }
   ]

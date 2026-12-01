@@ -27,11 +27,20 @@
     },
     {
       "type": "bitmap",
+      "file": "stormrise:gui/slots/donate/main.png",
+      "ascent": 13,
+      "height": 108,
+      "chars": [
+        "\ue000"
+      ]
+    },
+    {
+      "type": "bitmap",
       "file": "icons:gui/headers/donate.png",
       "ascent": 84,
       "height": 88,
       "chars": [
-        "\ue000"
+        "\ue001"
       ]
     }
   ]

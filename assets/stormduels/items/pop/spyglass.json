@@ -1,0 +1,1 @@
+{"model":{"type":"minecraft:select","cases":[{"model":{"type":"minecraft:model","model":"stormduels:pop/m/item_spyglass"},"when":["gui","ground","fixed"]}],"fallback":{"type":"minecraft:model","model":"stormduels:pop/m/item_spyglass_in_hand"},"property":"minecraft:display_context"}}

@@ -1,0 +1,27 @@
+{
+ "model": {
+  "type": "minecraft:range_dispatch",
+  "property": "minecraft:custom_model_data",
+  "index": 0,
+  "fallback": {
+   "type": "minecraft:model",
+   "model": "minecraft:item/prismarine_crystals"
+  },
+  "entries": [
+   {
+    "threshold": 19101,
+    "model": {
+     "type": "minecraft:model",
+     "model": "stormwinter:item/frost_shard"
+    }
+   },
+   {
+    "threshold": 19102,
+    "model": {
+     "type": "minecraft:model",
+     "model": "minecraft:item/prismarine_crystals"
+    }
+   }
+  ]
+ }
+}

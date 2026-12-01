@@ -1,0 +1,4927 @@
+{
+ "providers": [
+  {
+   "type": "bitmap",
+   "file": "icons:gui/stormrise_shop.png",
+   "height": 131,
+   "ascent": 37,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:donate/intern.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "space",
+   "advances": {
+    "": -1,
+    "": -2,
+    "": -3,
+    "": -4,
+    "": -5,
+    "": -6,
+    "": -7,
+    "": -8,
+    "": -48,
+    "": -217,
+    "": 39,
+    "": 4
+   }
+  },
+  {
+   "type": "ttf",
+   "file": "minecraft:negative_spaces.ttf",
+   "shift": [
+    0.0,
+    0.0
+   ],
+   "size": 10.0,
+   "oversample": 1.0
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:board/avat.png",
+   "ascent": 50,
+   "height": 92,
+   "chars": [
+    "Ê"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:chat/175.png",
+   "ascent": 8,
+   "height": 9,
+   "chars": [
+    "ഫ"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:chat/186.png",
+   "ascent": 8,
+   "height": 9,
+   "chars": [
+    "ബ"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:chat/196.png",
+   "ascent": 8,
+   "height": 9,
+   "chars": [
+    "ഭ"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:chat/error.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    "ᶀ"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:chat/success.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    "ᶁ"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:chat/b.png",
+   "ascent": 9,
+   "height": 9,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:board/tab.png",
+   "ascent": 62,
+   "height": 100,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:chat/il.png",
+   "ascent": 8,
+   "height": 9,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:chat/l.png",
+   "ascent": 9,
+   "height": 9,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:chat/g.png",
+   "ascent": 9,
+   "height": 9,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:board/tab1.png",
+   "ascent": 56,
+   "height": 56,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:board/tab2.png",
+   "ascent": 65,
+   "height": 77,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:gui/kits.png",
+   "ascent": 84,
+   "height": 88,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:gui/up1.png",
+   "ascent": -4,
+   "height": 18,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:gui/up2.png",
+   "ascent": -4,
+   "height": 36,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:gui/up3.png",
+   "ascent": -4,
+   "height": 54,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:gui/up4.png",
+   "ascent": -4,
+   "height": 72,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:gui/up5.png",
+   "ascent": -4,
+   "height": 90,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:gui/up6.png",
+   "ascent": -4,
+   "height": 108,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:gui/down.png",
+   "ascent": -22,
+   "height": 97,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:gui/down.png",
+   "ascent": -40,
+   "height": 97,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:gui/down.png",
+   "ascent": -58,
+   "height": 97,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:gui/down.png",
+   "ascent": -76,
+   "height": 97,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:gui/down.png",
+   "ascent": -94,
+   "height": 97,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:gui/down.png",
+   "ascent": -112,
+   "height": 97,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:stick/up.png",
+   "ascent": 8,
+   "height": 10,
+   "chars": [
+    "ြ"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:stick/down.png",
+   "ascent": 8,
+   "height": 10,
+   "chars": [
+    "ွ"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:stick/mid.png",
+   "ascent": 8,
+   "height": 10,
+   "chars": [
+    "ှ"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:donate/admin.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:donate/curator.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:donate/npc.png",
+   "ascent": 9,
+   "height": 9,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:donate/star.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:donate/queen.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:donate/knight.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:donate/luxe.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:donate/pulsar.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:donate/storm.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:donate/helper.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:donate/j_moder.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:donate/moder.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:donate/media.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:donate/media_plus.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:donate/sirius.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:donate/zkurator.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:donate/mladmin.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:donate/youtube.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:donate/tiktoker.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:donate/developer.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:donate/tiktok_p.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:donate/youtube_p.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:donate/overlord.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:donate/owner.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:donate/sponsor.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:voice/g_lamp.png",
+   "ascent": 9,
+   "height": 9,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:voice/r_lamp.png",
+   "ascent": 9,
+   "height": 9,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:donate/d_admin.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:donate/halloween.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:donate/phantom.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:donate/media_admin.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:stick/up1.png",
+   "ascent": 8,
+   "height": 10,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:stick/mid1.png",
+   "ascent": 8,
+   "height": 10,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:stick/down1.png",
+   "ascent": 8,
+   "height": 10,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:voice/cross.png",
+   "ascent": 9,
+   "height": 9,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:voice/g.png",
+   "ascent": 9,
+   "height": 9,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:voice/into.png",
+   "ascent": 9,
+   "height": 9,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:voice/l.png",
+   "ascent": 9,
+   "height": 9,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:voice/mark.png",
+   "ascent": 9,
+   "height": 9,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:chat/casino.png",
+   "ascent": 12,
+   "height": 34,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:chat/case.png",
+   "ascent": 12,
+   "height": 34,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:chat/bell.png",
+   "ascent": 12,
+   "height": 34,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:chat/sword.png",
+   "ascent": 12,
+   "height": 34,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:chat/auc_r.png",
+   "ascent": 12,
+   "height": 34,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:chat/vk.png",
+   "ascent": 12,
+   "height": 34,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:chat/tg.png",
+   "ascent": 12,
+   "height": 34,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:chat/shield.png",
+   "ascent": 12,
+   "height": 34,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:chat/auc_m.png",
+   "ascent": 12,
+   "height": 34,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:chat/present.png",
+   "ascent": 12,
+   "height": 34,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:chat/ds.png",
+   "ascent": 12,
+   "height": 34,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:chat/pool.png",
+   "ascent": 12,
+   "height": 34,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:chat/site.png",
+   "ascent": 12,
+   "height": 34,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:chat/quest.png",
+   "ascent": 12,
+   "height": 34,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:tier/ht1.png",
+   "ascent": 8,
+   "height": 9,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:tier/ht2.png",
+   "ascent": 8,
+   "height": 9,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:tier/ht3.png",
+   "ascent": 8,
+   "height": 9,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:tier/ht4.png",
+   "ascent": 8,
+   "height": 9,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:tier/ht5.png",
+   "ascent": 8,
+   "height": 9,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:tier/lt1.png",
+   "ascent": 8,
+   "height": 9,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:tier/lt2.png",
+   "ascent": 8,
+   "height": 9,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:tier/lt3.png",
+   "ascent": 8,
+   "height": 9,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:tier/lt4.png",
+   "ascent": 8,
+   "height": 9,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:tier/lt5.png",
+   "ascent": 8,
+   "height": 9,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:donate/summer.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:donate/sakura.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:donate/winter.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:gui/headers/aucdonate.png",
+   "ascent": 84,
+   "height": 88,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:gui/headers/aucvalut.png",
+   "ascent": 84,
+   "height": 88,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:gui/headers/balls.png",
+   "ascent": 84,
+   "height": 88,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:gui/headers/ballsseason.png",
+   "ascent": 84,
+   "height": 88,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:gui/headers/box.png",
+   "ascent": 84,
+   "height": 88,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:gui/headers/cases.png",
+   "ascent": 84,
+   "height": 88,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:gui/headers/cases2.png",
+   "ascent": 84,
+   "height": 88,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:gui/headers/casino.png",
+   "ascent": 84,
+   "height": 88,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:gui/headers/clans.png",
+   "ascent": 84,
+   "height": 88,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:gui/headers/donate.png",
+   "ascent": 84,
+   "height": 88,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:gui/headers/farmer.png",
+   "ascent": 84,
+   "height": 88,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:gui/headers/free.png",
+   "ascent": 84,
+   "height": 88,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:gui/headers/furnance.png",
+   "ascent": 84,
+   "height": 88,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:gui/headers/gunsmith.png",
+   "ascent": 84,
+   "height": 88,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:gui/headers/help.png",
+   "ascent": 84,
+   "height": 88,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:gui/headers/kits.png",
+   "ascent": 84,
+   "height": 88,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:gui/headers/kp1.png",
+   "ascent": 84,
+   "height": 88,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:gui/headers/kp2.png",
+   "ascent": 84,
+   "height": 88,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:gui/headers/kpshop.png",
+   "ascent": 84,
+   "height": 88,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:gui/headers/lavka.png",
+   "ascent": 84,
+   "height": 88,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:gui/headers/leave.png",
+   "ascent": 84,
+   "height": 88,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:gui/headers/media.png",
+   "ascent": 84,
+   "height": 88,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:gui/headers/menu.png",
+   "ascent": 84,
+   "height": 88,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:gui/headers/mine.png",
+   "ascent": 84,
+   "height": 88,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:gui/headers/miner.png",
+   "ascent": 84,
+   "height": 88,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:gui/headers/panel.png",
+   "ascent": 84,
+   "height": 88,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:gui/headers/potions.png",
+   "ascent": 84,
+   "height": 88,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:gui/headers/privilege.png",
+   "ascent": 84,
+   "height": 88,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:gui/headers/pvp.png",
+   "ascent": 84,
+   "height": 88,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:gui/headers/rtp.png",
+   "ascent": 84,
+   "height": 88,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:gui/headers/salary.png",
+   "ascent": 84,
+   "height": 88,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:gui/headers/seller.png",
+   "ascent": 84,
+   "height": 88,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:gui/headers/shar.png",
+   "ascent": 84,
+   "height": 88,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:gui/headers/shop.png",
+   "ascent": 84,
+   "height": 88,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:gui/headers/shopdonate.png",
+   "ascent": 84,
+   "height": 88,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:gui/headers/shopmoney.png",
+   "ascent": 84,
+   "height": 88,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:gui/headers/shoprubles.png",
+   "ascent": 84,
+   "height": 88,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:gui/headers/spawner.png",
+   "ascent": 84,
+   "height": 88,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:gui/headers/staff.png",
+   "ascent": 84,
+   "height": 88,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:gui/headers/subscribe.png",
+   "ascent": 84,
+   "height": 88,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:gui/headers/timedonate.png",
+   "ascent": 84,
+   "height": 88,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:gui/headers/title.png",
+   "ascent": 84,
+   "height": 88,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:gui/headers/trader.png",
+   "ascent": 84,
+   "height": 88,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:gui/headers/trader1.png",
+   "ascent": 84,
+   "height": 88,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:gui/headers/trader2.png",
+   "ascent": 84,
+   "height": 88,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:gui/headers/unical.png",
+   "ascent": 84,
+   "height": 88,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:logo/escape.png",
+   "ascent": 3,
+   "height": 47,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:leader/1.png",
+   "ascent": 8,
+   "height": 9,
+   "chars": [
+    "က"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:leader/2.png",
+   "ascent": 8,
+   "height": 9,
+   "chars": [
+    "ခ"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:leader/3.png",
+   "ascent": 8,
+   "height": 9,
+   "chars": [
+    "ဂ"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:leader/4.png",
+   "ascent": 8,
+   "height": 9,
+   "chars": [
+    "ဃ"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:leader/5.png",
+   "ascent": 8,
+   "height": 9,
+   "chars": [
+    "င"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:leader/6.png",
+   "ascent": 8,
+   "height": 9,
+   "chars": [
+    "စ"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:leader/7.png",
+   "ascent": 8,
+   "height": 9,
+   "chars": [
+    "ဆ"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:leader/8.png",
+   "ascent": 8,
+   "height": 9,
+   "chars": [
+    "ဇ"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:leader/9.png",
+   "ascent": 8,
+   "height": 9,
+   "chars": [
+    "ဈ"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:leader/10.png",
+   "ascent": 8,
+   "height": 9,
+   "chars": [
+    "ဉ"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:bossbar/region.png",
+   "ascent": 8,
+   "height": 9,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:donate/d_owner.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:logo/sidebar.png",
+   "height": 16,
+   "ascent": 10,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:logo/tab.png",
+   "height": 24,
+   "ascent": 15,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:font/icons/heart.png",
+   "height": 8,
+   "ascent": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:font/upgrader/bg.png",
+   "ascent": -4,
+   "height": 90,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:logo/chat.png",
+   "ascent": 7,
+   "height": 8,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/default.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/strannik.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/hranitel.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/iskatel.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/providets.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/arhont.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/astral.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/titan.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/gertsog.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/knyaz.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/imperator.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/sponsor.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/winter.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/dhelper.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/diablo.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/rabbit.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/helper.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/moder.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/kurator.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/mediacurator.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/media.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/yt.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/tt.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/admin.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/owner.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/admin_white.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/admin_gray.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/admin_yellow.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/admin_orange.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/admin_lime.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/admin_aqua.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/admin_blue.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/admin_pink.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/admin_red.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/admin_purple.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/admin_gold.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/admin_mint.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/arhont_white.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/arhont_gray.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/arhont_yellow.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/arhont_orange.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/arhont_lime.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/arhont_aqua.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/arhont_blue.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/arhont_pink.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/arhont_red.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/arhont_purple.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/arhont_gold.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/arhont_mint.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/astral_white.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/astral_gray.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/astral_yellow.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/astral_orange.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/astral_lime.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/astral_aqua.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/astral_blue.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/astral_pink.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/astral_red.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/astral_purple.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/astral_gold.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/astral_mint.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/default_white.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/default_gray.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/default_yellow.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/default_orange.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/default_lime.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/default_aqua.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/default_blue.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/default_pink.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/default_red.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/default_purple.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/default_gold.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/default_mint.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/dhelper_white.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/dhelper_gray.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/dhelper_yellow.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/dhelper_orange.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/dhelper_lime.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/dhelper_aqua.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/dhelper_blue.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/dhelper_pink.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/dhelper_red.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/dhelper_purple.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/dhelper_gold.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/dhelper_mint.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/diablo_white.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/diablo_gray.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/diablo_yellow.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/diablo_orange.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/diablo_lime.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/diablo_aqua.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/diablo_blue.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/diablo_pink.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/diablo_red.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/diablo_purple.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/diablo_gold.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/diablo_mint.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/gertsog_white.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/gertsog_gray.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/gertsog_yellow.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/gertsog_orange.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/gertsog_lime.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/gertsog_aqua.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/gertsog_blue.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/gertsog_pink.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/gertsog_red.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/gertsog_purple.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/gertsog_gold.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/gertsog_mint.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/graf_white.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/graf_gray.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/graf_yellow.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/graf_orange.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/graf_lime.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/graf_aqua.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/graf_blue.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/graf_pink.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/graf_red.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/graf_purple.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/graf_gold.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/graf_mint.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/helper_white.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/helper_gray.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/helper_yellow.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/helper_orange.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/helper_lime.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/helper_aqua.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/helper_blue.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/helper_pink.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/helper_red.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/helper_purple.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/helper_gold.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/helper_mint.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/hranitel_white.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/hranitel_gray.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/hranitel_yellow.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/hranitel_orange.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/hranitel_lime.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/hranitel_aqua.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/hranitel_blue.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/hranitel_pink.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/hranitel_red.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/hranitel_purple.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/hranitel_gold.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/hranitel_mint.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/imperator_white.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/imperator_gray.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/imperator_yellow.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/imperator_orange.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/imperator_lime.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/imperator_aqua.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/imperator_blue.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/imperator_pink.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/imperator_red.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/imperator_purple.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/imperator_gold.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/imperator_mint.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/iskatel_white.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/iskatel_gray.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/iskatel_yellow.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/iskatel_orange.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/iskatel_lime.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/iskatel_aqua.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/iskatel_blue.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/iskatel_pink.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/iskatel_red.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/iskatel_purple.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/iskatel_gold.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/iskatel_mint.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/knyaz_white.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/knyaz_gray.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/knyaz_yellow.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/knyaz_orange.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/knyaz_lime.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/knyaz_aqua.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/knyaz_blue.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/knyaz_pink.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/knyaz_red.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/knyaz_purple.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/knyaz_gold.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/knyaz_mint.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/kurator_white.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/kurator_gray.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/kurator_yellow.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/kurator_orange.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/kurator_lime.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/kurator_aqua.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/kurator_blue.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/kurator_pink.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/kurator_red.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/kurator_purple.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/kurator_gold.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/kurator_mint.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/media_white.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/media_gray.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/media_yellow.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/media_orange.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/media_lime.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/media_aqua.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/media_blue.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/media_pink.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/media_red.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/media_purple.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/media_gold.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/media_mint.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/mediacurator_white.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/mediacurator_gray.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/mediacurator_yellow.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/mediacurator_orange.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/mediacurator_lime.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/mediacurator_aqua.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/mediacurator_blue.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/mediacurator_pink.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/mediacurator_red.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/mediacurator_purple.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/mediacurator_gold.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/mediacurator_mint.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/mod_white.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/mod_gray.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/mod_yellow.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/mod_orange.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/mod_lime.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/mod_aqua.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/mod_blue.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/mod_pink.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/mod_red.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/mod_purple.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/mod_gold.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/mod_mint.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/moder_white.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/moder_gray.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/moder_yellow.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/moder_orange.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/moder_lime.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/moder_aqua.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/moder_blue.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/moder_pink.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/moder_red.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/moder_purple.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/moder_gold.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/moder_mint.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/owner_white.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/owner_gray.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/owner_yellow.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/owner_orange.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/owner_lime.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/owner_aqua.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/owner_blue.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/owner_pink.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/owner_red.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/owner_purple.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/owner_gold.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/owner_mint.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/providets_white.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/providets_gray.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/providets_yellow.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/providets_orange.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/providets_lime.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/providets_aqua.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/providets_blue.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/providets_pink.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/providets_red.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/providets_purple.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/providets_gold.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/providets_mint.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/rabbit_white.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/rabbit_gray.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/rabbit_yellow.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/rabbit_orange.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/rabbit_lime.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/rabbit_aqua.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/rabbit_blue.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/rabbit_pink.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/rabbit_red.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/rabbit_purple.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/rabbit_gold.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/rabbit_mint.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/sponsor_white.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/sponsor_gray.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/sponsor_yellow.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/sponsor_orange.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/sponsor_lime.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/sponsor_aqua.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/sponsor_blue.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/sponsor_pink.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/sponsor_red.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/sponsor_purple.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/sponsor_gold.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/sponsor_mint.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/strannik_white.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/strannik_gray.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/strannik_yellow.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/strannik_orange.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/strannik_lime.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/strannik_aqua.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/strannik_blue.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/strannik_pink.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/strannik_red.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/strannik_purple.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/strannik_gold.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/strannik_mint.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/testyt_white.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/testyt_gray.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/testyt_yellow.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/testyt_orange.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/testyt_lime.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/testyt_aqua.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/testyt_blue.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/testyt_pink.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/testyt_red.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/testyt_purple.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/testyt_gold.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/testyt_mint.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/titan_white.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/titan_gray.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/titan_yellow.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/titan_orange.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/titan_lime.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/titan_aqua.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/titan_blue.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/titan_pink.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/titan_red.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/titan_purple.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/titan_gold.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/titan_mint.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/tt_white.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/tt_gray.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/tt_yellow.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/tt_orange.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/tt_lime.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/tt_aqua.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/tt_blue.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/tt_pink.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/tt_red.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/tt_purple.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/tt_gold.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/tt_mint.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/winter_white.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/winter_gray.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/winter_yellow.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/winter_orange.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/winter_lime.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/winter_aqua.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/winter_blue.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/winter_pink.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/winter_red.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/winter_purple.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/winter_gold.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/winter_mint.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/yt_white.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/yt_gray.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/yt_yellow.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/yt_orange.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/yt_lime.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/yt_aqua.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/yt_blue.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/yt_pink.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/yt_red.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/yt_purple.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/yt_gold.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:rank/yt_mint.png",
+   "ascent": 7,
+   "height": 7,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:logo/theme_storm.png",
+   "ascent": 9,
+   "height": 11,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:logo/theme_gold.png",
+   "ascent": 9,
+   "height": 11,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:logo/theme_ice.png",
+   "ascent": 9,
+   "height": 11,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:logo/theme_emerald.png",
+   "ascent": 9,
+   "height": 11,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:logo/theme_blood.png",
+   "ascent": 9,
+   "height": 11,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:logo/theme_violet.png",
+   "ascent": 9,
+   "height": 11,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:logo/theme_neon.png",
+   "ascent": 9,
+   "height": 11,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:logo/theme_white.png",
+   "ascent": 9,
+   "height": 11,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:logo/theme_black.png",
+   "ascent": 9,
+   "height": 11,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:gui/headers/quests.png",
+   "ascent": 84,
+   "height": 88,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:gui/headers/pass.png",
+   "ascent": 84,
+   "height": 88,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:gui/headers/daily.png",
+   "ascent": 84,
+   "height": 88,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:gui/headers/lottery.png",
+   "ascent": 84,
+   "height": 88,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:gui/headers/crafts.png",
+   "ascent": 84,
+   "height": 88,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:gui/headers/enchants.png",
+   "ascent": 84,
+   "height": 88,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:gui/headers/warps.png",
+   "ascent": 84,
+   "height": 88,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:gui/headers/stash.png",
+   "ascent": 84,
+   "height": 88,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:gui/headers/workshop.png",
+   "ascent": 84,
+   "height": 88,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:gui/headers/design.png",
+   "ascent": 84,
+   "height": 88,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "icons:gui/headers/voronka.png",
+   "ascent": 84,
+   "height": 88,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormwinter:font/holo_title.png",
+   "height": 42,
+   "ascent": 40,
+   "chars": [
+    ""
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormwinter:font/snow.png",
+   "height": 8,
+   "ascent": 7,
+   "chars": [
+    ""
+   ]
+  }
+ ]
+}

@@ -1,0 +1,302 @@
+{
+ "parent": "minecraft:item/generated",
+ "textures": {
+  "layer0": "minecraft:item/paper"
+ },
+ "overrides": [
+  {
+   "predicate": {
+    "custom_model_data": 19000
+   },
+   "model": "stormwinter:item/blank"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 19001
+   },
+   "model": "stormwinter:item/snowflake"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 19002
+   },
+   "model": "stormwinter:item/snow_pile"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 19010
+   },
+   "model": "stormwinter:item/box_locked"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 19011
+   },
+   "model": "stormwinter:item/box_tomorrow"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 19012
+   },
+   "model": "stormwinter:item/box_ready"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 19013
+   },
+   "model": "stormwinter:item/box_claimed"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 19014
+   },
+   "model": "stormwinter:item/box_missed"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 19015
+   },
+   "model": "stormwinter:item/box_big"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 19020
+   },
+   "model": "stormwinter:item/btn_back"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 19021
+   },
+   "model": "stormwinter:item/btn_prev"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 19022
+   },
+   "model": "stormwinter:item/btn_next"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 19023
+   },
+   "model": "stormwinter:item/btn_close"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 19024
+   },
+   "model": "stormwinter:item/btn_info"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 19025
+   },
+   "model": "stormwinter:item/btn_claim"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 19026
+   },
+   "model": "stormwinter:item/btn_star"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 19027
+   },
+   "model": "stormwinter:item/btn_quests"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 19028
+   },
+   "model": "stormwinter:item/btn_shop"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 19029
+   },
+   "model": "stormwinter:item/btn_calendar"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 19030
+   },
+   "model": "stormwinter:item/btn_stash"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 19031
+   },
+   "model": "stormwinter:item/btn_newyear"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 19032
+   },
+   "model": "stormwinter:item/btn_season"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 19033
+   },
+   "model": "stormwinter:item/btn_boss"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 19040
+   },
+   "model": "stormwinter:item/cell_empty"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 19041
+   },
+   "model": "stormwinter:item/cell_current"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 19042
+   },
+   "model": "stormwinter:item/cell_done"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 19044
+   },
+   "model": "stormwinter:item/quest_done"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 19046
+   },
+   "model": "stormwinter:item/quest_lock"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 19047
+   },
+   "model": "stormwinter:item/claimed"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 19048
+   },
+   "model": "stormwinter:item/clock"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 19050
+   },
+   "model": "stormwinter:item/adv_ready"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 19051
+   },
+   "model": "stormwinter:item/adv_tomorrow"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 19052
+   },
+   "model": "stormwinter:item/adv_missed"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 19053
+   },
+   "model": "stormwinter:item/adv_open_red"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 19054
+   },
+   "model": "stormwinter:item/adv_open_green"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 19055
+   },
+   "model": "stormwinter:item/adv_open_blue"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 19056
+   },
+   "model": "stormwinter:item/adv_open_gold"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 19057
+   },
+   "model": "stormwinter:item/menu_shard"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 19100
+   },
+   "model": "stormwinter:item/nutcracker"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 19101
+   },
+   "model": "stormwinter:item/gift"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 19102
+   },
+   "model": "stormwinter:item/gift_rare"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 19103
+   },
+   "model": "stormwinter:item/gift_legendary"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 19110
+   },
+   "model": "winter_friend:red_nutcracker/part_0"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 19111
+   },
+   "model": "winter_friend:red_nutcracker/part_1"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 19112
+   },
+   "model": "winter_friend:red_nutcracker/part_2"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 19113
+   },
+   "model": "winter_friend:red_nutcracker/part_3"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 19114
+   },
+   "model": "winter_friend:red_nutcracker/part_4"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 19200
+   },
+   "model": "stormrise:item/menu_close"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 19201
+   },
+   "model": "winter_friend:red_nutcracker/part_4"
+  }
+ ]
+}

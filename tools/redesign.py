@@ -5,6 +5,7 @@ import sys, os, re, glob, json, shutil, itertools, collections
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from PIL import Image
 import pixfont as pf
+import tinyfont as tf
 
 SRC, OUT, RP = sys.argv[1], sys.argv[2], sys.argv[3]
 DRY = '--dry' in sys.argv
@@ -12,7 +13,7 @@ ST = f'{RP}/assets/stormrise'; TEX = f'{ST}/textures/gui'
 TITLES_FROM = '/tmp/menu_backup'          # исходные тексты заголовков
 
 SKIP = {'shop/main', 'else/confirm'}
-GALLERY = lambda ns, nm: (ns in ('crafts', 'kits') and nm != 'main') or (ns, nm) == ('shop', 'premium_kits_razor')
+GALLERY = lambda ns, nm: f'{ns}/{nm}' != 'shop/crown'   # раскладку автора сохраняем везде, кроме карточек shop/crown
 DROP_KEYS = {('shop/premium_kits', 'blackpane'), ('shop/furnace', 'item2')}
 INFO_PAT = re.compile(r'-(info|information|how|balance)$')
 INFO_EXPLICIT = {'enchants-main-item-5', 'enchants-main-item-20', 'enchants-main-item-23', 'enchants-armor-item-12', 'donate-groups-item-15'}
@@ -144,6 +145,35 @@ def expand(v):
         elif p: out.append(int(p))
     return out
 
+
+# ---------------- /free: цветные ячейки наград ----------------
+TIER = {'lime': (120, 200, 60), 'green': (50, 150, 70), 'cyan': (40, 160, 170), 'lblue': (90, 170, 235), 'purple': (150, 80, 210),
+        'star': (240, 190, 60), 'egg': (190, 60, 170), 'key': (120, 90, 220)}
+def tier_of(key):
+    if key == 'visuals': return 'key'
+    m = re.fullmatch(r'r(\d+)', key)
+    if not m: return None
+    n = int(m.group(1))
+    return 'lime' if n <= 4 else 'green' if n <= 8 else 'cyan' if n <= 12 else 'lblue' if n <= 16 else 'purple' if n <= 19 else 'star' if n <= 21 else 'egg'
+def shade(c, k): return tuple(max(0, min(255, int(v * k))) for v in c)
+def draw_tier_cell(im, c, r, col):
+    x0, y0 = 7 + 18 * c, 17 + 18 * r
+    for dy in range(18):
+        for dx in range(18):
+            if dx in (0, 17) or dy in (0, 17): px = shade(col, 0.45)
+            elif dx == 1 or dy == 1: px = shade(col, 1.25)
+            elif dx == 16 or dy == 16: px = shade(col, 0.7)
+            else: px = shade(col, 0.95 - 0.25 * (dy / 18))
+            im.putpixel((x0 + dx, y0 + dy), px + (255,))
+def style_free(im, groups):
+    placed = {}
+    for g in groups.values():
+        for it in g:
+            t = tier_of(it['key'])
+            if t:
+                for sl in expand(it['slot']): placed[sl] = t
+    for sl, t in placed.items(): draw_tier_cell(im, sl % 9, sl // 9, TIER[t])
+
 report = []
 def process(rel):
     ns, nm = rel.split('/'); key = rel
@@ -231,6 +261,7 @@ def process(rel):
         make_header(txt, f'{TEX}/menu_header/{ns}/{nm}.png')
         sl_im = Image.new('RGBA', (176, 17 + 18 * R + 1), (0, 0, 0, 0))
         for sl in cells: draw_cell(sl_im, sl % 9, sl // 9)
+        if rel in ('free/main', 'free/second'): style_free(sl_im, groups)
         if mode == 'plate':
             pl = make_plate(); sl_im.alpha_composite(pl, (7 + 18 * 3, 17 + 18 * plate_row))
         os.makedirs(f'{TEX}/slots/{ns}', exist_ok=True); sl_im.save(f'{TEX}/slots/{ns}/{nm}.png')
@@ -253,6 +284,99 @@ def process(rel):
         for c in (3, 4, 5): g[9 * plate_row + c] = 'B'
     report.append((rel, len(rest), new_size, mode, txt, pf.text_bitmap(txt)[0], [''.join(g[r_ * 9:r_ * 9 + 9]) for r_ in range(R)]))
 
+
+# ---------------- shop/crown: карточки категорий ----------------
+CARDS = {  # ключ: (цвет, строки подписи)
+ 'potions': ((150, 60, 200), ['ЗЕЛЬЯ']), 'weapons': ((205, 65, 65), ['ОРУЖИЕ']), 'armor': ((70, 115, 195), ['БРОНЯ', 'PVP']),
+ 'rashodniki': ((70, 160, 95), ['РАСХОД', 'НИКИ']), 'arrows': ((215, 135, 55), ['СТРЕЛЫ']), 'stormitems': ((95, 95, 160), ['КАСТОМ', 'ПРЕДМ.']),
+ 'spawners': ((40, 135, 145), ['СПАВНЕРЫ']), 'furnaces': ((165, 110, 60), ['ВСЕ ДЛЯ', 'PVE']), 'balls': ((225, 105, 165), ['ШАРЫ']),
+ 'instruments': ((205, 175, 65), ['ИНСТРУМ.']), 'enchbooks': ((120, 75, 195), ['КНИГИ', 'ЧАР']), 'premiumkits': ((195, 55, 95), ['ПРЕМИУМ', 'КИТЫ'])}
+ORDER = ['potions', 'weapons', 'armor', 'rashodniki', 'arrows', 'stormitems', 'spawners', 'furnaces', 'balls', 'instruments', 'enchbooks', 'premiumkits']
+SHADOW2 = (35, 30, 45, 255)
+def card_base(w, h, col):
+    im = Image.new('RGBA', (w, h), (0, 0, 0, 0))
+    for y in range(h):
+        for x in range(w):
+            if x in (0, w - 1) or y in (0, h - 1): px = shade(col, 0.35)
+            elif x == 1 or y == 1: px = shade(col, 1.3)
+            elif x == w - 2 or y == h - 2: px = shade(col, 0.65)
+            else: px = shade(col, 1.08 - 0.3 * (y / h))
+            im.putpixel((x, y), px + (255,))
+    # зернистость как у плашек шопа
+    import random
+    rnd = random.Random(w * 31 + h + sum(col))
+    for _ in range(w * h // 18):
+        x, y = rnd.randrange(2, w - 2), rnd.randrange(2, h - 2)
+        im.putpixel((x, y), shade(col, rnd.choice((1.18, 0.88))) + (255,))
+    return im
+def put_text(im, lines, x, y0, h, center_w=None):
+    n = len(lines); total = 5 * n + (n - 1)
+    y = y0 + (h - total) // 2
+    for ln in lines:
+        w, pts = tf.text(ln)
+        ox = x if center_w is None else x + (center_w - w) // 2
+        for px, py in pts: im.putpixel((ox + px + 1, y + py + 1), SHADOW2)
+        for px, py in pts: im.putpixel((ox + px, y + py), TEXT)
+        y += 6
+def socket(im, x, y, col):
+    for dy in range(18):
+        for dx in range(18):
+            if dx in (0, 17) or dy in (0, 17): px = shade(col, 0.3)
+            elif dx == 1 or dy == 1: px = shade(col, 0.5)
+            elif dx == 16 or dy == 16: px = shade(col, 1.35)
+            else: px = shade(col, 0.62)
+            im.putpixel((x + dx, y + dy), px + (255,))
+
+def process_crown(rel='shop/crown'):
+    ns, nm = rel.split('/')
+    s = open(f'{SRC}/{rel}.yml', encoding='utf-8').read()
+    im = re.search(r'^items:\n', s, re.M); head, body = s[:im.end()], s[im.end():]
+    chunks = [c for c in re.split(r'(?m)^(?=  [^\s#][^:\n]*:\s*$)', body) if c.strip()]
+    byk = {re.match(r'  ([^:\n]+):', c).group(1): c for c in chunks}
+    assert set(ORDER + ['season']) <= set(byk), set(byk)
+    R = 6; sl_im = Image.new('RGBA', (176, 17 + 18 * R + 1), (0, 0, 0, 0))
+    out = ''
+    def setslot(c, slot): return re.sub(r"(?m)^    slot: .*$", f"    slot: '{slot}'", c)
+    def ghost(key, slots):
+        c = setslot(byk[key], ','.join(map(str, slots)))
+        c = re.sub(r'(?m)^  ([^:\n]+):\s*$', f'  {key}_g:', c, count=1)
+        c = re.sub(r'(?m)^(    <<: \*\S+)$', r"\1\n    material: paper\n    model_data: 19000", c, count=1)
+        c = re.sub(r'(?m)^    (amount|glow|enchantments?):.*$\n?', '', c)
+        return c
+    # баннер сезона: ряд 0
+    ban = card_base(162, 18, (80, 175, 225))
+    put_text(ban, ['СЕЗОННЫЕ'], 20, 0, 18); put_text(ban, ['ПРЕДМЕТЫ'], 162 - 20 - 36, 0, 18)
+    socket(ban, 72, 0, (80, 175, 225))
+    for fx in (6, 12, 148, 154):    # снежинки
+        for dx, dy in ((0, 0), (1, 0), (-1, 0), (0, 1), (0, -1)): ban.putpixel((fx + dx, 9 + dy), (235, 248, 255, 255))
+    sl_im.alpha_composite(ban, (7, 17))
+    out += setslot(byk['season'], 4)
+    out += ghost('season', [0, 1, 2, 3, 5, 6, 7, 8])
+    labels = {}
+    for i, key in enumerate(ORDER):
+        r, c = 1 + i // 3, i % 3; base = 9 * r + 3 * c
+        col, lines = CARDS[key]
+        card = card_base(54, 18, col); socket(card, 0, 0, col)
+        w = max(tf.text(l)[0] for l in lines); assert w <= 34, (key, w)
+        put_text(card, lines, 19, 0, 18, center_w=34)
+        sl_im.alpha_composite(card, (7 + 18 * 3 * c, 17 + 18 * r))
+        out += setslot(byk[key], base) + ghost(key, [base + 1, base + 2])
+    pl = make_plate(); sl_im.alpha_composite(pl, (7 + 54, 17 + 18 * 5))
+    out += "  back:\n    <<: *back-plate\n    slot: '48,49,50'\n"
+    head2 = re.sub(r'(?m)^size: \d+', 'size: 54', head)
+    title = build_title(rel, [('\ue000', -5, 188), ('\ue002', 10, 158), ('\ue001', 0, 176)])
+    head2 = re.sub(r'(?m)^title: .*$', lambda m: 'title: ' + title, head2)
+    t0 = re.search(r'^title: "(.*)"', open(f'{TITLES_FROM}/{rel}.yml', encoding='utf-8').read(), re.M).group(1)
+    txt = re.sub(r'&#[0-9A-Fa-f]{6}|&.', '', re.sub(r'<font[^>]*>.*?</font>', '', t0)).strip()
+    if not DRY:
+        make_header(txt, f'{TEX}/menu_header/{ns}/{nm}.png')
+        os.makedirs(f'{TEX}/slots/{ns}', exist_ok=True); sl_im.save(f'{TEX}/slots/{ns}/{nm}.png')
+        write_font(rel, [
+            {'type': 'bitmap', 'file': 'stormrise:gui/common/frame_r6.png', 'ascent': 36, 'height': FRAME_H[6], 'chars': ['\ue000']},
+            {'type': 'bitmap', 'file': f'stormrise:gui/slots/{ns}/{nm}.png', 'ascent': 13, 'height': sl_im.height, 'chars': ['\ue001']},
+            {'type': 'bitmap', 'file': f'stormrise:gui/menu_header/{ns}/{nm}.png', 'ascent': 17, 'height': 21, 'chars': ['\ue002']}])
+        open(f'{OUT}/menu/{rel}.yml', 'w', encoding='utf-8').write(head2 + out)
+
 if not DRY:
     for R in (3, 4, 5, 6): FRAME_H[R] = make_frame(R)
 else:
@@ -261,6 +385,7 @@ os.makedirs(f'{OUT}/menu', exist_ok=True)
 for f in sorted(glob.glob(f'{SRC}/*/*.yml')):
     rel = os.path.relpath(f, SRC)[:-4]
     if rel.startswith(('_shared/', 'debug/', 'bauc/')) or rel in SKIP: continue
+    if rel == 'shop/crown': process_crown(rel); continue
     process(rel)
 json.dump(report, open('/tmp/redesign_report.json', 'w'), ensure_ascii=False)
 for r in report:
@@ -278,7 +403,7 @@ if not DRY:
         {'type': 'bitmap', 'file': 'stormrise:gui/slots/else/confirm.png', 'ascent': 13, 'height': cim.height, 'chars': ['']},
         {'type': 'bitmap', 'file': 'stormrise:gui/else/confirm/plate_yes.png', 'ascent': -5, 'height': 48, 'chars': ['']},
         {'type': 'bitmap', 'file': 'stormrise:gui/else/confirm/plate_no.png', 'ascent': -5, 'height': 48, 'chars': ['']}])
-    t = build_title('else/confirm', [('', -5, 188), ('', 10, 158), ('', 0, 176), ('', 7, 72), ('', 99, 72)])
+    t = build_title('else/confirm', [('', -5, 188), ('', 10, 158), ('', 7, 72), ('', 99, 72), ('', 0, 98)])
     p = f'{OUT}/menu/else/confirm.yml'
     c = open(p, encoding='utf-8').read()
     c = re.sub(r'(?m)^title: .*$', lambda m: 'title: ' + t, c)

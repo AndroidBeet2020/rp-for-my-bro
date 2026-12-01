@@ -27,9 +27,9 @@
     },
     {
       "type": "bitmap",
-      "file": "stormrise:gui/common/frame_r4.png",
+      "file": "stormrise:gui/common/frame_r5.png",
       "ascent": 36,
-      "height": 113,
+      "height": 131,
       "chars": [
         "\ue000"
       ]
@@ -38,7 +38,7 @@
       "type": "bitmap",
       "file": "stormrise:gui/slots/donate/groups.png",
       "ascent": 13,
-      "height": 90,
+      "height": 108,
       "chars": [
         "\ue001"
       ]

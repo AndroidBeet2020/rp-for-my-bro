@@ -440,9 +440,28 @@ TYPE = {
     "я": "2:.###|#..#|.###|.#.#|#..#",
 }
 
+HEADER_TYPE = {
+    "Г": "0:#####|#....|#....|#....|#....|#....|#....",
+    "Е": "0:#####|#....|#....|####.|#....|#....|#####",
+    "а": "2:.###.|....#|.####|#...#|.####",
+    "в": "2:####.|#...#|####.|#...#|####.",
+    "д": "2:..###.|..#.#.|.#..#.|.#..#.|######|#....#",
+    "е": "2:.###.|#...#|#####|#....|.####",
+    "ё": "0:.#.#.|.....|.###.|#...#|#####|#....|.####",
+    "з": "2:####.|....#|.###.|....#|####.",
+    "л": "2:..###|.#..#|.#..#|.#..#|#...#",
+    "м": "2:#...#|##.##|#.#.#|#...#|#...#",
+    "н": "2:#...#|#...#|#####|#...#|#...#",
+    "о": "2:.###.|#...#|#...#|#...#|.###.",
+    "р": "2:####.|#...#|#...#|#...#|####.|#....|#....",
+    "ы": "2:#....#|#....#|###..#|#..#.#|###..#",
+    "щ": "2:#..#..#.|#..#..#.|#..#..#.|#..#..#.|########|.......#",
+    "ю": "2:#..###.|#.#...#|###...#|#.#...#|#..###.",
+}
+
 MAIN = {
     "donate_tile": ("Донат", "gem", "berry"), "kits_tile": ("Наборы", "crate", "violet"),
-    "shop_tile": ("Магазин", "emerald", "pine"), "warps_tile": ("Варпы", "compass", "teal"),
+    "shop_tile": ("Магазин", "emerald", "pine"), "warps_tile": ("Варпы", "orb", "blue"),
     "clans": ("Кланы", "shield", "blue"), "ah": ("Аукцион", "gavel", "copper"),
     "quests": ("Задания", "scroll", "amber"), "events": ("События", "beacon", "violet"),
     "duels": ("Дуэли", "swords", "red"), "mine": ("Шахта", "pick", "blue"),
@@ -451,8 +470,11 @@ MAIN = {
     "rtp": ("Телепорт", "compass", "teal"), "free": ("Награды", "gift", "red"),
     "titles": ("Стиль", "tag", "berry"), "help": ("Помощь", "book", "blue"),
 }
-HOME_KEYS = ("shop_tile", "kits_tile", "ah", "warps_tile", "free")
+HOME_FONT = "front"
+SECTIONS_FONT = "all_sections"
+HOME_KEYS = ("shop_tile", "kits_tile", "donate_tile", "titles", "free", "ah")
 HOME = {key: MAIN[key] for key in HOME_KEYS}
+HOME["titles"] = ("Дизайн", "tag", "blue")
 HOME["more"] = ("Ещё разделы", "book", "blue")
 SECTIONS = {key: card for key, card in MAIN.items() if key not in HOME}
 CROWN = {
@@ -466,19 +488,19 @@ CROWN = {
 }
 
 
-def letters(label):
+def letters(label, alphabet=TYPE, tracking=1):
     points = []
     width = 0
     for char in label:
         if char == " ":
-            width += 3
+            width += 3 + (tracking - 1)
             continue
-        top, glyph = TYPE[char].split(":")
+        top, glyph = alphabet[char].split(":")
         rows, offset = glyph.split("|"), int(top)
         for y, row in enumerate(rows):
             points.extend((width + x, y + offset) for x, pixel in enumerate(row) if pixel == "#")
-        width += max(map(len, rows)) + 1
-    return width - 1, points
+        width += max(map(len, rows)) + tracking
+    return width - tracking, points
 
 
 def caption(draw, x, y, width, label, center=False):
@@ -539,7 +561,7 @@ def card(draw, x, y, width, label, icon, board):
     _, shadow, local, mid, light, rim = BOARDS[board]
     right, bottom = x + width - 1, y + 15
     display_face(draw, x, y, width, 16, board)
-    if width > 52:
+    if icon == "frost":
         floor = bottom - 2
         # Ice shelves pick their colors from the panel so the banner reads as one scene.
         draw.line((x + 4, floor, x + 29, floor), light, width=1)
@@ -552,16 +574,19 @@ def card(draw, x, y, width, label, icon, board):
         caption(draw, x + 28, y + 4, width - 56, label, center=True)
     else:
         floor = bottom - 2
+        group_x = x
+        if width > 52:
+            text_width, _ = letters(label)
+            group_x += (width - text_width - 14) // 2
         if board in ("copper", "amber", "red", "berry"):
-            draw.line((x + 3, floor, x + 14, floor), COUNTER[2])
-            draw.line((x + 4, floor + 1, x + 12, floor + 1), COUNTER[1])
-            draw.line((x + 3, floor, x + 5, floor), COUNTER[3])
+            shelf = COUNTER[3], COUNTER[2], COUNTER[1]
         else:
-            draw.line((x + 3, floor, x + 14, floor), mid)
-            draw.line((x + 4, floor + 1, x + 12, floor + 1), local)
-            draw.line((x + 3, floor, x + 5, floor), light)
-        put_sprite(draw, icon, x + 7, floor, shadow)
-        caption(draw, x + 14, y + 4, width - 15, label)
+            shelf = light, mid, local
+        draw.line((group_x + 3, floor, group_x + 14, floor), shelf[1])
+        draw.line((group_x + 4, floor + 1, group_x + 12, floor + 1), shelf[2])
+        draw.line((group_x + 3, floor, group_x + 5, floor), shelf[0])
+        put_sprite(draw, icon, group_x + 7, floor, shadow)
+        caption(draw, group_x + 14, y + 4, right - group_x - 14, label)
 
 
 def storefront(draw, x, y):
@@ -625,20 +650,14 @@ def home_card(draw, x, y, width, height, label, icon, board):
     display_face(draw, x, y, width, height, board)
     if height == 52:
         if icon == "emerald":
-            storefront(draw, x + width // 2 - 20, y + 5)
+            storefront(draw, x + width - 58, y + 6)
         else:
-            kit_chest(draw, x + width // 2 - 21, y + 6)
-        caption(draw, x + 7, y + height - 13, width - 14, label, center=True)
-    elif height == 34:
-        center = x + width // 2
-        floor = y + 17
-        draw.line((center - 8, floor, center + 8, floor), COUNTER[2])
-        draw.line((center - 6, floor + 1, center + 6, floor + 1), COUNTER[1])
-        put_sprite(draw, icon, center, floor, COUNTER[0])
-        caption(draw, x + 3, y + 22, width - 6, label, center=True)
+            kit_chest(draw, x + width - 55, y + 6)
+        caption(draw, x + 8, y + height - 13, width - 16, label)
     else:
+        assert height == 16
         text_width, _ = letters(label)
-        group_x = x + (width - text_width - 16) // 2
+        group_x = x + ((width - text_width - 16) // 2 if width > 90 else 12)
         put_sprite(draw, icon, group_x + 6, y + 13, BOARDS[board][1])
         caption(draw, group_x + 16, y + 4, text_width, label)
 
@@ -672,7 +691,7 @@ def draw_menu(config_root, relative, cards, *, texture_relative=None):
         occupied.update(indices)
         x, y = 8 + column * 18, 18 + row * 18
         width, height = len(columns) * 18 - 2, len(rows) * 18 - 2
-        if texture_relative == "main/home":
+        if texture_relative == f"main/{HOME_FONT}":
             home_card(draw, x, y, width, height, label, icon, board)
         else:
             assert height == 16
@@ -682,26 +701,34 @@ def draw_menu(config_root, relative, cards, *, texture_relative=None):
     slots_layer.save(texture, optimize=True)
 
 
-def draw_navigation(config_root):
-    draw_menu(config_root, "main/menu", HOME, texture_relative="main/home")
-    draw_menu(config_root, "main/sections", SECTIONS)
+def draw_header(name, label):
     with Image.open(GUI / "menu_header/main/menu.png") as original:
         header = original.convert("RGBA")
     draw = ImageDraw.Draw(header)
     for y in range(6, 17):
         draw.line((8, y, header.width - 9, y), header.getpixel((8, y)))
-    caption(draw, 8, 7, header.width - 16, "Ещё разделы", center=True)
-    header.save(GUI / "menu_header/main/sections.png", optimize=True)
+    width, points = letters(label, HEADER_TYPE, tracking=3)
+    x = (header.width - width - 1) // 2
+    ink = {(x + a + step, 6 + b) for a, b in points for step in (0, 1)}
+    draw.point([(a + 1, b + 1) for a, b in ink], INK)
+    draw.point(list(ink), CREAM)
+    header.save(GUI / f"menu_header/main/{name}.png", optimize=True)
 
+
+def draw_navigation(config_root):
+    draw_menu(config_root, "main/menu", HOME, texture_relative=f"main/{HOME_FONT}")
+    draw_menu(config_root, "main/sections", SECTIONS, texture_relative=f"main/{SECTIONS_FONT}")
+    draw_header(HOME_FONT, "Главное меню")
+    draw_header(SECTIONS_FONT, "Ещё разделы")
     fonts = ROOT / "assets/stormrise/font/menu/main"
-    for name in ("home", "sections"):
+    for name in (HOME_FONT, SECTIONS_FONT):
         font = json.loads((fonts / "menu.json").read_text(encoding="utf-8"))
         for provider in font["providers"]:
             file = provider.get("file")
             if file == "stormrise:gui/slots/main/menu.png":
                 provider["file"] = f"stormrise:gui/slots/main/{name}.png"
-            if name == "sections" and file == "stormrise:gui/menu_header/main/menu.png":
-                provider["file"] = "stormrise:gui/menu_header/main/sections.png"
+            if file == "stormrise:gui/menu_header/main/menu.png":
+                provider["file"] = f"stormrise:gui/menu_header/main/{name}.png"
         (fonts / f"{name}.json").write_text(json.dumps(font, indent=2) + "\n", encoding="utf-8")
 
 

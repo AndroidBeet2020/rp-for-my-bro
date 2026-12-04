@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Draw /menu and /donshop at the native size of their BMenu font layers."""
+"""Draw StormRise menus at the native size of their BMenu font layers."""
 
 import argparse
 import json
@@ -387,15 +387,185 @@ SPRITES = {
     """),
 }
 
+SPRITES.update({
+    "boot": ("wood", "gold", """
+        ..a444a....
+        ..a33Ca....
+        ..a22Da....
+        ..a33Ca....
+        ..a332a....
+        ..a432a....
+        ..a4322aaa.
+        ..a4433221a
+        .a33332221a
+        .a22211111a
+        ..aaaaaaaa.
+    """),
+    "spyglass": ("gold", "ice", """
+        .......a44a
+        ......a4EDa
+        .....a43DCa
+        ....a332aa.
+        ...a3322a..
+        ..a3322a...
+        .a3322a....
+        a4432a.....
+        a332a......
+        .aaa.......
+    """),
+    "scepter": ("gold", "ruby", """
+        ......a44a.
+        .....a4EDCa
+        .....a4DC2a
+        ......a33a.
+        .....a43a..
+        ....a43a...
+        ...a43a....
+        ..a43a.....
+        .a43a......
+        .a2a.......
+        ..a........
+    """),
+    "star": ("gold", "gold", """
+        .....a.....
+        ....a5a....
+        ....a4a....
+        .aaa443aaa.
+        a444433322a
+        .a4333321a.
+        ..a33321a..
+        ..a33221a..
+        .a32aaa21a.
+        .aaa...aaa.
+    """),
+    "hammer": ("steel", "wood", """
+        ..a4444a...
+        .a455433a..
+        a44333332a.
+        a33222221a.
+        .a222221aa.
+        ....DCB....
+        ...DCB.....
+        ..DCB......
+        .DCB.......
+        .CB........
+    """),
+    "banner": ("ice", "gold", """
+        .ECCCDB....
+        .B.aaaaaaa.
+        .B.a44332a.
+        .B.a44D32a.
+        .B.a4DCC2a.
+        .B.a33321a.
+        .B.a33221a.
+        .B.a21a11a.
+        .B.aa..aaa.
+        .A.........
+    """),
+    "key": ("gold", "violet", """
+        ...a444a...
+        ..a45332a..
+        ..a43AA2a..
+        ..a43AA2a..
+        ...a321a...
+        ....a3a....
+        ....a3aaa..
+        ....a332a..
+        ....a3aa...
+        ....a32a...
+        .....aa....
+    """),
+    "snowflake": ("ice", "ice", """
+        ....a5a....
+        .a...4...a.
+        .a4..4..4a.
+        ..a4.4.3a..
+        ....454....
+        a444454333a
+        ....434....
+        ..a4.3.2a..
+        .a4..3..2a.
+        .a...3...a.
+        ....a3a....
+    """),
+    "ember_blade": ("ruby", "steel", """
+        ........a5a
+        .......a44a
+        ......a443a
+        .....a443a.
+        ....a443a..
+        ...a443a...
+        ..a433a....
+        .BD32a.....
+        .BCD.......
+        ABBCB......
+        .AA........
+    """),
+    "rabbit": ("paper", "ruby", """
+        ..a4a.a4a..
+        ..aDC.aDC..
+        ..aD3.aD3..
+        ..a43.a43..
+        ..a443333a.
+        .a45333322a
+        .a43a33a21a
+        .a433D3221a
+        .a3322221a.
+        ..aaaaaaa..
+    """),
+    "lockbox": ("violet", "gold", """
+        ...a44444a.
+        ..a4554332a
+        .a44333321a
+        a444444321a
+        a432DD2321a
+        a432DC2321a
+        a322CC2221a
+        a333333321a
+        a222222211a
+        .aaaaaaaaa.
+    """),
+    "backpack": ("wood", "steel", """
+        ...ACCCA...
+        ...A...A...
+        ..a44444a..
+        .a4554332a.
+        .a3333332a.
+        .a4aDDa32a.
+        .a43CC322a.
+        .a4333221a.
+        .a3333221a.
+        .a2222211a.
+        ..aaaaaaa..
+    """),
+    "small_gift": ("gold", "ruby", """
+        ..CD.DC..
+        ..CDCDC..
+        a444C333a
+        a333C322a
+        a222C221a
+        a333C221a
+        a222C211a
+        aaaaaaaaa
+    """),
+})
+
 # Stems sit on the same baseline. Ascenders become taller, and р/у/д
 # have space below the baseline instead of being squeezed into capitals.
 TYPE = {
+    "R": "0:###.|#..#|#..#|###.|#.#.|#..#|#..#",
+    "a": "2:.##.|...#|.###|#..#|.###",
+    "b": "0:#...|#...|###.|#..#|#..#|#..#|###.",
+    "i": "0:#|.|#|#|#|#|#",
+    "t": "0:.#.|.#.|###|.#.|.#.|.#.|..#",
     "А": "0:.##.|#..#|#..#|#..#|####|#..#|#..#",
     "Б": "0:###.|#...|#...|###.|#..#|#..#|###.",
     "В": "0:###.|#..#|#..#|###.|#..#|#..#|###.",
+    "Г": "0:####|#...|#...|#...|#...|#...|#...",
     "Д": "0:..##.|..#.#|..#.#|.#..#|.#..#|#####|#...#|#...#",
     "Е": "0:####|#...|#...|###.|#...|#...|####",
     "З": "0:###.|...#|...#|.##.|...#|...#|###.",
+    "И": "0:#..#|#..#|#..#|#.##|##.#|#..#|#..#",
     "К": "0:#..#|#.#.|##..|#...|##..|#.#.|#..#",
     "Л": "0:..##|.#.#|.#.#|.#.#|.#.#|.#.#|#..#",
     "М": "0:#...#|##.##|#.#.#|#...#|#...#|#...#|#...#",
@@ -405,6 +575,7 @@ TYPE = {
     "Р": "0:###.|#..#|#..#|###.|#...|#...|#...",
     "С": "0:.###|#...|#...|#...|#...|#...|.###",
     "Т": "0:#####|..#..|..#..|..#..|..#..|..#..|..#..",
+    "Х": "0:#...#|#...#|.#.#.|..#..|.#.#.|#...#|#...#",
     "Ч": "0:#..#|#..#|#..#|.###|...#|...#|...#",
     "Ш": "0:#.#.#|#.#.#|#.#.#|#.#.#|#.#.#|#.#.#|#####",
     "а": "2:.##.|...#|.###|#..#|.###",
@@ -437,7 +608,20 @@ TYPE = {
     "ы": "2:#...#|#...#|##..#|#.#.#|##..#",
     "ь": "2:#...|#...|###.|#..#|###.",
     "э": "2:###.|...#|.###|...#|###.",
+    "ю": "2:#..#.|#.#.#|###.#|#.#.#|#..#.",
     "я": "2:.###|#..#|.###|.#.#|#..#",
+}
+NARROW_TYPE = {
+    **TYPE,
+    "И": "0:#.#|#.#|#.#|#.#|###|#.#|#.#",
+    "Х": "0:#..#|#..#|.##.|.##.|.##.|#..#|#..#",
+    "а": "2:##.|..#|.##|#.#|.##",
+    "д": "2:.##.|.#.#|.#.#|####|#..#|#..#",
+    "и": "2:#.#|#.#|###|#.#|#.#",
+    "л": "2:.##|.#.|.##|#.#|#.#",
+    "м": "2:#..#|####|####|#..#|#..#",
+    "о": "2:.#.|#.#|#.#|#.#|.#.",
+    "ь": "2:#..|#..|##.|#.#|##.",
 }
 
 HEADER_TYPE = {
@@ -486,6 +670,26 @@ CROWN = {
     "balls": ("Шары", "orb", "berry"), "instruments": ("Орудия", "pick", "pine"),
     "enchbooks": ("Чары", "book", "violet"), "premiumkits": ("Премиум", "crate", "amber"),
 }
+KITS = {
+    "item-3": ("Странник", "boot", "copper"),
+    "item-4": ("Хранитель", "shield", "pine"),
+    "item-5": ("Искатель", "pick", "teal"),
+    "item-6": ("Провидец", "spyglass", "blue"),
+    "item-14": ("Архонт", "scepter", "copper"),
+    "item-7": ("Астрал", "star", "violet"),
+    "item-10": ("Титан", "hammer", "amber"),
+    "item-11": ("Герцог", "banner", "blue"),
+    "item-12": ("Князь", "key", "berry"),
+    "item-13": ("Император", "crown", "red"),
+    "item-15": ("Спонсор", "ingot", "violet"),
+    "item-16": ("Винтер", "snowflake", "teal"),
+    "item-1": ("Диабло", "ember_blade", "red"),
+    "item-18": ("Rabbit", "rabbit", "pine"),
+    "item-9": ("Плюс про", "lockbox", "berry"),
+    "item-2": ("Старт", "backpack", "blue"),
+    "item-17": ("ПВП", "swords", "copper"),
+    "item-8": ("Плюс", "small_gift", "amber"),
+}
 
 
 def letters(label, alphabet=TYPE, tracking=1):
@@ -503,8 +707,8 @@ def letters(label, alphabet=TYPE, tracking=1):
     return width - tracking, points
 
 
-def caption(draw, x, y, width, label, center=False):
-    text_width, points = letters(label)
+def caption(draw, x, y, width, label, center=False, alphabet=TYPE):
+    text_width, points = letters(label, alphabet)
     assert text_width <= width, (label, text_width, width)
     left = x + ((width - text_width) // 2 if center else 0)
     draw.point([(left + a, y + b + 1) for a, b in points], INK)
@@ -662,20 +866,36 @@ def home_card(draw, x, y, width, height, label, icon, board):
         caption(draw, group_x + 16, y + 4, text_width, label)
 
 
+def kit_card(draw, x, y, width, label, icon, board):
+    display_face(draw, x, y, width, 16, board)
+    _, shadow, local, mid, light, _ = BOARDS[board]
+    draw.line((x + 3, y + 13, x + 12, y + 13), mid)
+    draw.line((x + 3, y + 13, x + 5, y + 13), light)
+    draw.line((x + 4, y + 14, x + 12, y + 14), local)
+    put_sprite(draw, icon, x + 7, y + 13, shadow)
+    text_left = 13 if width == 34 else 14
+    available = width - text_left - 1
+    text_width, _ = letters(label)
+    alphabet = NARROW_TYPE if text_width > available else TYPE
+    caption(draw, x + text_left, y + 4, available, label, alphabet=alphabet)
+
+
 def draw_menu(config_root, relative, cards, *, texture_relative=None):
     config = (config_root / "menu" / f"{relative}.yml").read_text(encoding="utf-8")
     assert re.search(r"^size: 54$", config, re.M), relative
-    slots = dict(re.findall(r"^  (\w+):\n(?:    [^\n]*\n)*?    slot: '([\d,]+)'$", config, re.M))
+    slots = dict(re.findall(r"^  ([\w-]+):\n(?:    [^\n]*\n)*?    slot: '([\d,]+)'$", config, re.M))
     assert slots.keys() - {"back"} == cards.keys(), (relative, slots.keys() ^ cards.keys())
     texture = GUI / "slots" / f"{texture_relative or relative}.png"
     slots_layer = Image.new("RGBA", (176, 126))
     if "back" in slots:
-        # Retain the original button and border pixels around its row.
-        footer_y = 17 + 18 * (int(slots["back"].split(",")[0]) // 9)
-        back_texture = texture if relative == "shop/crown" else GUI / "slots/shop/crown.png"
+        # Kits share the last row with cards; only the last two slots are the back plate.
+        footer_row, back_col = divmod(int(slots["back"].split(",")[0]), 9)
+        footer_y = 17 + 18 * footer_row
+        footer_x = 7 + 18 * back_col if relative == "kits/main" else 0
+        back_texture = texture if relative in ("shop/crown", "kits/main") else GUI / "slots/shop/crown.png"
         with Image.open(back_texture) as original:
-            footer = original.convert("RGBA").crop((0, footer_y, 176, 126))
-        slots_layer.paste(footer, (0, footer_y))
+            footer = original.convert("RGBA").crop((footer_x, footer_y, 176, 126))
+        slots_layer.paste(footer, (footer_x, footer_y))
     draw = ImageDraw.Draw(slots_layer)
     occupied = set()
     for item, (label, icon, board) in cards.items():
@@ -695,9 +915,10 @@ def draw_menu(config_root, relative, cards, *, texture_relative=None):
             home_card(draw, x, y, width, height, label, icon, board)
         else:
             assert height == 16
-            card(draw, x, y, width, label, icon, board)
+            painter = kit_card if relative == "kits/main" else card
+            painter(draw, x, y, width, label, icon, board)
     # Font advance is measured from the rightmost opaque pixel, even for one-cell glyphs.
-    assert slots_layer.getbbox()[2] == 168
+    assert slots_layer.getbbox()[2] == (169 if relative == "kits/main" else 168)
     slots_layer.save(texture, optimize=True)
 
 
@@ -735,10 +956,14 @@ def draw_navigation(config_root):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("bmenu", type=Path, help="directory containing menu/main and menu/shop")
-    parser.add_argument("--navigation", action="store_true", help="draw the two-page /menu layout")
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--navigation", action="store_true", help="draw the two-page /menu layout")
+    mode.add_argument("--kits", action="store_true", help="draw the /kit tiles and leave its back button intact")
     args = parser.parse_args()
     if args.navigation:
         draw_navigation(args.bmenu)
+    elif args.kits:
+        draw_menu(args.bmenu, "kits/main", KITS)
     else:
         draw_menu(args.bmenu, "main/menu", MAIN)
         draw_menu(args.bmenu, "shop/crown", CROWN)

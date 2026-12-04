@@ -1,6 +1,7 @@
 """Пиксельный жирный шрифт в стиле заголовка шопа StormRise (кириллица + латиница, caps)."""
+from pathlib import Path
 from PIL import Image
-SHOP_HDR = '/home/claude/rp-for-my-bro/assets/stormrise/textures/gui/shop/main/header.png'
+SHOP_HDR = Path(__file__).resolve().parents[1] / 'assets/stormrise/textures/gui/shop/main/header.png'
 
 # обычные глифы 5x7 (как у стандартного шрифта Minecraft), жирные получаются сдвигом на 1px
 REG = {

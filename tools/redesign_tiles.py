@@ -7,7 +7,8 @@ python3 -I redesign_tiles.py <BMenu dir (читается и перезапис�
 """
 import sys, os, re, json
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from PIL import Image
+from PIL import Image, ImageDraw
+from redraw_stormrise_menus import BOARDS, put_sprite
 import tilekit as T
 from tilekit import *
 
@@ -237,6 +238,16 @@ SHORT = {  # 2 слота: (имя, цвет, иконка)
     'item-17': ('ПВП', (165, 50, 55), lambda: I_sword()),
     'item-8': ('ПЛЮС', (170, 130, 35), lambda: I_apple(GOLD)),
 }
+KIT_ORDER = ['item-3', 'item-4', 'item-5', 'item-6', 'item-14', 'item-7',
+             'item-10', 'item-11', 'item-12', 'item-13', 'item-15', 'item-16',
+             'item-1', 'item-18', 'item-9']
+KIT_ICONS = {
+    'item-4': ('shield', 'pine'),
+    'item-5': ('pick', 'pine'),
+    'item-6': ('orb', 'teal'),
+    'item-13': ('crown', 'red'),
+    'item-16': ('frost', 'blue'),
+}
 
 
 def short_tile(im, c, r, name, col, icon, seed):
@@ -248,12 +259,25 @@ def short_tile(im, c, r, name, col, icon, seed):
     draw_tiny(im, name, x + 15 + (W - 17 - tw) // 2, y + 5)
 
 
+def refresh_kit_icons(im):
+    for seed, key in enumerate(KIT_ORDER):
+        if key not in KIT_ICONS:
+            continue
+        row, column = divmod(seed, 3)
+        x, y, width, height = box(column * 3, row, 3, 1)
+        _, color, _ = KITS[key]
+        # Restore the original tile beneath the shulker before placing the new art.
+        original_tile = tile(width, height, color, seed=seed)
+        patch = original_tile.crop((0, 0, 16, height))
+        icon, board = KIT_ICONS[key]
+        put_sprite(ImageDraw.Draw(patch), icon, 8, 14, BOARDS[board][0])
+        im.paste(patch, (x, y))
+
+
 def do_kits():
     rel = 'kits/main'; head, anch = read_menu(rel); R = 6; im = canvas(R)
-    order = ['item-3', 'item-4', 'item-5', 'item-6', 'item-14', 'item-7', 'item-10', 'item-11', 'item-12',
-             'item-13', 'item-15', 'item-16', 'item-1', 'item-18', 'item-9']
     spec = []
-    for k, key in enumerate(order):
+    for k, key in enumerate(KIT_ORDER):
         r, c3 = divmod(k, 3); name, col, ico = KITS[key]
         strip(im, c3 * 3, r, 3, name, None, col, ico(), seed=k)
         spec.append((key, cells(c3 * 3, r, 3)))
@@ -265,6 +289,7 @@ def do_kits():
         spec.append((key, cells(3 + 2 * k, 5, 2)))
     back_plate(im, 7, 5, 2)
     spec.append(('back', cells(7, 5, 2)))
+    refresh_kit_icons(im)
     # item-19 (информационная звезда) в раскладку не помещается: 18 наборов + «Назад» занимают все 54 слота
     save_menu(rel, R, im, head, spec, anch)
     return im, spec
@@ -390,6 +415,13 @@ def do_crown():
 
 
 if __name__ == '__main__':
+    if sys.argv[3:] == ['--kit-icons']:
+        path = f'{TEX}/slots/kits/main.png'
+        with Image.open(path) as source:
+            kit_layer = source.convert('RGBA')
+        refresh_kit_icons(kit_layer)
+        kit_layer.save(path, optimize=True)
+        sys.exit(0)
     todo = {'main/menu': do_main_menu, 'kits/main': do_kits, 'free/main': lambda: do_free('free/main'), 'free/second': lambda: do_free('free/second'),
             'donate/main': do_donate_main, 'donate/groups': do_donate_groups, 'shop/crown': do_crown}
     for k, f in todo.items():

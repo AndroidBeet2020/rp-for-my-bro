@@ -2,6 +2,7 @@
 """Draw /menu and /donshop at the native size of their BMenu font layers."""
 
 import argparse
+import json
 from pathlib import Path
 import re
 
@@ -393,6 +394,7 @@ TYPE = {
     "Б": "0:###.|#...|#...|###.|#..#|#..#|###.",
     "В": "0:###.|#..#|#..#|###.|#..#|#..#|###.",
     "Д": "0:..##.|..#.#|..#.#|.#..#|.#..#|#####|#...#|#...#",
+    "Е": "0:####|#...|#...|###.|#...|#...|####",
     "З": "0:###.|...#|...#|.##.|...#|...#|###.",
     "К": "0:#..#|#.#.|##..|#...|##..|#.#.|#..#",
     "Л": "0:..##|.#.#|.#.#|.#.#|.#.#|.#.#|#..#",
@@ -411,6 +413,7 @@ TYPE = {
     "г": "2:###|#..|#..|#..|#..",
     "д": "2:.##..|.#.#.|.#.#.|#..#.|#####|#...#",
     "е": "2:.#.|#.#|###|#..|.##",
+    "ё": "0:#.#|...|.#.|#.#|###|#..|.##",
     "ж": "2:#.#.#|.###.|..#..|.###.|#.#.#",
     "з": "2:###.|...#|.##.|...#|###.",
     "и": "2:#..#|#..#|#.##|##.#|#..#",
@@ -439,7 +442,7 @@ TYPE = {
 
 MAIN = {
     "donate_tile": ("Донат", "gem", "berry"), "kits_tile": ("Наборы", "crate", "violet"),
-    "shop_tile": ("Магазин", "emerald", "pine"), "warps_tile": ("Варпы", "orb", "teal"),
+    "shop_tile": ("Магазин", "emerald", "pine"), "warps_tile": ("Варпы", "compass", "teal"),
     "clans": ("Кланы", "shield", "blue"), "ah": ("Аукцион", "gavel", "copper"),
     "quests": ("Задания", "scroll", "amber"), "events": ("События", "beacon", "violet"),
     "duels": ("Дуэли", "swords", "red"), "mine": ("Шахта", "pick", "blue"),
@@ -448,6 +451,10 @@ MAIN = {
     "rtp": ("Телепорт", "compass", "teal"), "free": ("Награды", "gift", "red"),
     "titles": ("Стиль", "tag", "berry"), "help": ("Помощь", "book", "blue"),
 }
+HOME_KEYS = ("shop_tile", "kits_tile", "ah", "warps_tile", "free")
+HOME = {key: MAIN[key] for key in HOME_KEYS}
+HOME["more"] = ("Ещё разделы", "book", "blue")
+SECTIONS = {key: card for key, card in MAIN.items() if key not in HOME}
 CROWN = {
     "season": ("Сезонные предметы", "frost", "teal"),
     "potions": ("Зелья", "flask", "berry"), "weapons": ("Оружие", "swords", "red"),
@@ -498,25 +505,25 @@ def put_sprite(draw, name, center, floor, dark):
                 draw.point((left + x, top + y), ramp[pixel])
 
 
-def edge_insets(profile):
+def edge_insets(profile, height):
     top, bottom = profile
-    return (*top, *(0,) * (16 - len(top) - len(bottom)), *reversed(bottom))
+    return (*top, *(0,) * (height - len(top) - len(bottom)), *reversed(bottom))
 
 
-def display_face(draw, x, y, width, board):
+def display_face(draw, x, y, width, height, board):
     outline, shadow, local, mid, light, rim = BOARDS[board]
-    left_profile, right_profile = map(edge_insets, FACE_SHAPES[board])
+    left_profile, right_profile = (edge_insets(profile, height) for profile in FACE_SHAPES[board])
     right = x + width - 1
     spread = LIGHT_SPREAD[board]
     for row, (left_inset, right_inset) in enumerate(zip(left_profile, right_profile)):
         yy = y + row
         draw.line((x + left_inset, yy, right - right_inset, yy), outline)
-        if row in (0, 15):
+        if row in (0, height - 1):
             continue
         left_edge = x + max(left_inset + 1, left_profile[row - 1], left_profile[row + 1])
         right_edge = right - max(right_inset + 1, right_profile[row - 1], right_profile[row + 1])
         start = left_edge
-        bands = tuple(end + spread for end in LIGHT_STEPS[row])
+        bands = tuple(end + spread for end in LIGHT_STEPS[row * 16 // height])
         for end, color in zip((*bands, 52), (light, mid, local, shadow)):
             stop = min(x + end * width // 52 - 1, right_edge)
             if stop >= start:
@@ -531,7 +538,7 @@ def display_face(draw, x, y, width, board):
 def card(draw, x, y, width, label, icon, board):
     _, shadow, local, mid, light, rim = BOARDS[board]
     right, bottom = x + width - 1, y + 15
-    display_face(draw, x, y, width, board)
+    display_face(draw, x, y, width, 16, board)
     if width > 52:
         floor = bottom - 2
         # Ice shelves pick their colors from the panel so the banner reads as one scene.
@@ -557,36 +564,154 @@ def card(draw, x, y, width, label, icon, board):
         caption(draw, x + 14, y + 4, width - 15, label)
 
 
-def draw_menu(config_root, relative, cards):
+def storefront(draw, x, y):
+    outline, shade, local, light, edge, _ = MATERIALS["wood"]
+    gold_outline, gold_shade, _, gold, gold_light, _ = MATERIALS["gold"]
+    draw.line((x + 2, y + 29, x + 43, y + 29), "#265D55", width=2)
+    draw.rectangle((x + 6, y + 7, x + 9, y + 28), fill=outline)
+    draw.rectangle((x + 34, y + 7, x + 37, y + 28), fill=outline)
+    draw.line((x + 7, y + 8, x + 7, y + 26), local)
+    draw.line((x + 35, y + 8, x + 35, y + 26), shade)
+    draw.rectangle((x + 8, y + 16, x + 35, y + 26), fill="#285E50")
+    draw.rectangle((x + 9, y + 16, x + 34, y + 20), fill="#31735A")
+    draw.polygon([(x + 4, y + 1), (x + 36, y + 1), (x + 42, y + 10),
+                  (x + 42, y + 13), (x, y + 13), (x, y + 10)], fill=outline)
+    draw.polygon([(x + 5, y + 2), (x + 35, y + 2), (x + 40, y + 10),
+                  (x + 1, y + 10)], fill=gold)
+    draw.polygon([(x + 11, y + 2), (x + 17, y + 2), (x + 16, y + 10),
+                  (x + 8, y + 10)], fill="#C65B5A")
+    draw.polygon([(x + 24, y + 2), (x + 30, y + 2), (x + 34, y + 10),
+                  (x + 26, y + 10)], fill="#C65B5A")
+    draw.line((x + 5, y + 2, x + 10, y + 2), gold_light)
+    draw.line((x + 1, y + 11, x + 40, y + 11), gold_shade)
+    for left, end in ((1, 7), (17, 25), (35, 40)):
+        draw.line((x + left, y + 11, x + end, y + 11), gold)
+    draw.rectangle((x + 4, y + 23, x + 39, y + 28), fill=outline)
+    draw.rectangle((x + 5, y + 23, x + 38, y + 24), fill=light)
+    draw.line((x + 6, y + 23, x + 16, y + 23), edge)
+    draw.rectangle((x + 6, y + 25, x + 37, y + 26), fill=local)
+    put_sprite(draw, "emerald", x + 16, y + 23, shade)
+    put_sprite(draw, "ingot", x + 29, y + 23, gold_outline)
+
+
+def kit_chest(draw, x, y):
+    outline, shade, local, light, edge, highlight = MATERIALS["wood"]
+    gold_outline, gold_shade, gold_local, gold, gold_light, _ = MATERIALS["gold"]
+    draw.line((x + 1, y + 28, x + 43, y + 28), "#613C87", width=2)
+    draw.polygon([(x + 2, y + 12), (x + 11, y + 4), (x + 33, y + 4),
+                  (x + 42, y + 11), (x + 42, y + 22), (x + 36, y + 27),
+                  (x + 3, y + 27)], fill=outline)
+    draw.polygon([(x + 4, y + 12), (x + 12, y + 5), (x + 33, y + 5),
+                  (x + 40, y + 11), (x + 33, y + 15), (x + 4, y + 15)], fill=light)
+    draw.line((x + 13, y + 5, x + 29, y + 5), edge)
+    draw.line((x + 12, y + 6, x + 21, y + 6), highlight)
+    draw.rectangle((x + 4, y + 16, x + 33, y + 25), fill=local)
+    draw.line((x + 5, y + 17, x + 29, y + 17), light)
+    draw.line((x + 5, y + 24, x + 31, y + 24), shade)
+    draw.polygon([(x + 34, y + 16), (x + 41, y + 12), (x + 41, y + 21),
+                  (x + 35, y + 25), (x + 34, y + 25)], fill=shade)
+    draw.line((x + 35, y + 16, x + 40, y + 13), local)
+    for band in (8, 28):
+        draw.line((x + band, y + 16, x + band, y + 24), gold_local, width=2)
+        draw.line((x + band, y + 16, x + band, y + 18), gold)
+    draw.rectangle((x + 17, y + 14, x + 23, y + 21), fill=gold_outline)
+    draw.rectangle((x + 18, y + 15, x + 22, y + 20), fill=gold_shade)
+    draw.line((x + 18, y + 15, x + 21, y + 15), gold_light)
+    draw.rectangle((x + 19, y + 16, x + 21, y + 18), fill=gold)
+    put_sprite(draw, "swords", x + 34, y + 12, shade)
+
+
+def home_card(draw, x, y, width, height, label, icon, board):
+    display_face(draw, x, y, width, height, board)
+    if height == 52:
+        if icon == "emerald":
+            storefront(draw, x + width // 2 - 20, y + 5)
+        else:
+            kit_chest(draw, x + width // 2 - 21, y + 6)
+        caption(draw, x + 7, y + height - 13, width - 14, label, center=True)
+    elif height == 34:
+        center = x + width // 2
+        floor = y + 17
+        draw.line((center - 8, floor, center + 8, floor), COUNTER[2])
+        draw.line((center - 6, floor + 1, center + 6, floor + 1), COUNTER[1])
+        put_sprite(draw, icon, center, floor, COUNTER[0])
+        caption(draw, x + 3, y + 22, width - 6, label, center=True)
+    else:
+        text_width, _ = letters(label)
+        group_x = x + (width - text_width - 16) // 2
+        put_sprite(draw, icon, group_x + 6, y + 13, BOARDS[board][1])
+        caption(draw, group_x + 16, y + 4, text_width, label)
+
+
+def draw_menu(config_root, relative, cards, *, texture_relative=None):
     config = (config_root / "menu" / f"{relative}.yml").read_text(encoding="utf-8")
     assert re.search(r"^size: 54$", config, re.M), relative
     slots = dict(re.findall(r"^  (\w+):\n(?:    [^\n]*\n)*?    slot: '([\d,]+)'$", config, re.M))
     assert slots.keys() - {"back"} == cards.keys(), (relative, slots.keys() ^ cards.keys())
-    texture = GUI / "slots" / f"{relative}.png"
+    texture = GUI / "slots" / f"{texture_relative or relative}.png"
     slots_layer = Image.new("RGBA", (176, 126))
     if "back" in slots:
         # Retain the original button and border pixels around its row.
         footer_y = 17 + 18 * (int(slots["back"].split(",")[0]) // 9)
-        with Image.open(texture) as original:
+        back_texture = texture if relative == "shop/crown" else GUI / "slots/shop/crown.png"
+        with Image.open(back_texture) as original:
             footer = original.convert("RGBA").crop((0, footer_y, 176, 126))
         slots_layer.paste(footer, (0, footer_y))
     draw = ImageDraw.Draw(slots_layer)
     occupied = set()
     for item, (label, icon, board) in cards.items():
         indices = list(map(int, slots[item].split(",")))
-        row, column = divmod(indices[0], 9)
-        assert indices == list(range(indices[0], indices[0] + len(indices))) and column + len(indices) <= 9
+        coords = [divmod(index, 9) for index in indices]
+        rows = sorted({row for row, _ in coords})
+        columns = sorted({column for _, column in coords})
+        row, column = rows[0], columns[0]
+        assert coords == [(rr, cc) for rr in range(row, rows[-1] + 1)
+                          for cc in range(column, columns[-1] + 1)]
+        assert 0 <= row <= rows[-1] < 6
         assert not occupied.intersection(indices)
         occupied.update(indices)
-        card(draw, 8 + column * 18, 18 + row * 18, len(indices) * 18 - 2, label, icon, board)
+        x, y = 8 + column * 18, 18 + row * 18
+        width, height = len(columns) * 18 - 2, len(rows) * 18 - 2
+        if texture_relative == "main/home":
+            home_card(draw, x, y, width, height, label, icon, board)
+        else:
+            assert height == 16
+            card(draw, x, y, width, label, icon, board)
     # Font advance is measured from the rightmost opaque pixel, even for one-cell glyphs.
     assert slots_layer.getbbox()[2] == 168
     slots_layer.save(texture, optimize=True)
 
 
+def draw_navigation(config_root):
+    draw_menu(config_root, "main/menu", HOME, texture_relative="main/home")
+    draw_menu(config_root, "main/sections", SECTIONS)
+    with Image.open(GUI / "menu_header/main/menu.png") as original:
+        header = original.convert("RGBA")
+    draw = ImageDraw.Draw(header)
+    for y in range(6, 17):
+        draw.line((8, y, header.width - 9, y), header.getpixel((8, y)))
+    caption(draw, 8, 7, header.width - 16, "Ещё разделы", center=True)
+    header.save(GUI / "menu_header/main/sections.png", optimize=True)
+
+    fonts = ROOT / "assets/stormrise/font/menu/main"
+    for name in ("home", "sections"):
+        font = json.loads((fonts / "menu.json").read_text(encoding="utf-8"))
+        for provider in font["providers"]:
+            file = provider.get("file")
+            if file == "stormrise:gui/slots/main/menu.png":
+                provider["file"] = f"stormrise:gui/slots/main/{name}.png"
+            if name == "sections" and file == "stormrise:gui/menu_header/main/menu.png":
+                provider["file"] = "stormrise:gui/menu_header/main/sections.png"
+        (fonts / f"{name}.json").write_text(json.dumps(font, indent=2) + "\n", encoding="utf-8")
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("bmenu", type=Path, help="directory containing menu/main and menu/shop")
-    config_root = parser.parse_args().bmenu
-    draw_menu(config_root, "main/menu", MAIN)
-    draw_menu(config_root, "shop/crown", CROWN)
+    parser.add_argument("--navigation", action="store_true", help="draw the two-page /menu layout")
+    args = parser.parse_args()
+    if args.navigation:
+        draw_navigation(args.bmenu)
+    else:
+        draw_menu(args.bmenu, "main/menu", MAIN)
+        draw_menu(args.bmenu, "shop/crown", CROWN)

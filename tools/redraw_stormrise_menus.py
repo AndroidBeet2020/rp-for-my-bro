@@ -558,6 +558,22 @@ TYPE = {
     "b": "0:#...|#...|###.|#..#|#..#|#..#|###.",
     "i": "0:#|.|#|#|#|#|#",
     "t": "0:.#.|.#.|###|.#.|.#.|.#.|..#",
+    "P": "0:###.|#..#|#..#|###.|#...|#...|#...",
+    "v": "2:#...#|#...#|.#.#.|.#.#.|..#..",
+    "0": "0:.##.|#..#|#..#|#..#|#..#|#..#|.##.",
+    "1": "0:.#.|##.|.#.|.#.|.#.|.#.|###",
+    "2": "0:.##.|#..#|...#|..#.|.#..|#...|####",
+    "3": "0:###.|...#|...#|.##.|...#|...#|###.",
+    "4": "0:#..#|#..#|#..#|####|...#|...#|...#",
+    "5": "0:####|#...|#...|###.|...#|...#|###.",
+    "6": "0:.###|#...|#...|###.|#..#|#..#|.##.",
+    "7": "0:####|...#|..#.|..#.|.#..|.#..|.#..",
+    "8": "0:.##.|#..#|#..#|.##.|#..#|#..#|.##.",
+    "9": "0:.##.|#..#|#..#|.###|...#|...#|###.",
+    "-": "4:###",
+    ".": "6:#",
+    "#": "1:.#.#.|#####|.#.#.|.#.#.|#####|.#.#.",
+    "₽": "0:.###.|.#..#|.###.|.#...|####.|.#...|.#...",
     "А": "0:.##.|#..#|#..#|#..#|####|#..#|#..#",
     "Б": "0:###.|#...|#...|###.|#..#|#..#|###.",
     "В": "0:###.|#..#|#..#|###.|#..#|#..#|###.",
@@ -576,13 +592,14 @@ TYPE = {
     "С": "0:.###|#...|#...|#...|#...|#...|.###",
     "Т": "0:#####|..#..|..#..|..#..|..#..|..#..|..#..",
     "Х": "0:#...#|#...#|.#.#.|..#..|.#.#.|#...#|#...#",
+    "У": "0:#..#|#..#|#..#|.###|...#|..#.|##..",
     "Ч": "0:#..#|#..#|#..#|.###|...#|...#|...#",
     "Ш": "0:#.#.#|#.#.#|#.#.#|#.#.#|#.#.#|#.#.#|#####",
     "а": "2:.##.|...#|.###|#..#|.###",
     "б": "0:..##|##..|#...|###.|#..#|#..#|.##.",
     "в": "2:##.|#.#|##.|#.#|##.",
     "г": "2:###|#..|#..|#..|#..",
-    "д": "2:.##..|.#.#.|.#.#.|#..#.|#####|#...#",
+    "д": "2:..##.|..#.#|.#..#|.#..#|#####|#...#",
     "е": "2:.#.|#.#|###|#..|.##",
     "ё": "0:#.#|...|.#.|#.#|###|#..|.##",
     "ж": "2:#.#.#|.###.|..#..|.###.|#.#.#",
@@ -607,40 +624,20 @@ TYPE = {
     "щ": "2:#.#.#.|#.#.#.|#.#.#.|#.#.#.|######|.....#",
     "ы": "2:#...#|#...#|##..#|#.#.#|##..#",
     "ь": "2:#...|#...|###.|#..#|###.",
+    "ъ": "2:##..|.#..|.##.|.#.#|.##.",
     "э": "2:###.|...#|.###|...#|###.",
     "ю": "2:#..#.|#.#.#|###.#|#.#.#|#..#.",
     "я": "2:.###|#..#|.###|.#.#|#..#",
 }
 NARROW_TYPE = {
     **TYPE,
-    "И": "0:#.#|#.#|#.#|#.#|###|#.#|#.#",
-    "Х": "0:#..#|#..#|.##.|.##.|.##.|#..#|#..#",
+    "Х": "0:#..#|#..#|.##.|.##.|#..#|#..#|#..#",
     "а": "2:##.|..#|.##|#.#|.##",
-    "д": "2:.##.|.#.#|.#.#|####|#..#|#..#",
-    "и": "2:#.#|#.#|###|#.#|#.#",
-    "л": "2:.##|.#.|.##|#.#|#.#",
-    "м": "2:#..#|####|####|#..#|#..#",
+    "д": "2:.##.|.#.#|.#.#|.#.#|####|#..#",
+    "л": "2:..#|.##|#.#|#.#|#.#",
+    "м": "2:#..#|####|#..#|#..#|#..#",
     "о": "2:.#.|#.#|#.#|#.#|.#.",
     "ь": "2:#..|#..|##.|#.#|##.",
-}
-
-HEADER_TYPE = {
-    "Г": "0:#####|#....|#....|#....|#....|#....|#....",
-    "Е": "0:#####|#....|#....|####.|#....|#....|#####",
-    "а": "2:.###.|....#|.####|#...#|.####",
-    "в": "2:####.|#...#|####.|#...#|####.",
-    "д": "2:..###.|..#.#.|.#..#.|.#..#.|######|#....#",
-    "е": "2:.###.|#...#|#####|#....|.####",
-    "ё": "0:.#.#.|.....|.###.|#...#|#####|#....|.####",
-    "з": "2:####.|....#|.###.|....#|####.",
-    "л": "2:..###|.#..#|.#..#|.#..#|#...#",
-    "м": "2:#...#|##.##|#.#.#|#...#|#...#",
-    "н": "2:#...#|#...#|#####|#...#|#...#",
-    "о": "2:.###.|#...#|#...#|#...#|.###.",
-    "р": "2:####.|#...#|#...#|#...#|####.|#....|#....",
-    "ы": "2:#....#|#....#|###..#|#..#.#|###..#",
-    "щ": "2:#..#..#.|#..#..#.|#..#..#.|#..#..#.|########|.......#",
-    "ю": "2:#..###.|#.#...#|###...#|#.#...#|#..###.",
 }
 
 MAIN = {
@@ -707,12 +704,15 @@ def letters(label, alphabet=TYPE, tracking=1):
     return width - tracking, points
 
 
-def caption(draw, x, y, width, label, center=False, alphabet=TYPE):
+def caption(draw, x, y, width, label, center=False, alphabet=TYPE, shadow=INK):
     text_width, points = letters(label, alphabet)
+    if text_width > width and alphabet is TYPE:
+        text_width, points = letters(label, NARROW_TYPE)
     assert text_width <= width, (label, text_width, width)
     left = x + ((width - text_width) // 2 if center else 0)
-    draw.point([(left + a, y + b + 1) for a, b in points], INK)
-    draw.point([(left + a, y + b) for a, b in points], CREAM)
+    ink = {(left + a, y + b) for a, b in points}
+    draw.point(list({(a, b + 1) for a, b in ink} - ink), shadow)
+    draw.point(list(ink), CREAM)
 
 
 def put_sprite(draw, name, center, floor, dark):
@@ -775,7 +775,7 @@ def card(draw, x, y, width, label, icon, board):
         draw.line((x + 7, floor, x + 11, floor), rim)
         put_sprite(draw, icon, x + 15, floor, COUNTER[0])
         put_sprite(draw, "crown", right - 16, floor, COUNTER[0])
-        caption(draw, x + 28, y + 4, width - 56, label, center=True)
+        caption(draw, x + 28, y + 4, width - 56, label, center=True, shadow=BOARDS[board][0])
     else:
         floor = bottom - 2
         group_x = x
@@ -790,7 +790,7 @@ def card(draw, x, y, width, label, icon, board):
         draw.line((group_x + 4, floor + 1, group_x + 12, floor + 1), shelf[2])
         draw.line((group_x + 3, floor, group_x + 5, floor), shelf[0])
         put_sprite(draw, icon, group_x + 7, floor, shadow)
-        caption(draw, group_x + 14, y + 4, right - group_x - 14, label)
+        caption(draw, group_x + 14, y + 4, right - group_x - 14, label, shadow=BOARDS[board][0])
 
 
 def storefront(draw, x, y):
@@ -857,13 +857,13 @@ def home_card(draw, x, y, width, height, label, icon, board):
             storefront(draw, x + width - 58, y + 6)
         else:
             kit_chest(draw, x + width - 55, y + 6)
-        caption(draw, x + 8, y + height - 13, width - 16, label)
+        caption(draw, x + 8, y + height - 13, width - 16, label, shadow=BOARDS[board][0])
     else:
         assert height == 16
         text_width, _ = letters(label)
         group_x = x + ((width - text_width - 16) // 2 if width > 90 else 12)
         put_sprite(draw, icon, group_x + 6, y + 13, BOARDS[board][1])
-        caption(draw, group_x + 16, y + 4, text_width, label)
+        caption(draw, group_x + 16, y + 4, text_width, label, shadow=BOARDS[board][0])
 
 
 def kit_card(draw, x, y, width, label, icon, board):
@@ -877,7 +877,7 @@ def kit_card(draw, x, y, width, label, icon, board):
     available = width - text_left - 1
     text_width, _ = letters(label)
     alphabet = NARROW_TYPE if text_width > available else TYPE
-    caption(draw, x + text_left, y + 4, available, label, alphabet=alphabet)
+    caption(draw, x + text_left, y + 4, available, label, alphabet=alphabet, shadow=BOARDS[board][0])
 
 
 def draw_menu(config_root, relative, cards, *, texture_relative=None):
@@ -922,17 +922,23 @@ def draw_menu(config_root, relative, cards, *, texture_relative=None):
     slots_layer.save(texture, optimize=True)
 
 
+def heading(image, label, alphabet=TYPE):
+    draw = ImageDraw.Draw(image)
+    for y in range(5, 17):
+        draw.line((8, y, image.width - 9, y), image.getpixel((8, y)))
+    width, points = letters(label, alphabet, tracking=2)
+    assert width < image.width - 16
+    left = (image.width - width) // 2
+    top = 10 - (min(y for _, y in points) + max(y for _, y in points)) // 2
+    ink = {(left + x, top + y) for x, y in points}
+    draw.point(list({(x, y + 1) for x, y in ink} - ink), "#252635")
+    draw.point(list(ink), CREAM)
+
+
 def draw_header(name, label):
     with Image.open(GUI / "menu_header/main/menu.png") as original:
         header = original.convert("RGBA")
-    draw = ImageDraw.Draw(header)
-    for y in range(6, 17):
-        draw.line((8, y, header.width - 9, y), header.getpixel((8, y)))
-    width, points = letters(label, HEADER_TYPE, tracking=3)
-    x = (header.width - width - 1) // 2
-    ink = {(x + a + step, 6 + b) for a, b in points for step in (0, 1)}
-    draw.point([(a + 1, b + 1) for a, b in ink], INK)
-    draw.point(list(ink), CREAM)
+    heading(header, label)
     header.save(GUI / f"menu_header/main/{name}.png", optimize=True)
 
 

@@ -86,6 +86,8 @@ def _shop_literals():
         if not c and cur is not None: segs.append((cur, i)); cur = None
     if cur is not None: segs.append((cur, len(cols)))
     gl = [[''.join('#' if on(56 + x, y) else '.' for x in range(a, b)) for y in range(8, 15)] for a, b in segs]
+    if len(gl) != 7 or segs[0][0] != 0 or segs[-1][1] != len(cols):
+        return {}
     return dict(zip('МАГАЗИН', gl))
 SHOP = _shop_literals()
 
@@ -101,7 +103,7 @@ LITERAL = {
 'Ы':['##....##','##....##','####..##','##.##.##','##.##.##','##.##.##','####..##'],
 }
 for ch, rows in LITERAL.items(): GLYPHS[ch] = (rows, 0)
-GLYPHS['Й'] = (['##..##', '.####.'] + SHOP['И'], -2)
+GLYPHS['Й'] = (['##..##', '.####.'] + GLYPHS['И'][0], -2)
 
 def text_bitmap(text):
     """возвращает (ширина, множество (x,y) относительно верха прописных; y может быть <0)"""

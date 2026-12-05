@@ -50,7 +50,34 @@ R.SPRITES['back_arrow'] = ('gold', 'gold', """
     ..a2a....
     ...a.....
     """)
-for name in ('clock', 'mini_star', 'back_arrow'):
+# подарок: коробка с крышкой, лента по центру, бант; свет сверху-слева
+R.SPRITES['gift_box'] = ('ruby', 'gold', """
+    ..aa....aa..
+    .aEDa..aDBa.
+    ..aDCaaCBa..
+    aaaaaEDaaaaa
+    a5554ED4432a
+    a3333DC2221a
+    .a443DC322a.
+    .a433DC321a.
+    .a332DC221a.
+    .a322CB211a.
+    .aaaaaaaaaa.
+    """)
+# закрытая книга: обложка с табличкой, снизу блок страниц
+R.SPRITES['book_closed'] = ('violet', 'paper', """
+    .aaaaaaaaa.
+    a245555554a
+    a24FFFFE43a
+    a24DCCCB33a
+    a244444333a
+    a243333322a
+    a233333221a
+    a2EFFFFFFEa
+    a1DDDDDDDCa
+    .aaaaaaaaa.
+    """)
+for name in ('clock', 'mini_star', 'back_arrow', 'gift_box', 'book_closed'):
     rows = R.SPRITES[name][2].split()
     assert len({len(r) for r in rows}) == 1, (name, [len(r) for r in rows])
 
@@ -93,11 +120,16 @@ def reward(draw, n):
     board = tier(n)
     R.display_face(draw, x, y, w, 16, board)
     outline, shadow, local, mid, light, rim = R.BOARDS[board]
-    # подставка под подарком
-    R.put_sprite(draw, 'mini_star' if n >= 20 else 'small_gift', x + 8, y + 10, shadow)
-    s = str(n)
-    tw = len(s) * 4 - 1
-    digits(draw, s, x + (16 - tw) // 2, y + 10, R.CREAM, outline)
+    if n >= 20:
+        R.put_sprite(draw, 'star', x + 8, y + 13, shadow)
+    else:
+        R.put_sprite(draw, 'gift_box', x + 8, y + 13, shadow)
+    if n == 1:
+        # количество 1 игра не рисует — рисуем «1» как ванильный счётчик: белым, тень 3F3F3F, там же
+        one = ['..#..', '.##..', '..#..', '..#..', '..#..', '..#..', '#####']
+        ink = {(x + 11 + i, y + 9 + j) for j, r in enumerate(one) for i, c in enumerate(r) if c == '#'}
+        draw.point([(a + 1, b + 1) for a, b in ink], '#3F3F3F')
+        draw.point(list(ink), '#FFFFFF')
 
 
 def strip(draw, c, r, label, icon, board, badge=None):
@@ -128,8 +160,8 @@ def draw_free():
     for n in range(1, 22):
         reward(d, n)
     strip(d, 0, 4, 'Visuals', 'key', 'violet')
-    strip(d, 3, 4, 'Награда', 'gift', 'berry', badge='22')
-    strip(d, 6, 4, 'Справка', 'book', 'copper')
+    strip(d, 3, 4, 'Награда', 'gift_box', 'berry')     # «22» пишет количество предмета
+    strip(d, 6, 4, 'Справка', 'book_closed', 'copper')
     return img
 
 
@@ -191,11 +223,10 @@ def redraw_backs():
 
 if __name__ == '__main__':
     old = Image.open(GUI / 'slots/free/main.png').convert('RGBA')
-    loc = find_plate(old)
-    plate = old.crop((loc[0], loc[1], loc[0] + loc[2], loc[1] + 18))
+    loc = (61, 107, 54)                                # место плашки «Назад» в free/* (слоты 48–50)
     for rel in ('free/main', 'free/second'):
         img = draw_free()
-        img.alpha_composite(plate, loc[:2])            # старая плашка — на месте, её перерисует redraw_backs
+        img.alpha_composite(back_plate(loc[2]), loc[:2])
         for t in RT.find_tiles(img):
             RT.round_tile(img, *t)
         assert img.getbbox()[2] == old.getbbox()[2], (rel, img.getbbox(), old.getbbox())

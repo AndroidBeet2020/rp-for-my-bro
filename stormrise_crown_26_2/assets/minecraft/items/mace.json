@@ -1,0 +1,41 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/mace"
+    },
+    "entries": [
+      {
+        "threshold": 22605,
+        "model": {
+          "type": "minecraft:model",
+          "model": "stormrise:item/crown/armor-mace"
+        }
+      },
+      {
+        "threshold": 22606,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/mace"
+        }
+      },
+      {
+        "threshold": 22661,
+        "model": {
+          "type": "minecraft:model",
+          "model": "stormrise:item/crown/winter-winter_mace"
+        }
+      },
+      {
+        "threshold": 22662,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/mace"
+        }
+      }
+    ]
+  }
+}

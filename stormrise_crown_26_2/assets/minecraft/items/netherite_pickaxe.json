@@ -1,0 +1,111 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "fallback": {
+      "type": "minecraft:range_dispatch",
+      "property": "minecraft:custom_model_data",
+      "index": 0,
+      "fallback": {
+        "type": "minecraft:model",
+        "model": "minecraft:item/netherite_pickaxe"
+      },
+      "entries": [
+        {
+          "threshold": 7103,
+          "model": {
+            "type": "minecraft:model",
+            "model": "stormwinter:item/season/pickaxe"
+          }
+        },
+        {
+          "threshold": 7104,
+          "model": {
+            "type": "minecraft:model",
+            "model": "minecraft:item/netherite_pickaxe"
+          }
+        }
+      ]
+    },
+    "entries": [
+      {
+        "threshold": 22631,
+        "model": {
+          "type": "minecraft:model",
+          "model": "stormrise:item/crown/instruments-pickaxe"
+        }
+      },
+      {
+        "threshold": 22632,
+        "model": {
+          "type": "minecraft:range_dispatch",
+          "property": "minecraft:custom_model_data",
+          "index": 0,
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "minecraft:item/netherite_pickaxe"
+          },
+          "entries": [
+            {
+              "threshold": 7103,
+              "model": {
+                "type": "minecraft:model",
+                "model": "stormwinter:item/season/pickaxe"
+              }
+            },
+            {
+              "threshold": 7104,
+              "model": {
+                "type": "minecraft:model",
+                "model": "minecraft:item/netherite_pickaxe"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "threshold": 22663,
+        "model": {
+          "type": "minecraft:model",
+          "model": "stormrise:item/crown/winter-winter_pickaxe"
+        }
+      },
+      {
+        "threshold": 22664,
+        "model": {
+          "type": "minecraft:model",
+          "model": "stormrise:item/crown/winter-winter_pickaxe_silk"
+        }
+      },
+      {
+        "threshold": 22665,
+        "model": {
+          "type": "minecraft:range_dispatch",
+          "property": "minecraft:custom_model_data",
+          "index": 0,
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "minecraft:item/netherite_pickaxe"
+          },
+          "entries": [
+            {
+              "threshold": 7103,
+              "model": {
+                "type": "minecraft:model",
+                "model": "stormwinter:item/season/pickaxe"
+              }
+            },
+            {
+              "threshold": 7104,
+              "model": {
+                "type": "minecraft:model",
+                "model": "minecraft:item/netherite_pickaxe"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

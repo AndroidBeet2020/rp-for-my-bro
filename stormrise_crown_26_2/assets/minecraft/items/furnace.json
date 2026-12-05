@@ -1,0 +1,55 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:block/furnace"
+    },
+    "entries": [
+      {
+        "threshold": 22623,
+        "model": {
+          "type": "minecraft:model",
+          "model": "stormrise:item/crown/furnace-furnace1"
+        }
+      },
+      {
+        "threshold": 22624,
+        "model": {
+          "type": "minecraft:model",
+          "model": "stormrise:item/crown/furnace-furnace2"
+        }
+      },
+      {
+        "threshold": 22625,
+        "model": {
+          "type": "minecraft:model",
+          "model": "stormrise:item/crown/furnace-furnace3"
+        }
+      },
+      {
+        "threshold": 22626,
+        "model": {
+          "type": "minecraft:model",
+          "model": "stormrise:item/crown/furnace-furnace4"
+        }
+      },
+      {
+        "threshold": 22627,
+        "model": {
+          "type": "minecraft:model",
+          "model": "stormrise:item/crown/furnace-furnace5"
+        }
+      },
+      {
+        "threshold": 22628,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:block/furnace"
+        }
+      }
+    ]
+  }
+}

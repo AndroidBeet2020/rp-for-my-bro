@@ -218,6 +218,8 @@ class Ico:
     def put(s, x, y, c):
         if 0 <= x < s.n and 0 <= y < s.n: s.px[x, y] = tuple(c) + (255,)
 
+    DITHER = True; STEPS = 8; OUT_MIX = (0.32, 0.5)   # winter_icons смягчает: без дизеринга, меньше ступеней
+
     def shape(s, mask, base, outline=True, flat=False, glow=None):
         """Мягкое затенение: рампа с цветовым сдвигом (тени в фиолетовый, свет в тёплый),
         нормаль из размытой маски, дизеринг между ступенями, цветная (не чёрная) обводка."""
@@ -228,7 +230,7 @@ class Ico:
                     q = (x + dx, y + dy)
                     if q not in mask:
                         lit = (dx < 0 or dy < 0)
-                        s.put(q[0], q[1], mix(shade(base, 0.5 if lit else 0.36), OUT, 0.32 if lit else 0.5))
+                        s.put(q[0], q[1], mix(shade(base, 0.5 if lit else 0.36), OUT, s.OUT_MIX[0] if lit else s.OUT_MIX[1]))
         if flat:
             for (x, y) in mask: s.put(x, y, base)
             return s
@@ -242,9 +244,9 @@ class Ico:
             t = 0.52 + 0.85 * lit - 0.2 * (y - y0) / max(1, y1 - y0) 
             t += 0.12 * (depth >= 9)
             # ступени + дизеринг 2x2
-            steps = 8; v = max(0.0, min(0.999, t)) * (steps - 1)
+            steps = s.STEPS; v = max(0.0, min(0.999, t)) * (steps - 1)
             lo = int(v); fr = v - lo
-            thr = 0.5 + (0.18 if (x + y) & 1 else -0.18)
+            thr = 0.5 + ((0.18 if (x + y) & 1 else -0.18) if s.DITHER else 0)
             k = lo + (1 if fr > thr else 0)
             s.put(x, y, ramp(base, k / (steps - 1)))
         return s

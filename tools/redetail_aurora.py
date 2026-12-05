@@ -40,29 +40,30 @@ SPHERE_TILES = {"north": 28, "south": 27, "east": 28, "west": 27, "up": 29, "dow
 
 
 def paint_sphere_atlas(image):
-    for cell, dark, body, light, mint, bright in (
-        (27, "#433A72", "#5E589F", "#776BBC", "#55C6BE", "#B6E9CE"),
-        (28, "#34335E", "#48417D", "#5A508E", "#3B9A9F", "#7DD2BE"),
+    for cell, violet, lilac, gleam, teal, mint, deep in (
+        (27, "#8C65BD", "#BC8FE6", "#F2DDF7", "#51B5B4", "#86D5C4", "#357989"),
+        (28, "#634B96", "#9470BC", "#C7ACDC", "#398F9C", "#61BDB3", "#2C5773"),
     ):
-        tile = Image.new("RGB", (16, 16), body)
+        tile = Image.new("RGB", (16, 16), violet)
         draw = ImageDraw.Draw(tile)
-        draw.polygon(((0, 0), (12, 0), (12, 3), (8, 3), (8, 5),
-                      (5, 5), (5, 8), (0, 8)), fill=light)
-        draw.polygon(((0, 9), (4, 9), (4, 10), (8, 10), (8, 9),
-                      (11, 9), (11, 7), (14, 7), (14, 5), (15, 5),
-                      (15, 9), (13, 9), (13, 11), (10, 11), (10, 12),
-                      (5, 12), (5, 11), (0, 11)), fill=mint)
-        draw.polygon(((0, 13), (7, 13), (7, 14), (11, 14), (11, 12),
-                      (14, 12), (14, 10), (15, 10), (15, 15), (0, 15)), fill=dark)
-        draw.polygon(((4, 4), (7, 4), (7, 5), (6, 5), (6, 6), (4, 6)), fill=bright)
+        draw.polygon(((0, 0), (12, 0), (12, 3), (9, 3), (9, 5),
+                      (6, 5), (6, 6), (3, 6), (3, 7), (0, 7)), fill=lilac)
+        draw.polygon(((0, 8), (4, 8), (4, 9), (8, 9), (8, 8), (11, 8),
+                      (11, 7), (15, 7), (15, 15), (0, 15)), fill=teal)
+        draw.polygon(((0, 8), (4, 8), (4, 9), (8, 9), (8, 8), (11, 8),
+                      (11, 7), (15, 7), (15, 8), (12, 8), (12, 9),
+                      (9, 9), (9, 10), (4, 10), (4, 9), (0, 9)), fill=mint)
+        draw.polygon(((0, 13), (7, 13), (7, 14), (11, 14), (11, 13),
+                      (13, 13), (13, 11), (15, 11), (15, 15), (0, 15)), fill=deep)
+        draw.polygon(((4, 4), (6, 4), (6, 5), (4, 5), (4, 6), (3, 6), (3, 5), (4, 5)), fill=gleam)
         image.paste(tile, (cell % 8 * 16, cell // 8 * 16))
-    top = Image.new("RGB", (16, 16), "#776BBC")
+    top = Image.new("RGB", (16, 16), "#9D73CB")
     draw = ImageDraw.Draw(top)
     draw.polygon(((0, 0), (12, 0), (12, 5), (10, 5), (10, 8),
-                  (7, 8), (7, 10), (0, 10)), fill="#9584CB")
-    draw.polygon(((5, 4), (9, 4), (9, 5), (8, 5), (8, 6), (5, 6)), fill="#C5B9E0")
+                  (7, 8), (7, 10), (0, 10)), fill="#C595DE")
+    draw.line((6, 7, 8, 7), fill="#F2DDF7")
     image.paste(top, (80, 48))
-    image.paste("#433A72", (96, 48, 112, 64))
+    image.paste("#357989", (96, 48, 112, 64))
 
 
 def build_atlas():
@@ -230,10 +231,10 @@ def aurora_crown(model, rotation):
     ], rotation)
 
 
-def orb_slice(y0, y1, z0, z1, radius):
-    x0, x1 = 8 - radius, 8 + radius
-    # Project each tile across a whole side so the pattern follows the shape.
-    # The geometry stays inside each tile's outer pixels to avoid adjacent tiles.
+def sphere_core_faces(part):
+    x0, y0, z0 = part["from"]
+    x1, y1, z1 = part["to"]
+    # Project one continuous color pattern across the original overlapping core pieces.
     side_uvs = {
         "north": (16 - x1, 16 - y1, 16 - x0, 16 - y0),
         "south": (x0, 16 - y1, x1, 16 - y0),
@@ -247,24 +248,30 @@ def orb_slice(y0, y1, z0, z1, radius):
         cell = SPHERE_TILES[face]
         u, v = cell % 8 * 2, cell // 8 * 2
         orb_faces[face] = {"uv": [u + u0 / 8, v + v0 / 8, u + u1 / 8, v + v1 / 8], "texture": "#t"}
-    return {"from": [x0, y0, z0], "to": [x1, y1, z1], "faces": orb_faces}
+    return orb_faces
 
 
 def aurora_sphere(model, _rotation):
-    # Each horizontal tier is one stepped octagon. Strips touch edge to edge.
-    cap = ((5.5, 10.5, 2.5),)
-    shoulder = ((4, 5, 2.5), (5, 11, 4), (11, 12, 2.5))
-    middle = ((3, 4, 3), (4, 5.25, 4), (5.25, 10.75, 5), (10.75, 12, 4), (12, 13, 3))
-    equator = ((2.5, 4, 3), (4, 5.25, 4.5), (5.25, 10.75, 5.5), (10.75, 12, 4.5), (12, 13.5, 3))
-    model["elements"] = [
-        orb_slice(y0, y1, z0, z1, radius)
-        for y0, y1, strips in (
-            (2.5, 3.65, cap), (3.65, 4.85, shoulder), (4.85, 6.25, middle),
-            (6.25, 9.75, equator), (9.75, 11.15, middle),
-            (11.15, 12.35, shoulder), (12.35, 13.5, cap),
-        )
-        for z0, z1, radius in strips
-    ]
+    for part in model["elements"][:5]:
+        part["faces"] = sphere_core_faces(part)
+    for parts, material in (
+        (model["elements"][5:9], "gold"),
+        (model["elements"][9:13], "ice"),
+        (model["elements"][13:], "aqua"),
+    ):
+        for part in parts:
+            part["faces"] = faces(material)
+
+    # Cut the tips of the four original floating shards into smaller facets.
+    for part in model["elements"][13:]:
+        x0, y0, z0 = part["from"]
+        x1, y1, z1 = part["to"]
+        part["from"][1] = round(y0 + .28, 4)
+        part["to"][1] = round(y1 - .34, 4)
+        box(model, (x0 + .18, y0, z0 + .18), (x1 - .18, part["from"][1], z1 - .18),
+            "aqua", part["rotation"])
+        box(model, (x0 + .16, part["to"][1], z0 + .16), (x1 - .16, y1, z1 - .16),
+            "edge", part["rotation"])
 
 
 DETAILS = {
@@ -279,14 +286,11 @@ def rebuild(name, source):
     assert original["textures"]["t"] == original_texture
     model = deepcopy(original)
     model["textures"]["t"] = ATLAS_NAME
-    for index, part in enumerate(model["elements"]):
-        coords = part["faces"]["north"]["uv"]
-        if name == "sphere":
-            material = ("violet" if index % 2 == 0 else "ice") if index < 5 else (
-                "gold" if index < 9 else "metal" if index < 13 else "aqua")
-        else:
+    if name != "sphere":
+        for part in model["elements"]:
+            coords = part["faces"]["north"]["uv"]
             material = LOOKUP[(int(coords[0]) // 2, int(coords[1]) // 2)]
-        part["faces"] = faces(material)
+            part["faces"] = faces(material)
     DETAILS[name](model, original["elements"][0].get("rotation"))
     assert {key: value for key, value in model["display"].items() if key != "gui"} == {
         key: value for key, value in original["display"].items() if key != "gui"

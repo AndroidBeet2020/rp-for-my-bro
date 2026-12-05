@@ -38,16 +38,6 @@ BOARDS = {
 }
 COUNTER = ("#362638", "#754540", "#BE8557", "#E1AC73")
 
-# Insets for successive scanlines, with separate curves for each end of the card.
-CHAMFER = ((4, 2, 1, 1, 0), (1, 1, 0))
-ROUND = ((3, 1, 1, 0), (1, 1, 0))
-LEAN = ((5, 3, 2, 1, 0), (2, 1, 0))
-ARCH = ((3, 2, 1, 0), (3, 2, 1, 0))
-FACE_SHAPES = {
-    "pine": (ROUND, CHAMFER), "berry": (ROUND, ARCH), "blue": (CHAMFER, ROUND),
-    "copper": (LEAN, CHAMFER), "teal": (CHAMFER, ARCH), "violet": (ARCH, ROUND),
-    "amber": (LEAN, ROUND), "red": (ARCH, CHAMFER),
-}
 LIGHT_SPREAD = {
     "pine": 1, "berry": 3, "blue": -2, "copper": -4,
     "teal": 4, "violet": 1, "amber": -3, "red": -1,
@@ -731,23 +721,14 @@ def put_sprite(draw, name, center, floor, dark):
                 draw.point((left + x, top + y), ramp[pixel])
 
 
-def edge_insets(profile, height):
-    top, bottom = profile
-    return (*top, *(0,) * (height - len(top) - len(bottom)), *reversed(bottom))
-
-
 def display_face(draw, x, y, width, height, board):
     outline, shadow, local, mid, light, rim = BOARDS[board]
-    left_profile, right_profile = (edge_insets(profile, height) for profile in FACE_SHAPES[board])
     right = x + width - 1
     spread = LIGHT_SPREAD[board]
-    for row, (left_inset, right_inset) in enumerate(zip(left_profile, right_profile)):
+    draw.rectangle((x, y, right, y + height - 1), fill=outline)
+    left_edge, right_edge = x + 1, right - 1
+    for row in range(1, height - 1):
         yy = y + row
-        draw.line((x + left_inset, yy, right - right_inset, yy), outline)
-        if row in (0, height - 1):
-            continue
-        left_edge = x + max(left_inset + 1, left_profile[row - 1], left_profile[row + 1])
-        right_edge = right - max(right_inset + 1, right_profile[row - 1], right_profile[row + 1])
         start = left_edge
         bands = tuple(end + spread for end in LIGHT_STEPS[row * 16 // height])
         for end, color in zip((*bands, 52), (light, mid, local, shadow)):

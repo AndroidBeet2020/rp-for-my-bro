@@ -215,14 +215,27 @@ def draw_back(gui, legacy, nav):
             continue
         x, y, width = location
         image = load(path)
-        draw = ImageDraw.Draw(image)
-        for row in range(y + 5, y + 15):
-            draw.line((x + 4, row, x + width - 5, row), image.getpixel((x + 3, row)))
+        plate = Image.new("RGBA", (width, 18), "#2D2634")
+        draw = ImageDraw.Draw(plate)
+        draw.rectangle((1, 1, width - 2, 16), fill="#695361")
+        draw.rectangle((2, 3, width - 3, 15), fill="#473C4C")
+        draw.rectangle((3, 4, width - 4, 13), fill="#524454")
+        draw.line((2, 2, width - 3, 2), "#9A765A")
+        draw.line((2, 2, 9, 2), "#C49A6B")
+        draw.line((2, 3, 2, 12), "#795F69")
+        draw.line((2, 15, width - 3, 15), "#352A3A")
         alphabet = NARROW if width == 36 else REGULAR
         tw, _ = art.letters("Назад", alphabet)
-        left = x + (width - tw - 6) // 2
-        draw.polygon(((left, y + 9), (left + 2, y + 7), (left + 2, y + 11)), art.CREAM)
-        art.caption(draw, left + 6, y + 5, tw, "Назад", alphabet=alphabet, shadow="#252635")
+        left = (width - tw - 8) // 2
+        arrow = ((left, 9), (left + 3, 6), (left + 3, 8), (left + 5, 8),
+                 (left + 5, 10), (left + 3, 10), (left + 3, 12))
+        draw.polygon([(ax, ay + 1) for ax, ay in arrow], "#352A3A")
+        draw.polygon(arrow, "#FFD500")
+        draw.point((left + 2, 7), "#FFF3DC")
+        art.caption(draw, left + 8, 5, tw, "Назад", alphabet=alphabet, shadow="#352A3A")
+        # Keep the existing overlay's silhouette so its glyph advance stays identical.
+        plate.putalpha(image.crop((x, y, x + width, y + 18)).getchannel("A"))
+        image.paste(plate, (x, y))
         save(image, path)
 
 
@@ -281,6 +294,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("bmenu", type=Path)
     parser.add_argument("navigation_bmenu", type=Path)
+    parser.add_argument("--plates-only", action="store_true", help="refresh card and back plate geometry")
     opts = parser.parse_args()
     gui = art.GUI
     art.draw_menu(opts.bmenu, "kits/main", art.KITS)
@@ -290,10 +304,12 @@ def main():
     art.draw_menu(opts.navigation_bmenu, "main/menu", art.HOME, texture_relative=f"main/{art.HOME_FONT}")
     art.draw_menu(opts.navigation_bmenu, "main/sections", art.SECTIONS, texture_relative=f"main/{art.SECTIONS_FONT}")
     draw_old_layouts(gui, opts.bmenu)
-    draw_legacy_cards(gui, opts.bmenu)
+    if not opts.plates_only:
+        draw_legacy_cards(gui, opts.bmenu)
     draw_back(gui, opts.bmenu, opts.navigation_bmenu)
-    draw_titles(gui)
-    draw_illustrated_plates(gui)
+    if not opts.plates_only:
+        draw_titles(gui)
+        draw_illustrated_plates(gui)
 
 
 if __name__ == "__main__":

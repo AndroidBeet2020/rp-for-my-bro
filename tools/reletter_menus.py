@@ -12,46 +12,6 @@ from PIL import Image, ImageDraw
 import redraw_stormrise_menus as art
 
 
-HEADERS = {
-    "crafts": {
-        "elytra": "Элитры", "frostball": "Снежок", "hurricane_feather": "Перо урагана",
-        "ice_mirror": "Ледяное зеркало", "main": "Крафты", "snow_anchor": "Снежный якорь",
-        "snow_grenade": "Снежная граната", "snow_trap": "Снежная ловушка",
-        "storm_shard": "Осколок грозы", "winter_trap": "Зимняя трапка",
-    },
-    "donate": {"groups": "Привилегии", "main": "Донат"},
-    "else": {"confirm": "Подтверждение"},
-    "enchants": {
-        "armor": "Чары брони", "main": "Зачарования", "tools": "Чары инструментов",
-        "weapon": "Чары оружия",
-    },
-    "free": {"main": "Бесплатный донат", "second": "Бесплатный донат"},
-    "kits": {
-        "arhont": "Набор Архонт", "astral": "Набор Астрал", "diablo": "Набор Диабло",
-        "gertsog": "Набор Герцог", "hranitel": "Набор Хранитель", "imperator": "Набор Император",
-        "iskatel": "Набор Искатель", "knyaz": "Набор Князь", "main": "Наборы",
-        "plus": "Набор Плюс", "pluspro": "Набор Плюс про", "providets": "Набор Провидец",
-        "pvp": "Набор PvP", "rabbit": "Набор Rabbit", "sponsor": "Набор Спонсор",
-        "start": "Стартовый набор", "strannik": "Набор Странник", "titan": "Набор Титан",
-        "winter": "Набор Винтер",
-    },
-    "main": {
-        "all_sections": "Ещё разделы", "front": "Главное меню", "help": "Помощь",
-        "menu": "Главное меню", "salary": "Зарплата", "sections": "Ещё разделы",
-        "titles": "Титулы", "titles2": "Титулы", "warps": "Варпы",
-    },
-    "shop": {
-        "armor": "Броня", "arrows": "Стрелы", "balls": "Шары", "bubenchik": "Шары",
-        "consumables": "Расходники", "crown": "Донат-магазин", "exchange": "Обмен на кроны",
-        "furnace": "Печки", "instruments": "Инструменты", "mystics": "Мистики",
-        "potions": "Зелья", "premium_kits": "Премиум-наборы",
-        "premium_kits_razor": "Набор Разорителя", "season": "Северное сияние",
-        "server": "За монеты", "shars": "Шары", "spawners": "Спавнеры",
-        "storm_items": "Предметы", "traps": "Ловушки", "weapons": "Оружие",
-        "winter": "Зимние предметы",
-    },
-}
-
 EXTRA = {
     "Э": "0:###.|...#|...#|.###|...#|...#|###.",
     "D": "0:###.|#..#|#..#|#..#|#..#|#..#|###.",
@@ -74,22 +34,6 @@ def load(path):
 
 def save(image, path):
     image.save(path, optimize=True)
-
-
-def draw_titles(gui):
-    paths = {f"{group}/{name}.png" for group, titles in HEADERS.items() for name in titles}
-    assert paths == {p.relative_to(gui / "menu_header").as_posix()
-                     for p in (gui / "menu_header").glob("*/*.png")}
-    for group, entries in HEADERS.items():
-        for name, label in entries.items():
-            path = gui / "menu_header" / group / f"{name}.png"
-            original = load(path)
-            art.heading(original, label, REGULAR)
-            save(original, path)
-    path = gui / "shop/main/header.png"
-    original = load(path)
-    art.heading(original, "Магазин", REGULAR)
-    save(original, path)
 
 
 def old_main_layout(bmenu):
@@ -308,7 +252,6 @@ def main():
         draw_legacy_cards(gui, opts.bmenu)
     draw_back(gui, opts.bmenu, opts.navigation_bmenu)
     if not opts.plates_only:
-        draw_titles(gui)
         draw_illustrated_plates(gui)
 
 

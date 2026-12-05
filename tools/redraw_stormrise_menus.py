@@ -630,6 +630,25 @@ NARROW_TYPE = {
     "ь": "2:#..|#..|##.|#.#|##.",
 }
 
+HEADER_TYPE = {
+    "Г": "0:#####|#....|#....|#....|#....|#....|#....",
+    "Е": "0:#####|#....|#....|####.|#....|#....|#####",
+    "а": "2:.###.|....#|.####|#...#|.####",
+    "в": "2:####.|#...#|####.|#...#|####.",
+    "д": "2:..###.|..#.#.|.#..#.|.#..#.|######|#....#",
+    "е": "2:.###.|#...#|#####|#....|.####",
+    "ё": "0:.#.#.|.....|.###.|#...#|#####|#....|.####",
+    "з": "2:####.|....#|.###.|....#|####.",
+    "л": "2:..###|.#..#|.#..#|.#..#|#...#",
+    "м": "2:#...#|##.##|#.#.#|#...#|#...#",
+    "н": "2:#...#|#...#|#####|#...#|#...#",
+    "о": "2:.###.|#...#|#...#|#...#|.###.",
+    "р": "2:####.|#...#|#...#|#...#|####.|#....|#....",
+    "ы": "2:#....#|#....#|###..#|#..#.#|###..#",
+    "щ": "2:#..#..#.|#..#..#.|#..#..#.|#..#..#.|########|.......#",
+    "ю": "2:#..###.|#.#...#|###...#|#.#...#|#..###.",
+}
+
 MAIN = {
     "donate_tile": ("Донат", "gem", "berry"), "kits_tile": ("Наборы", "crate", "violet"),
     "shop_tile": ("Магазин", "emerald", "pine"), "warps_tile": ("Варпы", "orb", "blue"),
@@ -903,23 +922,17 @@ def draw_menu(config_root, relative, cards, *, texture_relative=None):
     slots_layer.save(texture, optimize=True)
 
 
-def heading(image, label, alphabet=TYPE):
-    draw = ImageDraw.Draw(image)
-    for y in range(5, 17):
-        draw.line((8, y, image.width - 9, y), image.getpixel((8, y)))
-    width, points = letters(label, alphabet, tracking=2)
-    assert width < image.width - 16
-    left = (image.width - width) // 2
-    top = 10 - (min(y for _, y in points) + max(y for _, y in points)) // 2
-    ink = {(left + x, top + y) for x, y in points}
-    draw.point(list({(x, y + 1) for x, y in ink} - ink), "#252635")
-    draw.point(list(ink), CREAM)
-
-
 def draw_header(name, label):
     with Image.open(GUI / "menu_header/main/menu.png") as original:
         header = original.convert("RGBA")
-    heading(header, label)
+    draw = ImageDraw.Draw(header)
+    for y in range(6, 17):
+        draw.line((8, y, header.width - 9, y), header.getpixel((8, y)))
+    width, points = letters(label, HEADER_TYPE, tracking=3)
+    x = (header.width - width - 1) // 2
+    ink = {(x + a + step, 6 + b) for a, b in points for step in (0, 1)}
+    draw.point([(a + 1, b + 1) for a, b in ink], INK)
+    draw.point(list(ink), CREAM)
     header.save(GUI / f"menu_header/main/{name}.png", optimize=True)
 
 

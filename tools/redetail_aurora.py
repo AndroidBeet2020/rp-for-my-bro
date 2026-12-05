@@ -36,6 +36,33 @@ LOOKUP = {
     (1, 1): "indigo", (2, 1): "leather", (3, 1): "metal", (4, 1): "metal",
     (5, 1): "ruby", (6, 1): "indigo", (0, 2): "edge",
 }
+SPHERE_TILES = {"north": 28, "south": 27, "east": 28, "west": 27, "up": 29, "down": 30}
+
+
+def paint_sphere_atlas(image):
+    for cell, dark, body, light, mint, bright in (
+        (27, "#433A72", "#5E589F", "#776BBC", "#55C6BE", "#B6E9CE"),
+        (28, "#34335E", "#48417D", "#5A508E", "#3B9A9F", "#7DD2BE"),
+    ):
+        tile = Image.new("RGB", (16, 16), body)
+        draw = ImageDraw.Draw(tile)
+        draw.polygon(((0, 0), (12, 0), (12, 3), (8, 3), (8, 5),
+                      (5, 5), (5, 8), (0, 8)), fill=light)
+        draw.polygon(((0, 9), (4, 9), (4, 10), (8, 10), (8, 9),
+                      (11, 9), (11, 7), (14, 7), (14, 5), (15, 5),
+                      (15, 9), (13, 9), (13, 11), (10, 11), (10, 12),
+                      (5, 12), (5, 11), (0, 11)), fill=mint)
+        draw.polygon(((0, 13), (7, 13), (7, 14), (11, 14), (11, 12),
+                      (14, 12), (14, 10), (15, 10), (15, 15), (0, 15)), fill=dark)
+        draw.polygon(((4, 4), (7, 4), (7, 5), (6, 5), (6, 6), (4, 6)), fill=bright)
+        image.paste(tile, (cell % 8 * 16, cell // 8 * 16))
+    top = Image.new("RGB", (16, 16), "#776BBC")
+    draw = ImageDraw.Draw(top)
+    draw.polygon(((0, 0), (12, 0), (12, 5), (10, 5), (10, 8),
+                  (7, 8), (7, 10), (0, 10)), fill="#9584CB")
+    draw.polygon(((5, 4), (9, 4), (9, 5), (8, 5), (8, 6), (5, 6)), fill="#C5B9E0")
+    image.paste(top, (80, 48))
+    image.paste("#433A72", (96, 48, 112, 64))
 
 
 def build_atlas():
@@ -65,6 +92,7 @@ def build_atlas():
                 draw.line((8, 10, 13, 10), dark if variant != 2 else body)
             cell = row * 3 + variant
             image.paste(tile, (cell % 8 * 16, cell // 8 * 16))
+    paint_sphere_atlas(image)
     return image
 
 
@@ -117,6 +145,13 @@ def aurora_sword(model, rotation):
     for y in (7.2, 8.4, 9.6, 10.8, 12):
         hardpoint(model, 8, y, .36, "aqua", rotation, .69 if y < 10.9 else .62)
     hardpoint(model, 8, 5.2, .88, "aqua", rotation, 1.57)
+    # Keep the guard and grip fixed while giving the upper blade a longer taper.
+    for element in model["elements"]:
+        for bound in ("from", "to"):
+            y = element[bound][1]
+            element[bound][1] = round(y + max(y - 6.25, 0) * .30, 4)
+    model["display"]["gui"]["scale"] = [.90, .90, .90]
+    model["display"]["gui"]["translation"] = [-.50, -.50, 0]
 
 
 def aurora_axe(model, rotation):
@@ -150,21 +185,35 @@ def aurora_pickaxe(model, rotation):
 
 
 def aurora_staff(model, rotation):
+    model["elements"] = model["elements"][:6]
     add_parts(model, [
-        ((7.24, -10.0, 7.24), (8.76, -6.0, 8.76), "leather"),
-        ((7.18, -5.0, 7.18), (8.82, -1.0, 8.82), "leather"),
-        ((7.17, 7.8, 7.17), (8.83, 8.65, 8.83), "metal"),
-        ((6.1, 9.37, 6.1), (9.9, 9.82, 9.9), "gold"),
-        ((6.4, 11.4, 6.4), (9.6, 13.75, 9.6), "aqua"),
-        ((6.79, 13.75, 6.79), (9.21, 14.32, 9.21), "edge"),
+        ((7.24, -9.75, 7.24), (8.76, -5.55, 8.76), "leather"),
+        ((7.18, -4.75, 7.18), (8.82, -.55, 8.82), "leather"),
+        ((7.0, 7.65, 7.0), (9.0, 9.42, 9.0), "metal"),
+        ((6.7, 8.9, 6.85), (9.3, 9.55, 9.15), "gold"),
+        ((5.5, 9.55, 7.13), (10.5, 10.65, 8.87), "indigo"),
+        ((6.15, 10.65, 7.35), (9.85, 11.15, 8.65), "metal"),
+        ((4.85, 10.0, 7.2), (6.2, 11.85, 8.8), "ice"),
+        ((9.8, 10.0, 7.2), (11.15, 11.85, 8.8), "ice"),
+        ((4.22, 11.75, 7.22), (5.66, 14.75, 8.78), "ice"),
+        ((10.34, 11.75, 7.22), (11.78, 14.75, 8.78), "ice"),
+        ((4.32, 14.75, 7.35), (5.84, 16.25, 8.65), "edge"),
+        ((10.16, 14.75, 7.35), (11.68, 16.25, 8.65), "edge"),
+        ((5.02, 16.25, 7.5), (6.17, 17.45, 8.5), "edge"),
+        ((9.83, 16.25, 7.5), (10.98, 17.45, 8.5), "edge"),
+        ((4.64, 12.35, 7.02), (5.2, 14.48, 7.28), "violet"),
+        ((10.8, 12.35, 8.72), (11.36, 14.48, 8.98), "violet"),
     ], rotation)
-    for start, end in (
-        ((5.95, 11.3, 7.43), (6.44, 13.5, 8.57)),
-        ((9.56, 11.3, 7.43), (10.05, 13.5, 8.57)),
-        ((7.43, 11.3, 5.95), (8.57, 13.5, 6.44)),
-        ((7.43, 11.3, 9.56), (8.57, 13.5, 10.05)),
-    ):
-        box(model, start, end, "metal", rotation)
+    add_parts(model, [
+        ((7.7, 11.95, 7.6), (8.3, 12.62, 8.4), "violet"),
+        ((7.28, 12.62, 7.2), (8.72, 13.27, 8.8), "ice"),
+        ((6.92, 13.27, 7.02), (9.08, 14.72, 8.98), "aqua"),
+        ((7.27, 14.72, 7.25), (8.73, 15.58, 8.75), "ice"),
+        ((7.71, 15.58, 7.56), (8.29, 16.25, 8.44), "edge"),
+        ((7.5, 13.33, 8.98), (8.32, 14.72, 9.14), "ice"),
+    ], rotation)
+    model["display"]["gui"]["scale"] = [.64, .64, .64]
+    model["display"]["gui"]["translation"] = [2.01, 2.01, 0]
 
 
 def aurora_crown(model, rotation):
@@ -181,20 +230,41 @@ def aurora_crown(model, rotation):
     ], rotation)
 
 
-def aurora_sphere(model, rotation):
-    for start, end in (
-        ((5.0, 5.35, 4.02), (11.0, 6.02, 4.38)),
-        ((5.0, 5.35, 11.62), (11.0, 6.02, 11.98)),
-        ((6.6, 10.55, 4.05), (9.4, 11.08, 4.48)),
-        ((6.6, 10.55, 11.52), (9.4, 11.08, 11.95)),
-    ):
-        box(model, start, end, "gold")
-    add_parts(model, [
-        ((6.6, 6.5, 3.98), (9.4, 9.5, 4.42), "indigo"),
-        ((6.95, 7.04, 3.77), (9.05, 8.96, 4.20), "aqua"),
-        ((6.6, 6.5, 11.58), (9.4, 9.5, 12.02), "indigo"),
-        ((6.95, 7.04, 11.8), (9.05, 8.96, 12.23), "violet"),
-    ], rotation)
+def orb_slice(y0, y1, z0, z1, radius):
+    x0, x1 = 8 - radius, 8 + radius
+    # Project each tile across a whole side so the pattern follows the shape.
+    # The geometry stays inside each tile's outer pixels to avoid adjacent tiles.
+    side_uvs = {
+        "north": (16 - x1, 16 - y1, 16 - x0, 16 - y0),
+        "south": (x0, 16 - y1, x1, 16 - y0),
+        "east": (z1, 16 - y1, z0, 16 - y0),
+        "west": (16 - z0, 16 - y1, 16 - z1, 16 - y0),
+        "up": (x0, z0, x1, z1),
+        "down": (x0, 16 - z1, x1, 16 - z0),
+    }
+    orb_faces = {}
+    for face, (u0, v0, u1, v1) in side_uvs.items():
+        cell = SPHERE_TILES[face]
+        u, v = cell % 8 * 2, cell // 8 * 2
+        orb_faces[face] = {"uv": [u + u0 / 8, v + v0 / 8, u + u1 / 8, v + v1 / 8], "texture": "#t"}
+    return {"from": [x0, y0, z0], "to": [x1, y1, z1], "faces": orb_faces}
+
+
+def aurora_sphere(model, _rotation):
+    # Each horizontal tier is one stepped octagon. Strips touch edge to edge.
+    cap = ((5.5, 10.5, 2.5),)
+    shoulder = ((4, 5, 2.5), (5, 11, 4), (11, 12, 2.5))
+    middle = ((3, 4, 3), (4, 5.25, 4), (5.25, 10.75, 5), (10.75, 12, 4), (12, 13, 3))
+    equator = ((2.5, 4, 3), (4, 5.25, 4.5), (5.25, 10.75, 5.5), (10.75, 12, 4.5), (12, 13.5, 3))
+    model["elements"] = [
+        orb_slice(y0, y1, z0, z1, radius)
+        for y0, y1, strips in (
+            (2.5, 3.65, cap), (3.65, 4.85, shoulder), (4.85, 6.25, middle),
+            (6.25, 9.75, equator), (9.75, 11.15, middle),
+            (11.15, 12.35, shoulder), (12.35, 13.5, cap),
+        )
+        for z0, z1, radius in strips
+    ]
 
 
 DETAILS = {
@@ -217,10 +287,10 @@ def rebuild(name, source):
         else:
             material = LOOKUP[(int(coords[0]) // 2, int(coords[1]) // 2)]
         part["faces"] = faces(material)
-    if name == "staff":
-        model["elements"] = model["elements"][:16]
     DETAILS[name](model, original["elements"][0].get("rotation"))
-    assert model["display"] == original["display"]
+    assert {key: value for key, value in model["display"].items() if key != "gui"} == {
+        key: value for key, value in original["display"].items() if key != "gui"
+    }
     for part in model["elements"]:
         assert all(-16 <= start < end <= 32 for start, end in zip(part["from"], part["to"]))
     (ROOT / MODEL / f"{name}.json").write_text(json.dumps(model, indent=1) + "\n", encoding="utf-8", newline="\n")

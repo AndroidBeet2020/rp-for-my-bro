@@ -1,0 +1,139 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "fallback": {
+      "type": "minecraft:range_dispatch",
+      "property": "minecraft:custom_model_data",
+      "index": 0,
+      "fallback": {
+        "type": "minecraft:model",
+        "model": "minecraft:item/netherite_axe"
+      },
+      "entries": [
+        {
+          "threshold": 7102,
+          "model": {
+            "type": "minecraft:model",
+            "model": "stormwinter:item/season/axe"
+          }
+        },
+        {
+          "threshold": 7103,
+          "model": {
+            "type": "minecraft:model",
+            "model": "minecraft:item/netherite_axe"
+          }
+        }
+      ]
+    },
+    "entries": [
+      {
+        "threshold": 22629,
+        "model": {
+          "type": "minecraft:model",
+          "model": "stormrise:item/crown/instruments-axe"
+        }
+      },
+      {
+        "threshold": 22630,
+        "model": {
+          "type": "minecraft:range_dispatch",
+          "property": "minecraft:custom_model_data",
+          "index": 0,
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "minecraft:item/netherite_axe"
+          },
+          "entries": [
+            {
+              "threshold": 7102,
+              "model": {
+                "type": "minecraft:model",
+                "model": "stormwinter:item/season/axe"
+              }
+            },
+            {
+              "threshold": 7103,
+              "model": {
+                "type": "minecraft:model",
+                "model": "minecraft:item/netherite_axe"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "threshold": 22649,
+        "model": {
+          "type": "minecraft:model",
+          "model": "stormrise:item/crown/weapons-axe"
+        }
+      },
+      {
+        "threshold": 22650,
+        "model": {
+          "type": "minecraft:range_dispatch",
+          "property": "minecraft:custom_model_data",
+          "index": 0,
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "minecraft:item/netherite_axe"
+          },
+          "entries": [
+            {
+              "threshold": 7102,
+              "model": {
+                "type": "minecraft:model",
+                "model": "stormwinter:item/season/axe"
+              }
+            },
+            {
+              "threshold": 7103,
+              "model": {
+                "type": "minecraft:model",
+                "model": "minecraft:item/netherite_axe"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "threshold": 22654,
+        "model": {
+          "type": "minecraft:model",
+          "model": "stormrise:item/crown/winter-winter_axe"
+        }
+      },
+      {
+        "threshold": 22655,
+        "model": {
+          "type": "minecraft:range_dispatch",
+          "property": "minecraft:custom_model_data",
+          "index": 0,
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "minecraft:item/netherite_axe"
+          },
+          "entries": [
+            {
+              "threshold": 7102,
+              "model": {
+                "type": "minecraft:model",
+                "model": "stormwinter:item/season/axe"
+              }
+            },
+            {
+              "threshold": 7103,
+              "model": {
+                "type": "minecraft:model",
+                "model": "minecraft:item/netherite_axe"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

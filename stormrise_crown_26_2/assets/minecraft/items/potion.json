@@ -1,0 +1,74 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/potion",
+      "tints": [
+        {
+          "type": "minecraft:potion",
+          "default": -13083194
+        }
+      ]
+    },
+    "entries": [
+      {
+        "threshold": 22637,
+        "model": {
+          "type": "minecraft:model",
+          "model": "stormrise:item/crown/potions-product_0"
+        }
+      },
+      {
+        "threshold": 22638,
+        "model": {
+          "type": "minecraft:model",
+          "model": "stormrise:item/crown/potions-product_1"
+        }
+      },
+      {
+        "threshold": 22639,
+        "model": {
+          "type": "minecraft:model",
+          "model": "stormrise:item/crown/potions-product_2"
+        }
+      },
+      {
+        "threshold": 22640,
+        "model": {
+          "type": "minecraft:model",
+          "model": "stormrise:item/crown/potions-product_3"
+        }
+      },
+      {
+        "threshold": 22641,
+        "model": {
+          "type": "minecraft:model",
+          "model": "stormrise:item/crown/potions-product_4"
+        }
+      },
+      {
+        "threshold": 22642,
+        "model": {
+          "type": "minecraft:model",
+          "model": "stormrise:item/crown/potions-product_5"
+        }
+      },
+      {
+        "threshold": 22643,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/potion",
+          "tints": [
+            {
+              "type": "minecraft:potion",
+              "default": -13083194
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

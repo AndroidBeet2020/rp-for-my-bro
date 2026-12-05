@@ -1,0 +1,272 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/enchanted_book"
+    },
+    "entries": [
+      {
+        "threshold": 22619,
+        "model": {
+          "type": "minecraft:model",
+          "model": "stormrise:item/crown/consumables-book_mending"
+        }
+      },
+      {
+        "threshold": 22620,
+        "model": {
+          "type": "minecraft:model",
+          "model": "stormrise:item/crown/consumables-book_prot"
+        }
+      },
+      {
+        "threshold": 22621,
+        "model": {
+          "type": "minecraft:model",
+          "model": "stormrise:item/crown/consumables-book_sharp"
+        }
+      },
+      {
+        "threshold": 22622,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/enchanted_book"
+        }
+      },
+      {
+        "threshold": 22672,
+        "model": {
+          "type": "minecraft:model",
+          "model": "stormrise:item/crown/enchant-rage"
+        }
+      },
+      {
+        "threshold": 22673,
+        "model": {
+          "type": "minecraft:model",
+          "model": "stormrise:item/crown/enchant-predator"
+        }
+      },
+      {
+        "threshold": 22674,
+        "model": {
+          "type": "minecraft:model",
+          "model": "stormrise:item/crown/enchant-magnet"
+        }
+      },
+      {
+        "threshold": 22675,
+        "model": {
+          "type": "minecraft:model",
+          "model": "stormrise:item/crown/enchant-mark"
+        }
+      },
+      {
+        "threshold": 22676,
+        "model": {
+          "type": "minecraft:model",
+          "model": "stormrise:item/crown/enchant-scout"
+        }
+      },
+      {
+        "threshold": 22677,
+        "model": {
+          "type": "minecraft:model",
+          "model": "stormrise:item/crown/enchant-lumberjack"
+        }
+      },
+      {
+        "threshold": 22678,
+        "model": {
+          "type": "minecraft:model",
+          "model": "stormrise:item/crown/enchant-sniper"
+        }
+      },
+      {
+        "threshold": 22679,
+        "model": {
+          "type": "minecraft:model",
+          "model": "stormrise:item/crown/enchant-icetrail"
+        }
+      },
+      {
+        "threshold": 22680,
+        "model": {
+          "type": "minecraft:model",
+          "model": "stormrise:item/crown/enchant-vein"
+        }
+      },
+      {
+        "threshold": 22681,
+        "model": {
+          "type": "minecraft:model",
+          "model": "stormrise:item/crown/enchant-stun"
+        }
+      },
+      {
+        "threshold": 22682,
+        "model": {
+          "type": "minecraft:model",
+          "model": "stormrise:item/crown/enchant-pulltarget"
+        }
+      },
+      {
+        "threshold": 22683,
+        "model": {
+          "type": "minecraft:model",
+          "model": "stormrise:item/crown/enchant-reaper"
+        }
+      },
+      {
+        "threshold": 22684,
+        "model": {
+          "type": "minecraft:model",
+          "model": "stormrise:item/crown/enchant-robber"
+        }
+      },
+      {
+        "threshold": 22685,
+        "model": {
+          "type": "minecraft:model",
+          "model": "stormrise:item/crown/enchant-executioner"
+        }
+      },
+      {
+        "threshold": 22686,
+        "model": {
+          "type": "minecraft:model",
+          "model": "stormrise:item/crown/enchant-bulldozer"
+        }
+      },
+      {
+        "threshold": 22687,
+        "model": {
+          "type": "minecraft:model",
+          "model": "stormrise:item/crown/enchant-smelt"
+        }
+      },
+      {
+        "threshold": 22688,
+        "model": {
+          "type": "minecraft:model",
+          "model": "stormrise:item/crown/enchant-expert"
+        }
+      },
+      {
+        "threshold": 22689,
+        "model": {
+          "type": "minecraft:model",
+          "model": "stormrise:item/crown/enchant-logvein"
+        }
+      },
+      {
+        "threshold": 22690,
+        "model": {
+          "type": "minecraft:model",
+          "model": "stormrise:item/crown/enchant-logmagnet"
+        }
+      },
+      {
+        "threshold": 22691,
+        "model": {
+          "type": "minecraft:model",
+          "model": "stormrise:item/crown/enchant-logexpert"
+        }
+      },
+      {
+        "threshold": 22692,
+        "model": {
+          "type": "minecraft:model",
+          "model": "stormrise:item/crown/enchant-poisontip"
+        }
+      },
+      {
+        "threshold": 22693,
+        "model": {
+          "type": "minecraft:model",
+          "model": "stormrise:item/crown/enchant-stupor"
+        }
+      },
+      {
+        "threshold": 22694,
+        "model": {
+          "type": "minecraft:model",
+          "model": "stormrise:item/crown/enchant-smoke"
+        }
+      },
+      {
+        "threshold": 22695,
+        "model": {
+          "type": "minecraft:model",
+          "model": "stormrise:item/crown/enchant-shadowstrike"
+        }
+      },
+      {
+        "threshold": 22696,
+        "model": {
+          "type": "minecraft:model",
+          "model": "stormrise:item/crown/enchant-breach"
+        }
+      },
+      {
+        "threshold": 22697,
+        "model": {
+          "type": "minecraft:model",
+          "model": "stormrise:item/crown/enchant-poison"
+        }
+      },
+      {
+        "threshold": 22698,
+        "model": {
+          "type": "minecraft:model",
+          "model": "stormrise:item/crown/enchant-crusher"
+        }
+      },
+      {
+        "threshold": 22699,
+        "model": {
+          "type": "minecraft:model",
+          "model": "stormrise:item/crown/enchant-ricochet"
+        }
+      },
+      {
+        "threshold": 22700,
+        "model": {
+          "type": "minecraft:model",
+          "model": "stormrise:item/crown/enchant-pierce"
+        }
+      },
+      {
+        "threshold": 22701,
+        "model": {
+          "type": "minecraft:model",
+          "model": "stormrise:item/crown/enchant-cleaver"
+        }
+      },
+      {
+        "threshold": 22702,
+        "model": {
+          "type": "minecraft:model",
+          "model": "stormrise:item/crown/enchant-berserk"
+        }
+      },
+      {
+        "threshold": 22703,
+        "model": {
+          "type": "minecraft:model",
+          "model": "stormrise:item/crown/enchant-draft"
+        }
+      },
+      {
+        "threshold": 22704,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/enchanted_book"
+        }
+      }
+    ]
+  }
+}

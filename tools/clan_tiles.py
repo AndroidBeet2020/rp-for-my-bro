@@ -68,6 +68,12 @@ def build():
         x, y, width = 8 + 18 * col, 18 + 18 * row, 18 * columns - 2
         art.kit_card(draw, x, y, width, label, icon, palette)
         rounding.round_tile(layer, x, y, width, 16, rounding.hx(art.BOARDS[palette][0]))
+    # Extend only the plain end of the shop tile by one slot, keeping its lettering and bevel.
+    x, y, width, height = 8, 72, 106, 16
+    shop = layer.crop((x, y, x + width, y + height))
+    edge = width - 5
+    layer.paste(shop.crop((edge - 1, 0, edge, height)).resize((18, height), Image.Resampling.NEAREST), (x + edge, y))
+    layer.paste(shop.crop((edge, 0, width, height)), (x + edge + 18, y))
     with Image.open(GUI / "slots/kits/main.png") as original:
         layer.alpha_composite(original.convert("RGBA").crop((134, 108, 168, 124)), (134, 72))
     frame.alpha_composite(layer, (6, 23))

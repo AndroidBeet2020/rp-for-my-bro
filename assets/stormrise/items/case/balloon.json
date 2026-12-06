@@ -1,0 +1,12 @@
+{
+ "model": {
+  "type": "minecraft:model",
+  "model": "stormrise:item/case/balloon",
+  "tints": [
+   {
+    "type": "minecraft:dye",
+    "default": 16753152
+   }
+  ]
+ }
+}

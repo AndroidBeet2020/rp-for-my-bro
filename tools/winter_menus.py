@@ -508,6 +508,42 @@ def snow_on_band(cv):
         cv.put(run[0] - 1, tops[run[0]], SOUT); cv.put(run[-1] + 1, tops[run[-1]], SOUT)
 
 
+def bottom_drifts(cv, seed=11):
+    """сугробы на нижней кромке панели: ложатся только там, где над кромкой пусто
+    (не на слоты и плитки). Снег — часть рамки, как шапки на балках сверху."""
+    import math
+    rnd = random.Random(seed)
+    floor = cv.h - 6                                   # последняя строка панели перед скосом рамки
+    free = [all(cv.get(x, y)[:3] == P for y in range(floor - 7, floor + 1)) for x in range(cv.w)]
+    spans, x = [], 4
+    while x < cv.w - 4:
+        if free[x]:
+            x0 = x
+            while x < cv.w - 4 and free[x]: x += 1
+            spans.append((x0, x - 1))
+        else: x += 1
+    edge = mix(P, SNOW4, .55)
+    for x0, x1 in spans:
+        if x1 - x0 + 1 < 8: continue
+        x0 += 1; x1 -= 1                               # зазор до соседних слотов
+        n = x1 - x0 + 1
+        hmax = 6 if n >= 24 else (5 if n >= 14 else 4)
+        hs = []
+        for i in range(n):
+            b = math.sin(math.pi * (i + .5) / n) ** .7
+            hs.append(max(1, min(hmax, round(1 + (hmax - 1) * b + rnd.choice((-.4, 0, 0, .4))))))
+        for i in range(1, n - 1):                      # сгладить одиночные скачки
+            if abs(hs[i] - hs[i - 1]) > 1 and abs(hs[i] - hs[i + 1]) > 1: hs[i] = (hs[i - 1] + hs[i + 1]) // 2
+        for i, x in enumerate(range(x0, x1 + 1)):
+            top = floor - hs[i] + 1
+            for y in range(top, floor + 1):
+                d = y - top
+                cv.put(x, y, SNOW if d == 0 else (SNOW2 if y < floor - 1 else SNOW3))
+            cv.put(x, top - 1, edge)
+            if hs[i] >= 3 and (x * 5 + i) % 6 == 0: cv.put(x, top, (0xFF, 0xFF, 0xFF))
+        cv.put(x0 - 1, floor, edge); cv.put(x1 + 1, floor, edge)
+
+
 def base(h, n, title=True):
     cv = Cv(176, 41 + 18 * n)
     cv.paste(snowy_frame(n), 0, 0)
@@ -810,6 +846,7 @@ def main():
             n = (cv.h - 41) // 18; fr = house_frame(n)
             cv.paste(fr.crop((0, cv.h - 2, 176, cv.h)), 0, cv.h - 2)
             cv.im.alpha_composite(free_header(HEADERS[name]), (9, TOP - 4))   # там же, где шапка /free
+            bottom_drifts(cv)                                  # снег по нижней кромке панели
         old = Image.open(os.path.join(GUI, name + '.png'))
         assert cv.im.width == old.width, (name, cv.im.size, old.size)
         p = os.path.join(out, name + '.png'); cv.im.save(p); print(p)

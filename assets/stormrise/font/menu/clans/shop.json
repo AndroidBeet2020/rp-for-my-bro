@@ -1,0 +1,8 @@
+{
+  "providers": [
+    {"type": "space", "advances": {"": -1, "": -2, "": -4,
+      "": -8, "": -16, "": -128}},
+    {"type": "bitmap", "file": "stormrise:gui/clans/shop.png", "ascent": 36,
+      "height": 149, "chars": [""]}
+  ]
+}

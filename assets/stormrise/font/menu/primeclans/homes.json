@@ -1,0 +1,24 @@
+{
+  "providers": [
+    {
+      "type": "space",
+      "advances": {
+        "": -1,
+        "": -2,
+        "": -4,
+        "": -8,
+        "": -16,
+        "": -128
+      }
+    },
+    {
+      "type": "bitmap",
+      "file": "stormrise:gui/primeclans/homes.png",
+      "ascent": 36,
+      "height": 113,
+      "chars": [
+        ""
+      ]
+    }
+  ]
+}

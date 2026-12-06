@@ -75,7 +75,8 @@ def build():
     layer.paste(shop.crop((edge - 1, 0, edge, height)).resize((18, height), Image.Resampling.NEAREST), (x + edge, y))
     layer.paste(shop.crop((edge, 0, width, height)), (x + edge + 18, y))
     with Image.open(GUI / "slots/kits/main.png") as original:
-        layer.alpha_composite(original.convert("RGBA").crop((134, 108, 168, 124)), (134, 72))
+        # Include the one-pixel bevel around all four sides of the source button.
+        layer.alpha_composite(original.convert("RGBA").crop((133, 107, 169, 125)), (133, 71))
     frame.alpha_composite(layer, (6, 23))
     frame.putpixel((187, frame.height - 1), (0, 0, 0, 1))
     frame.save(GUI / "clans/main_tiles.png", optimize=True)

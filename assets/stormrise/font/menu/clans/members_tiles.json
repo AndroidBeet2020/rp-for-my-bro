@@ -1,0 +1,24 @@
+{
+  "providers": [
+    {
+      "type": "space",
+      "advances": {
+        "\uf801": -1,
+        "\uf802": -2,
+        "\uf803": -4,
+        "\uf804": -8,
+        "\uf805": -16,
+        "\uf808": -128
+      }
+    },
+    {
+      "type": "bitmap",
+      "file": "stormrise:gui/clans/members_tiles.png",
+      "ascent": 36,
+      "height": 149,
+      "chars": [
+        "\ue000"
+      ]
+    }
+  ]
+}

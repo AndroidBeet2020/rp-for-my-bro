@@ -157,6 +157,24 @@ def draw_cells(frame, groups):
             frame.alpha_composite(tile, (14 + 18 * col, 41 + 18 * row))
 
 
+def draw_shop_catalog(frame):
+    tray = Image.new("RGBA", (160, 18))
+    draw = ImageDraw.Draw(tray)
+    art.display_face(draw, 0, 0, tray.width, tray.height, "pine")
+    rounding.round_tile(tray, 0, 0, tray.width, tray.height, rounding.hx(art.BOARDS["pine"][0]))
+    for y in (58, 76, 94):
+        frame.alpha_composite(tray, (14, y))
+
+    draw_cells(frame, {"teal": LIST_SLOTS, **PAGINATION})
+    balance = Image.new("RGBA", (90, 16))
+    draw = ImageDraw.Draw(balance)
+    art.display_face(draw, 0, 0, balance.width, balance.height, "amber")
+    rounding.round_tile(balance, 0, 0, balance.width, balance.height, rounding.hx(art.BOARDS["amber"][0]))
+    art.caption(draw, 6, 4, 29, "Казна", center=True, shadow=art.BOARDS["amber"][0])
+    art.caption(draw, 55, 4, 29, "клана", center=True, shadow=art.BOARDS["amber"][0])
+    frame.alpha_composite(balance, (49, 41))
+
+
 def build_submenus():
     with Image.open(GUI / "menu_header/kits/main.png") as original:
         plate = original.convert("RGBA")
@@ -174,7 +192,10 @@ def build_submenus():
         draw.point([(x + dx + 1, 9 + dy) for dx, dy in points], art.INK)
         draw.point([(x + dx, 8 + dy) for dx, dy in points], art.CREAM)
         frame.alpha_composite(header, (15, 19))
-        draw_cells(frame, groups)
+        if name == "shop_tiles":
+            draw_shop_catalog(frame)
+        else:
+            draw_cells(frame, groups)
         frame.save(GUI / f"clans/{name}.png", optimize=True)
         write_font(name, rows)
 

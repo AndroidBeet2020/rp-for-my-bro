@@ -1,6 +1,7 @@
 """Preview variants for rank (group) icons: plate styles built from the existing letter masks.
 python3 -I tools/rank_variants.py OUT.png"""
 import os, sys
+import colorsys
 from PIL import Image
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RANK = os.path.join(ROOT, 'assets/icons/textures/rank')
@@ -18,15 +19,24 @@ def plate_cells(W, chamfer=True):
     s = {(x, y) for y in range(7) for x in range(W)}
     if chamfer: s -= {(0, 0), (W - 1, 0), (0, 6), (W - 1, 6)}
     return s
-def var_a(n):     # soft: vertical gradient, light rim top-left, darker bottom, letters white + short shadow
+def juicy(c, k=1.0):
+    h, s, v = colorsys.rgb_to_hsv(*[x / 255 for x in c])
+    if s > .18: s = min(1, s * 1.18 * k + .06); v = min(1, v * 1.03 + .02)
+    return tuple(round(x * 255) for x in colorsys.hsv_to_rgb(h, s, v))
+def var_a(n):     # soft: vertical gradient, light rim top-left, darker bottom, letters white + short shadow; saturated colours
     W, mask, mid, base, dark = load(n); out = Image.new('RGBA', (W, 7), (0, 0, 0, 0)); px = out.load()
+    mid = juicy(mid)
+    h, s, v = colorsys.rgb_to_hsv(*[x / 255 for x in mid]); grey = s < .18
+    base = tuple(round(x * 255) for x in colorsys.hsv_to_rgb(h, min(1, s * 1.05), v * .9))
+    dark = tuple(round(x * 255) for x in colorsys.hsv_to_rgb(h - (0 if grey else .008), min(1, s + (0 if grey else .12)), v * .6))
+    top = mix(mid, (255, 255, 255), .1)
     for (x, y) in plate_cells(W):
         t = y / 6
-        c = mix(mix(mid, (255, 255, 255), .25), base, min(1, t * 1.6)) if t < .6 else mix(base, dark, (t - .6) / .4)
-        if x == 0: c = mix(c, (255, 255, 255), .15)
+        c = mix(top, base, min(1, t * 1.8)) if t < .55 else mix(base, dark, (t - .55) / .45)
+        if x == 0: c = mix(c, (255, 255, 255), .08)
         px[x, y] = c + (255,)
     for (x, y) in mask:
-        if x + 1 < W and y + 1 < 7 and (x + 1, y + 1) not in mask: px[x + 1, y + 1] = mix(dark, (0, 0, 0), .2) + (255,)
+        if x + 1 < W and y + 1 < 7 and (x + 1, y + 1) not in mask: px[x + 1, y + 1] = mix(dark, (0, 0, 0), .25) + (255,)
     for (x, y) in mask: px[x, y] = (255, 255, 255, 255)
     return out
 def var_b(n):     # flat: solid body, 1px darker bottom row, chamfered corners, white letters (like the scoreboard bar)
@@ -96,7 +106,7 @@ def var_a_sep(n):
     """A + dark '|' separator between icon and text (taken from the original: the dark column inside the plate)."""
     W, mask, mid, base, dark = load(n); out = var_a(n); px = out.load(); sx = sep_col(n, W, mask)
     if sx is not None:
-        sepc = mix(mid, (0, 0, 0), .68)
+        sepc = mix(juicy(mid), (0, 0, 0), .68)
         for y in range(1, 6): px[sx, y] = sepc + (255,)
     return out, sx
 if __name__ == '__main__':

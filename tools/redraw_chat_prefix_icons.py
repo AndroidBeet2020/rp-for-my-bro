@@ -7,13 +7,13 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, 'assets/icons/textures/chat')
 def h(s): s = s.lstrip('#'); return tuple(int(s[i:i+2], 16) for i in (0, 2, 4))
 def mix(a, b, t): return tuple(round(a[i] + (b[i] - a[i]) * t) for i in range(3))
-LETTER = {
-    'g': ['.####', '##...', '##.##', '##..#', '.####'],
-    'l': ['##...', '##...', '##...', '#####', '#####'],
+LETTER = {   # exactly the old letter shapes (5x5 at x2..6, y2..6)
+    'g': ['.####', '##...', '##.##', '##.##', '.####'],
+    'l': ['##...', '##...', '##...', '##.##', '#####'],
 }
 THEME = {   # outline, light, mid, dark, letter, letter shadow  (blue family like the old tiles)
-    'g': (h('#0A0C1E'), h('#7FE3FF'), h('#8FB8FD'), h('#A79BFA'), h('#F2FAFF'), h('#4F6FB8')),
-    'l': (h('#0A0C1E'), h('#58C4E6'), h('#6E8EDB'), h('#8678D2'), h('#F2FAFF'), h('#3F4F9A')),
+    'g': (h('#0A0C1E'), h('#7FE3FF'), h('#8FB8FD'), h('#A79BFA'), h('#F2FAFF'), None),
+    'l': (h('#0A0C1E'), h('#58C4E6'), h('#6E8EDB'), h('#8678D2'), h('#F2FAFF'), None),
 }
 def draw(k):
     ol, lt, md, dk, lc, sh = THEME[k]

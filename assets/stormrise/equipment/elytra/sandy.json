@@ -1,0 +1,10 @@
+{
+  "layers": {
+    "wings": [
+      {
+        "texture": "stormrise:elytra/sandy",
+        "use_player_texture": false
+      }
+    ]
+  }
+}

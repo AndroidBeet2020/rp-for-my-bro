@@ -1,0 +1,10 @@
+{
+  "layers": {
+    "wings": [
+      {
+        "texture": "stormrise:elytra/swamp",
+        "use_player_texture": false
+      }
+    ]
+  }
+}

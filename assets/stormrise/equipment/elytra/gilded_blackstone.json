@@ -1,0 +1,10 @@
+{
+  "layers": {
+    "wings": [
+      {
+        "texture": "stormrise:elytra/gilded_blackstone",
+        "use_player_texture": false
+      }
+    ]
+  }
+}

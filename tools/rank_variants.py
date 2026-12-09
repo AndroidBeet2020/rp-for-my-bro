@@ -23,9 +23,9 @@ def juicy(c, k=1.0):
     h, s, v = colorsys.rgb_to_hsv(*[x / 255 for x in c])
     if s > .18: s = min(1, s * 1.18 * k + .06); v = min(1, v * 1.03 + .02)
     return tuple(round(x * 255) for x in colorsys.hsv_to_rgb(h, s, v))
-def var_a(n):     # soft: vertical gradient, light rim top-left, darker bottom, letters white + short shadow; saturated colours
+def var_a(n, mid_override=None):     # soft: vertical gradient, light rim top-left, darker bottom, letters white + short shadow; saturated colours
     W, mask, mid, base, dark = load(n); out = Image.new('RGBA', (W, 7), (0, 0, 0, 0)); px = out.load()
-    mid = juicy(mid)
+    mid = mid_override if mid_override else juicy(mid, 1.1)
     h, s, v = colorsys.rgb_to_hsv(*[x / 255 for x in mid]); grey = s < .18
     base = tuple(round(x * 255) for x in colorsys.hsv_to_rgb(h, min(1, s * 1.05), v * .9))
     dark = tuple(round(x * 255) for x in colorsys.hsv_to_rgb(h - (0 if grey else .008), min(1, s + (0 if grey else .12)), v * .6))
@@ -102,11 +102,11 @@ def build(n, style):
 VARS = [('1 обводка', lambda n: build(n, 'plain')), ('2 глянец', lambda n: build(n, 'gloss')),
         ('3 два тона', lambda n: build(n, 'two')), ('4 тёмная', lambda n: build(n, 'dark'))]
 
-def var_a_sep(n):
+def var_a_sep(n, mid_override=None):
     """A + dark '|' separator between icon and text (taken from the original: the dark column inside the plate)."""
-    W, mask, mid, base, dark = load(n); out = var_a(n); px = out.load(); sx = sep_col(n, W, mask)
+    W, mask, mid, base, dark = load(n); out = var_a(n, mid_override); px = out.load(); sx = sep_col(n, W, mask)
     if sx is not None:
-        sepc = mix(juicy(mid), (0, 0, 0), .68)
+        sepc = mix(mid_override or juicy(mid, 1.1), (0, 0, 0), .68)
         for y in range(1, 6): px[sx, y] = sepc + (255,)
     return out, sx
 if __name__ == '__main__':

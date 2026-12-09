@@ -1335,8 +1335,8 @@
   {
    "type": "bitmap",
    "file": "icons:logo/tab.png",
-   "height": 24,
-   "ascent": 15,
+   "height": 32,
+   "ascent": 20,
    "chars": [
     ""
    ]

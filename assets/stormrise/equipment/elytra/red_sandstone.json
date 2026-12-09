@@ -1,0 +1,10 @@
+{
+  "layers": {
+    "wings": [
+      {
+        "texture": "stormrise:elytra/red_sandstone",
+        "use_player_texture": false
+      }
+    ]
+  }
+}

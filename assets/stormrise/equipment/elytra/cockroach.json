@@ -1,0 +1,10 @@
+{
+  "layers": {
+    "wings": [
+      {
+        "texture": "stormrise:elytra/cockroach",
+        "use_player_texture": false
+      }
+    ]
+  }
+}

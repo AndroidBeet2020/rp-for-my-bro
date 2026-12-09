@@ -1,0 +1,10 @@
+{
+  "layers": {
+    "wings": [
+      {
+        "texture": "stormrise:elytra/netherite",
+        "use_player_texture": false
+      }
+    ]
+  }
+}

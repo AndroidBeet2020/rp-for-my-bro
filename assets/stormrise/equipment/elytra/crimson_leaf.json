@@ -1,0 +1,10 @@
+{
+  "layers": {
+    "wings": [
+      {
+        "texture": "stormrise:elytra/crimson_leaf",
+        "use_player_texture": false
+      }
+    ]
+  }
+}

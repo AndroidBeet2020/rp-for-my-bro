@@ -4629,8 +4629,8 @@
   {
    "type": "bitmap",
    "file": "icons:logo/theme_gold.png",
-   "ascent": 9,
-   "height": 11,
+   "ascent": 18,
+   "height": 22,
    "chars": [
     ""
    ]

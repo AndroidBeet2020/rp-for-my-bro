@@ -16,7 +16,7 @@ from reletter_menus import REGULAR
 OUT = art.GUI / 'else/confirm'
 W, H = 69, 46
 
-# обводка, блик, четыре полосы сверху вниз, нижняя грань
+# обводка, блик, цвета градиента (берутся первый и последний), нижняя грань
 GREEN = ((14, 62, 30), (160, 250, 130), (82, 214, 82), (62, 194, 72), (46, 172, 64), (34, 150, 58), (20, 102, 44))
 RED = ((84, 8, 32), (255, 158, 146), (250, 78, 90), (234, 54, 80), (212, 38, 74), (188, 26, 66), (130, 12, 48))
 
@@ -56,8 +56,10 @@ def plate(label, icon, palette, left):
     ImageDraw.Draw(face).rounded_rectangle((left + 1, 1, r - 1, b - 1), radius=2, fill=255)
     fill = Image.new('RGBA', img.size, (0, 0, 0, 0))
     f = ImageDraw.Draw(fill)
-    for i, color in enumerate(bands):
-        f.rectangle((left, 1 + i * 10, r, 10 + i * 10), fill=color)
+    top, bottom = bands[0], bands[-1]
+    for y in range(1, b - 4):    # плавный переход сверху вниз, без ступенек
+        t = (y - 1) / (b - 6)
+        f.line((left, y, r, y), tuple(round(u + (v - u) * t) for u, v in zip(top, bottom)))
     f.rectangle((left, b - 4, r, b), fill=lip)
     img.paste(fill, (0, 0), face)
     d.line((left + 3, 1, r - 3, 1), rim)

@@ -55,8 +55,8 @@
     {
       "type": "bitmap",
       "file": "stormrise:gui/else/confirm/plate_yes.png",
-      "ascent": -5,
-      "height": 48,
+      "ascent": -8,
+      "height": 46,
       "chars": [
         "\ue002"
       ]
@@ -64,8 +64,8 @@
     {
       "type": "bitmap",
       "file": "stormrise:gui/else/confirm/plate_no.png",
-      "ascent": -5,
-      "height": 48,
+      "ascent": -8,
+      "height": 46,
       "chars": [
         "\ue003"
       ]

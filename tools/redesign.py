@@ -401,8 +401,10 @@ if not DRY:
         {'type': 'bitmap', 'file': 'stormrise:gui/common/frame_r3.png', 'ascent': 36, 'height': FRAME_H[3], 'chars': ['']},
         {'type': 'bitmap', 'file': 'stormrise:gui/menu_header/else/confirm.png', 'ascent': 17, 'height': 21, 'chars': ['']},
         {'type': 'bitmap', 'file': 'stormrise:gui/slots/else/confirm.png', 'ascent': 13, 'height': cim.height, 'chars': ['']},
-        {'type': 'bitmap', 'file': 'stormrise:gui/else/confirm/plate_yes.png', 'ascent': -5, 'height': 48, 'chars': ['']},
-        {'type': 'bitmap', 'file': 'stormrise:gui/else/confirm/plate_no.png', 'ascent': -5, 'height': 48, 'chars': ['']}])
+        {'type': 'bitmap', 'file': 'stormrise:gui/else/confirm/plate_yes.png', 'ascent': -8, 'height': 46, 'chars': ['']},
+        {'type': 'bitmap', 'file': 'stormrise:gui/else/confirm/plate_no.png', 'ascent': -8, 'height': 46, 'chars': ['']}])
+    import confirm_menu
+    confirm_menu.draw()    # плитки «Да» / «Нет»
     t = build_title('else/confirm', [('', -5, 188), ('', 10, 158), ('', 7, 72), ('', 99, 72), ('', 0, 98)])
     p = f'{OUT}/menu/else/confirm.yml'
     c = open(p, encoding='utf-8').read()

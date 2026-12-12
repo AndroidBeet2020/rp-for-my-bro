@@ -209,28 +209,15 @@ def draw_illustrated_plates(gui):
         ("shop/main/plate_buyer.png", (23, 3, 68, 19), ("Скупка", "ресурсов"), 3),
         ("shop/main/plate_crown.png", (7, 3, 60, 18), ("Кроновый", "магазин"), 2),
         ("shop/main/plate_server.png", (23, 3, 66, 19), ("Магазин", "сервера"), 3),
-        ("else/confirm/plate_yes.png", (10, 17, 63, 37), ("Да",), 20),
-        ("else/confirm/plate_no.png", (10, 17, 63, 37), ("Нет",), 20),
     )
     for name, bounds, lines, top in plates:
         path = gui / name
         image = load(path)
-        shadow = {
-            "else/confirm/plate_yes.png": (22, 70, 40),
-            "else/confirm/plate_no.png": (90, 20, 40),
-        }.get(name)
-        remove_ink(image, bounds, shadow)
+        remove_ink(image, bounds)
         draw = ImageDraw.Draw(image)
         x0, _, x1, _ = bounds
-        if name.startswith("else/"):
-            width, points = art.letters(lines[0], REGULAR, tracking=2)
-            center = (image.width - width * 2) // 2
-            for dx, dy in points:
-                x, y = center + dx * 2, top + dy * 2
-                draw.rectangle((x, y, x + 1, y + 1), fill=art.CREAM)
-        else:
-            for index, label in enumerate(lines):
-                art.caption(draw, x0, top + index * 8, x1 - x0, label, center=True, alphabet=REGULAR)
+        for index, label in enumerate(lines):
+            art.caption(draw, x0, top + index * 8, x1 - x0, label, center=True, alphabet=REGULAR)
         save(image, path)
 
 

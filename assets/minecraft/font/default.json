@@ -4822,6 +4822,264 @@
    "chars": [
     ""
    ]
-  }
- ]
+  },
+    {
+      "type": "bitmap",
+      "file": "icons:chat/theme/casino_frame.png",
+      "height": 34,
+      "ascent": 12,
+      "chars": [
+        "\ue139"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "icons:chat/theme/casino_symbol.png",
+      "height": 34,
+      "ascent": 12,
+      "chars": [
+        "\ue239"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "icons:chat/theme/case_frame.png",
+      "height": 34,
+      "ascent": 12,
+      "chars": [
+        "\ue13a"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "icons:chat/theme/case_symbol.png",
+      "height": 34,
+      "ascent": 12,
+      "chars": [
+        "\ue23a"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "icons:chat/theme/bell_frame.png",
+      "height": 34,
+      "ascent": 12,
+      "chars": [
+        "\ue13b"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "icons:chat/theme/bell_symbol.png",
+      "height": 34,
+      "ascent": 12,
+      "chars": [
+        "\ue23b"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "icons:chat/theme/sword_frame.png",
+      "height": 34,
+      "ascent": 12,
+      "chars": [
+        "\ue13c"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "icons:chat/theme/sword_symbol.png",
+      "height": 34,
+      "ascent": 12,
+      "chars": [
+        "\ue23c"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "icons:chat/theme/auc_r_frame.png",
+      "height": 34,
+      "ascent": 12,
+      "chars": [
+        "\ue13d"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "icons:chat/theme/auc_r_symbol.png",
+      "height": 34,
+      "ascent": 12,
+      "chars": [
+        "\ue23d"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "icons:chat/theme/vk_frame.png",
+      "height": 34,
+      "ascent": 12,
+      "chars": [
+        "\ue13e"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "icons:chat/theme/vk_symbol.png",
+      "height": 34,
+      "ascent": 12,
+      "chars": [
+        "\ue23e"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "icons:chat/theme/tg_frame.png",
+      "height": 34,
+      "ascent": 12,
+      "chars": [
+        "\ue13f"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "icons:chat/theme/tg_symbol.png",
+      "height": 34,
+      "ascent": 12,
+      "chars": [
+        "\ue23f"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "icons:chat/theme/shield_frame.png",
+      "height": 34,
+      "ascent": 12,
+      "chars": [
+        "\ue140"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "icons:chat/theme/shield_symbol.png",
+      "height": 34,
+      "ascent": 12,
+      "chars": [
+        "\ue240"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "icons:chat/theme/auc_m_frame.png",
+      "height": 34,
+      "ascent": 12,
+      "chars": [
+        "\ue141"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "icons:chat/theme/auc_m_symbol.png",
+      "height": 34,
+      "ascent": 12,
+      "chars": [
+        "\ue241"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "icons:chat/theme/present_frame.png",
+      "height": 34,
+      "ascent": 12,
+      "chars": [
+        "\ue142"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "icons:chat/theme/present_symbol.png",
+      "height": 34,
+      "ascent": 12,
+      "chars": [
+        "\ue242"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "icons:chat/theme/ds_frame.png",
+      "height": 34,
+      "ascent": 12,
+      "chars": [
+        "\ue143"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "icons:chat/theme/ds_symbol.png",
+      "height": 34,
+      "ascent": 12,
+      "chars": [
+        "\ue243"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "icons:chat/theme/pool_frame.png",
+      "height": 34,
+      "ascent": 12,
+      "chars": [
+        "\ue144"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "icons:chat/theme/pool_symbol.png",
+      "height": 34,
+      "ascent": 12,
+      "chars": [
+        "\ue244"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "icons:chat/theme/site_frame.png",
+      "height": 34,
+      "ascent": 12,
+      "chars": [
+        "\ue145"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "icons:chat/theme/site_symbol.png",
+      "height": 34,
+      "ascent": 12,
+      "chars": [
+        "\ue245"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "icons:chat/theme/quest_frame.png",
+      "height": 34,
+      "ascent": 12,
+      "chars": [
+        "\ue146"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "icons:chat/theme/quest_symbol.png",
+      "height": 34,
+      "ascent": 12,
+      "chars": [
+        "\ue246"
+      ]
+    },
+    {
+      "type": "space",
+      "advances": {
+        "\ue150": -35
+      }
+    }
+  ]
 }

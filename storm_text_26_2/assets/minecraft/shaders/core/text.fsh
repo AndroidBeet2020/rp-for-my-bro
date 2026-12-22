@@ -30,15 +30,14 @@ vec4 stormMenu(sampler2D atlas, vec2 uv, vec4 texel, float seconds) {
 
     if (tag == 5 || tag == 249) {
         if (bits.r > 3 && tag == 5) return texel;
-        int letter = min(data / 10, 5);
-        float lift = sin(seconds * 2.0943951 - float(letter) * 0.75);
+        float lift = sin(seconds * 2.0943951 - float(data) * 0.75);
         ivec2 from = cell + ivec2(0, int(floor(max(0.0, lift) * 2.0 + 0.5)));
         if (from.y >= textureSize(atlas, 0).y) return vec4(0.0);
         vec4 moved = texelFetch(atlas, from, 0);
         ivec3 b = ivec3(moved.rgb * 255.0 + 0.5);
         if (int(moved.a * 255.0 + 0.5) != 249 || (b.r & 3) * 32 + (b.g & 3) * 8 + (b.b & 7) != data) return vec4(0.0);
         color = moved.rgb;
-        float s = mod(seconds * 96.0 - float(data) - float(from.y), 480.0);
+        float s = mod(seconds * 96.0 - float(from.x + from.y), 480.0);
         if (color.r > 0.92) color = mix(color, vec3(1.0), s < 2.0 || (s >= 6.0 && s < 8.0) ? 0.5 : s < 6.0 ? 1.0 : 0.0);
         return vec4(color, 1.0);
     }

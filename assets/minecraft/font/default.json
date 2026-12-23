@@ -1,5 +1,21 @@
 {
  "providers": [
+    {"type": "bitmap", "file": "stormrise:gui/storm/buyer/main.png", "ascent": 36, "height": 141, "chars": ["\ue940"]},
+    {"type": "bitmap", "file": "stormrise:gui/menu_header/buyer/main.png", "ascent": 17, "height": 21, "chars": ["\ue941"]},
+    {"type": "bitmap", "file": "stormrise:gui/storm/buyer/hot.png", "ascent": 36, "height": 123, "chars": ["\ue942"]},
+    {"type": "bitmap", "file": "stormrise:gui/menu_header/buyer/hot.png", "ascent": 17, "height": 21, "chars": ["\ue943"]},
+    {"type": "bitmap", "file": "stormrise:gui/storm/buyer/farmer.png", "ascent": 36, "height": 123, "chars": ["\ue944"]},
+    {"type": "bitmap", "file": "stormrise:gui/menu_header/buyer/farmer.png", "ascent": 17, "height": 21, "chars": ["\ue945"]},
+    {"type": "bitmap", "file": "stormrise:gui/storm/buyer/eat.png", "ascent": 36, "height": 123, "chars": ["\ue946"]},
+    {"type": "bitmap", "file": "stormrise:gui/menu_header/buyer/eat.png", "ascent": 17, "height": 21, "chars": ["\ue947"]},
+    {"type": "bitmap", "file": "stormrise:gui/storm/buyer/butcher.png", "ascent": 36, "height": 123, "chars": ["\ue948"]},
+    {"type": "bitmap", "file": "stormrise:gui/menu_header/buyer/butcher.png", "ascent": 17, "height": 21, "chars": ["\ue949"]},
+    {"type": "bitmap", "file": "stormrise:gui/storm/buyer/miner.png", "ascent": 36, "height": 141, "chars": ["\ue94a"]},
+    {"type": "bitmap", "file": "stormrise:gui/menu_header/buyer/miner.png", "ascent": 17, "height": 21, "chars": ["\ue94b"]},
+    {"type": "bitmap", "file": "stormrise:gui/storm/buyer/undead.png", "ascent": 36, "height": 141, "chars": ["\ue94c"]},
+    {"type": "bitmap", "file": "stormrise:gui/menu_header/buyer/undead.png", "ascent": 17, "height": 21, "chars": ["\ue94d"]},
+    {"type": "bitmap", "file": "stormrise:gui/storm/buyer/gems.png", "ascent": 36, "height": 123, "chars": ["\ue94e"]},
+    {"type": "bitmap", "file": "stormrise:gui/menu_header/buyer/gems.png", "ascent": 17, "height": 21, "chars": ["\ue94f"]},
   {
    "type": "bitmap",
    "file": "icons:gui/stormrise_shop.png",

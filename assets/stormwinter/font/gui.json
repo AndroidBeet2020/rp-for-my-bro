@@ -1,92 +1,92 @@
 {
- "providers": [
-  {
-   "type": "bitmap",
-   "file": "stormwinter:gui/menu.png",
-   "height": 131,
-   "ascent": 36,
-   "chars": [
-    ""
-   ]
-  },
-  {
-   "type": "bitmap",
-   "file": "stormwinter:gui/shop.png",
-   "height": 149,
-   "ascent": 36,
-   "chars": [
-    ""
-   ]
-  },
-  {
-   "type": "bitmap",
-   "file": "stormwinter:gui/advent.png",
-   "height": 149,
-   "ascent": 36,
-   "chars": [
-    ""
-   ]
-  },
-  {
-   "type": "bitmap",
-   "file": "stormwinter:gui/advent_day.png",
-   "height": 95,
-   "ascent": 36,
-   "chars": [
-    ""
-   ]
-  },
-  {
-   "type": "bitmap",
-   "file": "stormwinter:gui/pass_levels.png",
-   "height": 149,
-   "ascent": 36,
-   "chars": [
-    ""
-   ]
-  },
-  {
-   "type": "bitmap",
-   "file": "stormwinter:gui/pass_quests.png",
-   "height": 149,
-   "ascent": 36,
-   "chars": [
-    ""
-   ]
-  },
-  {
-   "type": "bitmap",
-   "file": "stormwinter:gui/pass_premium.png",
-   "height": 113,
-   "ascent": 36,
-   "chars": [
-    ""
-   ]
-  },
-  {
-   "type": "bitmap",
-   "file": "stormwinter:gui/events_header.png",
-   "height": 88,
-   "ascent": 84,
-   "chars": [
-    ""
-   ]
-  },
-  {
-   "type": "space",
-   "advances": {
-    "": -8,
-    "": -48,
-    "": -217,
-    "": -1,
-    "": -2,
-    "": -4,
-    "": -8,
-    "": -16,
-    "": -32,
-    "": -64,
-    "": -128
-   }
-  }
- ]
+  "providers": [
+    {
+      "type": "bitmap",
+      "file": "stormwinter:gui/menu.png",
+      "height": 141,
+      "ascent": 36,
+      "chars": [
+        "\ue000"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stormwinter:gui/shop.png",
+      "height": 159,
+      "ascent": 36,
+      "chars": [
+        "\ue001"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stormwinter:gui/advent.png",
+      "height": 159,
+      "ascent": 36,
+      "chars": [
+        "\ue002"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stormwinter:gui/advent_day.png",
+      "height": 105,
+      "ascent": 36,
+      "chars": [
+        "\ue003"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stormwinter:gui/pass_levels.png",
+      "height": 159,
+      "ascent": 36,
+      "chars": [
+        "\ue004"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stormwinter:gui/pass_quests.png",
+      "height": 159,
+      "ascent": 36,
+      "chars": [
+        "\ue005"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stormwinter:gui/pass_premium.png",
+      "height": 123,
+      "ascent": 36,
+      "chars": [
+        "\ue006"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stormwinter:gui/events_header.png",
+      "height": 88,
+      "ascent": 84,
+      "chars": [
+        "\ue007"
+      ]
+    },
+    {
+      "type": "space",
+      "advances": {
+        "\uf101": -14,
+        "\uf102": -48,
+        "\uf103": -217,
+        "\uf110": -1,
+        "\uf111": -2,
+        "\uf112": -4,
+        "\uf113": -8,
+        "\uf114": -16,
+        "\uf115": -32,
+        "\uf116": -64,
+        "\uf117": 8000
+      }
+    }
+  ]
 }

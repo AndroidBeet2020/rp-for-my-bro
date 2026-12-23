@@ -29,7 +29,7 @@
       "type": "bitmap",
       "file": "stormrise:gui/shop/main/frame.png",
       "ascent": 36,
-      "height": 131,
+      "height": 141,
       "chars": [
         "\ue000"
       ]
@@ -65,7 +65,7 @@
       "type": "bitmap",
       "file": "stormrise:gui/shop/main/plate_server.png",
       "ascent": -41,
-      "height": 49,
+      "height": 52,
       "chars": [
         "\ue004"
       ]
@@ -74,7 +74,7 @@
       "type": "bitmap",
       "file": "stormrise:gui/shop/main/plate_auction.png",
       "ascent": -41,
-      "height": 49,
+      "height": 52,
       "chars": [
         "\ue005"
       ]

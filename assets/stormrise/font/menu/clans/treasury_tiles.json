@@ -15,7 +15,7 @@
       "type": "bitmap",
       "file": "stormrise:gui/clans/treasury_tiles.png",
       "ascent": 36,
-      "height": 95,
+      "height": 105,
       "chars": [
         "\ue000"
       ]

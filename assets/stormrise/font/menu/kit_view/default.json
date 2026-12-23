@@ -27,9 +27,9 @@
     },
     {
       "type": "bitmap",
-      "file": "stormrise:gui/common/frame_r3.png",
+      "file": "stormrise:gui/kits/frame_storm_r3.png",
       "ascent": 36,
-      "height": 95,
+      "height": 105,
       "chars": [
         "\ue011"
       ]
@@ -45,9 +45,9 @@
     },
     {
       "type": "bitmap",
-      "file": "stormrise:gui/common/frame_r3.png",
+      "file": "stormrise:gui/kits/frame_storm_r3.png",
       "ascent": 36,
-      "height": 95,
+      "height": 105,
       "chars": [
         "\ue012"
       ]
@@ -63,9 +63,9 @@
     },
     {
       "type": "bitmap",
-      "file": "stormrise:gui/common/frame_r4.png",
+      "file": "stormrise:gui/kits/frame_storm_r4.png",
       "ascent": 36,
-      "height": 113,
+      "height": 123,
       "chars": [
         "\ue013"
       ]
@@ -81,9 +81,9 @@
     },
     {
       "type": "bitmap",
-      "file": "stormrise:gui/common/frame_r5.png",
+      "file": "stormrise:gui/kits/frame_storm_r5.png",
       "ascent": 36,
-      "height": 131,
+      "height": 141,
       "chars": [
         "\ue014"
       ]

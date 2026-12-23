@@ -1,5 +1,16 @@
 {
  "providers": [
+    {"type": "bitmap", "file": "stormrise:gui/storm/stash.png", "ascent": 36, "height": 105, "chars": ["\ue950"]},
+    {"type": "bitmap", "file": "stormrise:gui/menu_header/storm/stash.png", "ascent": 17, "height": 21, "chars": ["\ue951"]},
+    {"type": "bitmap", "file": "stormrise:gui/storm/voronka.png", "ascent": 36, "height": 105, "chars": ["\ue952"]},
+    {"type": "bitmap", "file": "stormrise:gui/menu_header/storm/voronka.png", "ascent": 17, "height": 21, "chars": ["\ue953"]},
+    {"type": "bitmap", "file": "stormrise:gui/storm/ench_settings.png", "ascent": 36, "height": 159, "chars": ["\ue954"]},
+    {"type": "bitmap", "file": "stormrise:gui/menu_header/storm/ench_settings.png", "ascent": 17, "height": 21, "chars": ["\ue955"]},
+    {"type": "bitmap", "file": "stormrise:gui/storm/ench_catalog.png", "ascent": 36, "height": 159, "chars": ["\ue956"]},
+    {"type": "bitmap", "file": "stormrise:gui/menu_header/storm/ench_catalog.png", "ascent": 17, "height": 21, "chars": ["\ue957"]},
+    {"type": "bitmap", "file": "stormrise:gui/storm/ench_list.png", "ascent": 36, "height": 159, "chars": ["\ue958"]},
+    {"type": "bitmap", "file": "stormrise:gui/menu_header/storm/ench_list.png", "ascent": 17, "height": 21, "chars": ["\ue959"]},
+    {"type": "space", "advances": {"\ue025": 8000, "\ue026": 8000}},
     {"type": "bitmap", "file": "stormrise:gui/storm/buyer/main.png", "ascent": 36, "height": 141, "chars": ["\ue940"]},
     {"type": "bitmap", "file": "stormrise:gui/menu_header/buyer/main.png", "ascent": 17, "height": 21, "chars": ["\ue941"]},
     {"type": "bitmap", "file": "stormrise:gui/storm/buyer/hot.png", "ascent": 36, "height": 123, "chars": ["\ue942"]},
@@ -1062,9 +1073,9 @@
   },
   {
    "type": "bitmap",
-   "file": "icons:gui/headers/pvp.png",
-   "ascent": 84,
-   "height": 88,
+   "file": "stormrise:gui/storm/duels.png",
+   "ascent": 36,
+   "height": 141,
    "chars": [
     ""
    ]

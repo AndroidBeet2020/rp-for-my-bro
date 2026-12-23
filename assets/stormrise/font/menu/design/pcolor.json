@@ -27,9 +27,9 @@
     },
     {
       "type": "bitmap",
-      "file": "stormrise:gui/common/frame_r6.png",
+      "file": "stormrise:gui/kits/frame_storm.png",
       "ascent": 36,
-      "height": 149,
+      "height": 159,
       "chars": [
         "\ue000"
       ]

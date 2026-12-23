@@ -66,8 +66,8 @@
     {
       "type": "bitmap",
       "file": "stormwinter:gui/events_header.png",
-      "height": 88,
-      "ascent": 84,
+      "height": 141,
+      "ascent": 36,
       "chars": [
         "\ue007"
       ]

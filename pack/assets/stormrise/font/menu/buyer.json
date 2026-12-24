@@ -1,0 +1,209 @@
+{
+  "providers": [
+    {
+      "type": "space",
+      "advances": {
+        "\uf801": -1,
+        "\uf802": -2,
+        "\uf803": -4,
+        "\uf804": -8,
+        "\uf805": -16,
+        "\uf806": -32,
+        "\uf807": -64,
+        "\uf808": -128,
+        "\uf809": -256,
+        "\uf80a": -512,
+        "\uf820": 1,
+        "\uf821": 2,
+        "\uf822": 4,
+        "\uf823": 8,
+        "\uf824": 16,
+        "\uf825": 32,
+        "\uf826": 64,
+        "\uf827": 128,
+        "\uf828": 256,
+        "\uf829": 512
+      }
+    },
+    {
+      "type": "bitmap",
+      "file": "stormrise:gui/menu/skup/main.png",
+      "ascent": 36,
+      "height": 159,
+      "chars": [
+        "\ue000"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stormrise:gui/menu/skup/main_title.png",
+      "ascent": 17,
+      "height": 21,
+      "chars": [
+        "\ue001"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stormrise:gui/menu/skup/hot.png",
+      "ascent": 36,
+      "height": 123,
+      "chars": [
+        "\ue002"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stormrise:gui/menu/skup/hot_title.png",
+      "ascent": 17,
+      "height": 21,
+      "chars": [
+        "\ue003"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stormrise:gui/menu/skup/miner.png",
+      "ascent": 36,
+      "height": 123,
+      "chars": [
+        "\ue004"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stormrise:gui/menu/skup/miner_title.png",
+      "ascent": 17,
+      "height": 21,
+      "chars": [
+        "\ue005"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stormrise:gui/menu/skup/undead.png",
+      "ascent": 36,
+      "height": 123,
+      "chars": [
+        "\ue006"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stormrise:gui/menu/skup/undead_title.png",
+      "ascent": 17,
+      "height": 21,
+      "chars": [
+        "\ue007"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stormrise:gui/menu/skup/farmer.png",
+      "ascent": 36,
+      "height": 123,
+      "chars": [
+        "\ue008"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stormrise:gui/menu/skup/farmer_title.png",
+      "ascent": 17,
+      "height": 21,
+      "chars": [
+        "\ue009"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stormrise:gui/menu/skup/eat.png",
+      "ascent": 36,
+      "height": 123,
+      "chars": [
+        "\ue00a"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stormrise:gui/menu/skup/eat_title.png",
+      "ascent": 17,
+      "height": 21,
+      "chars": [
+        "\ue00b"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stormrise:gui/menu/skup/butcher.png",
+      "ascent": 36,
+      "height": 123,
+      "chars": [
+        "\ue00c"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stormrise:gui/menu/skup/butcher_title.png",
+      "ascent": 17,
+      "height": 21,
+      "chars": [
+        "\ue00d"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stormrise:gui/menu/skup/lumber.png",
+      "ascent": 36,
+      "height": 123,
+      "chars": [
+        "\ue00e"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stormrise:gui/menu/skup/lumber_title.png",
+      "ascent": 17,
+      "height": 21,
+      "chars": [
+        "\ue00f"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stormrise:gui/menu/skup/fisher.png",
+      "ascent": 36,
+      "height": 123,
+      "chars": [
+        "\ue010"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stormrise:gui/menu/skup/fisher_title.png",
+      "ascent": 17,
+      "height": 21,
+      "chars": [
+        "\ue011"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stormrise:gui/menu/skup/gems.png",
+      "ascent": 36,
+      "height": 123,
+      "chars": [
+        "\ue012"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "stormrise:gui/menu/skup/gems_title.png",
+      "ascent": 17,
+      "height": 21,
+      "chars": [
+        "\ue013"
+      ]
+    }
+  ]
+}

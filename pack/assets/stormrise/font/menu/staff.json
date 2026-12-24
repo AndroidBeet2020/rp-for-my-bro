@@ -1,0 +1,3080 @@
+{
+ "providers": [
+  {
+   "type": "space",
+   "advances": {
+    "\uf801": -1,
+    "\uf802": -2,
+    "\uf803": -4,
+    "\uf804": -8,
+    "\uf805": -16,
+    "\uf806": -32,
+    "\uf807": -64,
+    "\uf808": -128,
+    "\uf809": -256,
+    "\uf80a": -512,
+    "\uf820": 1,
+    "\uf821": 2,
+    "\uf822": 4,
+    "\uf823": 8,
+    "\uf824": 16,
+    "\uf825": 32,
+    "\uf826": 64,
+    "\uf827": 128,
+    "\uf828": 256,
+    "\uf829": 512
+   }
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/frame/storm_6.png",
+   "ascent": 36,
+   "height": 159,
+   "chars": [
+    "\ue000"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/list.png",
+   "ascent": -21,
+   "height": 56,
+   "chars": [
+    "\ue001"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/cards.png",
+   "ascent": -21,
+   "height": 74,
+   "chars": [
+    "\ue002"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/slot.png",
+   "ascent": -3,
+   "height": 20,
+   "chars": [
+    "\ue010"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/slot.png",
+   "ascent": -21,
+   "height": 20,
+   "chars": [
+    "\ue011"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/slot.png",
+   "ascent": -39,
+   "height": 20,
+   "chars": [
+    "\ue012"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/slot.png",
+   "ascent": -57,
+   "height": 20,
+   "chars": [
+    "\ue013"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/slot.png",
+   "ascent": -75,
+   "height": 20,
+   "chars": [
+    "\ue014"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/slot.png",
+   "ascent": -93,
+   "height": 20,
+   "chars": [
+    "\ue015"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/title_home.png",
+   "ascent": 17,
+   "height": 21,
+   "chars": [
+    "\ue020"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/title_control.png",
+   "ascent": 17,
+   "height": 21,
+   "chars": [
+    "\ue021"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/title_salary.png",
+   "ascent": 17,
+   "height": 21,
+   "chars": [
+    "\ue022"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/title_activity.png",
+   "ascent": 17,
+   "height": 21,
+   "chars": [
+    "\ue023"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/title_duties.png",
+   "ascent": 17,
+   "height": 21,
+   "chars": [
+    "\ue024"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/title_help.png",
+   "ascent": 17,
+   "height": 21,
+   "chars": [
+    "\ue025"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/title_contacts.png",
+   "ascent": 17,
+   "height": 21,
+   "chars": [
+    "\ue026"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/title_team.png",
+   "ascent": 17,
+   "height": 21,
+   "chars": [
+    "\ue027"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/title_member.png",
+   "ascent": 17,
+   "height": 21,
+   "chars": [
+    "\ue028"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/title_roles.png",
+   "ascent": 17,
+   "height": 21,
+   "chars": [
+    "\ue029"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/title_reports.png",
+   "ascent": 17,
+   "height": 21,
+   "chars": [
+    "\ue02a"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/title_report.png",
+   "ascent": 17,
+   "height": 21,
+   "chars": [
+    "\ue02b"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/title_payments.png",
+   "ascent": 17,
+   "height": 21,
+   "chars": [
+    "\ue02c"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/title_logs.png",
+   "ascent": 17,
+   "height": 21,
+   "chars": [
+    "\ue02d"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/title_confirm.png",
+   "ascent": 17,
+   "height": 21,
+   "chars": [
+    "\ue02e"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/title_tasks.png",
+   "ascent": 17,
+   "height": 21,
+   "chars": [
+    "\ue02f"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/title_vacation.png",
+   "ascent": 17,
+   "height": 21,
+   "chars": [
+    "\ue030"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/title_strikes.png",
+   "ascent": 17,
+   "height": 21,
+   "chars": [
+    "\ue031"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/tile-profile.png",
+   "ascent": -5,
+   "height": 34,
+   "chars": [
+    "\ue100"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/tile-profile.png",
+   "ascent": -23,
+   "height": 34,
+   "chars": [
+    "\ue101"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/tile-profile.png",
+   "ascent": -41,
+   "height": 34,
+   "chars": [
+    "\ue102"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/tile-profile.png",
+   "ascent": -59,
+   "height": 34,
+   "chars": [
+    "\ue103"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/tile-profile.png",
+   "ascent": -77,
+   "height": 34,
+   "chars": [
+    "\ue104"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/tile-salary.png",
+   "ascent": -5,
+   "height": 34,
+   "chars": [
+    "\ue106"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/tile-salary.png",
+   "ascent": -23,
+   "height": 34,
+   "chars": [
+    "\ue107"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/tile-salary.png",
+   "ascent": -41,
+   "height": 34,
+   "chars": [
+    "\ue108"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/tile-salary.png",
+   "ascent": -59,
+   "height": 34,
+   "chars": [
+    "\ue109"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/tile-salary.png",
+   "ascent": -77,
+   "height": 34,
+   "chars": [
+    "\ue10a"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/tile-activity.png",
+   "ascent": -5,
+   "height": 34,
+   "chars": [
+    "\ue10c"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/tile-activity.png",
+   "ascent": -23,
+   "height": 34,
+   "chars": [
+    "\ue10d"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/tile-activity.png",
+   "ascent": -41,
+   "height": 34,
+   "chars": [
+    "\ue10e"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/tile-activity.png",
+   "ascent": -59,
+   "height": 34,
+   "chars": [
+    "\ue10f"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/tile-activity.png",
+   "ascent": -77,
+   "height": 34,
+   "chars": [
+    "\ue110"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/tile-control.png",
+   "ascent": -5,
+   "height": 34,
+   "chars": [
+    "\ue112"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/tile-control.png",
+   "ascent": -23,
+   "height": 34,
+   "chars": [
+    "\ue113"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/tile-control.png",
+   "ascent": -41,
+   "height": 34,
+   "chars": [
+    "\ue114"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/tile-control.png",
+   "ascent": -59,
+   "height": 34,
+   "chars": [
+    "\ue115"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/tile-control.png",
+   "ascent": -77,
+   "height": 34,
+   "chars": [
+    "\ue116"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/tile-team.png",
+   "ascent": -5,
+   "height": 34,
+   "chars": [
+    "\ue118"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/tile-team.png",
+   "ascent": -23,
+   "height": 34,
+   "chars": [
+    "\ue119"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/tile-team.png",
+   "ascent": -41,
+   "height": 34,
+   "chars": [
+    "\ue11a"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/tile-team.png",
+   "ascent": -59,
+   "height": 34,
+   "chars": [
+    "\ue11b"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/tile-team.png",
+   "ascent": -77,
+   "height": 34,
+   "chars": [
+    "\ue11c"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/tile-logs.png",
+   "ascent": -5,
+   "height": 34,
+   "chars": [
+    "\ue11e"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/tile-logs.png",
+   "ascent": -23,
+   "height": 34,
+   "chars": [
+    "\ue11f"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/tile-logs.png",
+   "ascent": -41,
+   "height": 34,
+   "chars": [
+    "\ue120"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/tile-logs.png",
+   "ascent": -59,
+   "height": 34,
+   "chars": [
+    "\ue121"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/tile-logs.png",
+   "ascent": -77,
+   "height": 34,
+   "chars": [
+    "\ue122"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/chat.png",
+   "ascent": -5,
+   "height": 16,
+   "chars": [
+    "\ue124"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/chat.png",
+   "ascent": -23,
+   "height": 16,
+   "chars": [
+    "\ue125"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/chat.png",
+   "ascent": -41,
+   "height": 16,
+   "chars": [
+    "\ue126"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/chat.png",
+   "ascent": -59,
+   "height": 16,
+   "chars": [
+    "\ue127"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/chat.png",
+   "ascent": -77,
+   "height": 16,
+   "chars": [
+    "\ue128"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/chat.png",
+   "ascent": -95,
+   "height": 16,
+   "chars": [
+    "\ue129"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/vacation.png",
+   "ascent": -5,
+   "height": 16,
+   "chars": [
+    "\ue12a"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/vacation.png",
+   "ascent": -23,
+   "height": 16,
+   "chars": [
+    "\ue12b"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/vacation.png",
+   "ascent": -41,
+   "height": 16,
+   "chars": [
+    "\ue12c"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/vacation.png",
+   "ascent": -59,
+   "height": 16,
+   "chars": [
+    "\ue12d"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/vacation.png",
+   "ascent": -77,
+   "height": 16,
+   "chars": [
+    "\ue12e"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/vacation.png",
+   "ascent": -95,
+   "height": 16,
+   "chars": [
+    "\ue12f"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/my-strikes.png",
+   "ascent": -5,
+   "height": 16,
+   "chars": [
+    "\ue130"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/my-strikes.png",
+   "ascent": -23,
+   "height": 16,
+   "chars": [
+    "\ue131"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/my-strikes.png",
+   "ascent": -41,
+   "height": 16,
+   "chars": [
+    "\ue132"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/my-strikes.png",
+   "ascent": -59,
+   "height": 16,
+   "chars": [
+    "\ue133"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/my-strikes.png",
+   "ascent": -77,
+   "height": 16,
+   "chars": [
+    "\ue134"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/my-strikes.png",
+   "ascent": -95,
+   "height": 16,
+   "chars": [
+    "\ue135"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/duties.png",
+   "ascent": -5,
+   "height": 16,
+   "chars": [
+    "\ue136"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/duties.png",
+   "ascent": -23,
+   "height": 16,
+   "chars": [
+    "\ue137"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/duties.png",
+   "ascent": -41,
+   "height": 16,
+   "chars": [
+    "\ue138"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/duties.png",
+   "ascent": -59,
+   "height": 16,
+   "chars": [
+    "\ue139"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/duties.png",
+   "ascent": -77,
+   "height": 16,
+   "chars": [
+    "\ue13a"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/duties.png",
+   "ascent": -95,
+   "height": 16,
+   "chars": [
+    "\ue13b"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/help.png",
+   "ascent": -5,
+   "height": 16,
+   "chars": [
+    "\ue13c"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/help.png",
+   "ascent": -23,
+   "height": 16,
+   "chars": [
+    "\ue13d"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/help.png",
+   "ascent": -41,
+   "height": 16,
+   "chars": [
+    "\ue13e"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/help.png",
+   "ascent": -59,
+   "height": 16,
+   "chars": [
+    "\ue13f"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/help.png",
+   "ascent": -77,
+   "height": 16,
+   "chars": [
+    "\ue140"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/help.png",
+   "ascent": -95,
+   "height": 16,
+   "chars": [
+    "\ue141"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/contacts.png",
+   "ascent": -5,
+   "height": 16,
+   "chars": [
+    "\ue142"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/contacts.png",
+   "ascent": -23,
+   "height": 16,
+   "chars": [
+    "\ue143"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/contacts.png",
+   "ascent": -41,
+   "height": 16,
+   "chars": [
+    "\ue144"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/contacts.png",
+   "ascent": -59,
+   "height": 16,
+   "chars": [
+    "\ue145"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/contacts.png",
+   "ascent": -77,
+   "height": 16,
+   "chars": [
+    "\ue146"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/contacts.png",
+   "ascent": -95,
+   "height": 16,
+   "chars": [
+    "\ue147"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/control.png",
+   "ascent": -5,
+   "height": 16,
+   "chars": [
+    "\ue148"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/control.png",
+   "ascent": -23,
+   "height": 16,
+   "chars": [
+    "\ue149"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/control.png",
+   "ascent": -41,
+   "height": 16,
+   "chars": [
+    "\ue14a"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/control.png",
+   "ascent": -59,
+   "height": 16,
+   "chars": [
+    "\ue14b"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/control.png",
+   "ascent": -77,
+   "height": 16,
+   "chars": [
+    "\ue14c"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/control.png",
+   "ascent": -95,
+   "height": 16,
+   "chars": [
+    "\ue14d"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/team.png",
+   "ascent": -5,
+   "height": 16,
+   "chars": [
+    "\ue14e"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/team.png",
+   "ascent": -23,
+   "height": 16,
+   "chars": [
+    "\ue14f"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/team.png",
+   "ascent": -41,
+   "height": 16,
+   "chars": [
+    "\ue150"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/team.png",
+   "ascent": -59,
+   "height": 16,
+   "chars": [
+    "\ue151"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/team.png",
+   "ascent": -77,
+   "height": 16,
+   "chars": [
+    "\ue152"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/team.png",
+   "ascent": -95,
+   "height": 16,
+   "chars": [
+    "\ue153"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/review.png",
+   "ascent": -5,
+   "height": 16,
+   "chars": [
+    "\ue154"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/review.png",
+   "ascent": -23,
+   "height": 16,
+   "chars": [
+    "\ue155"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/review.png",
+   "ascent": -41,
+   "height": 16,
+   "chars": [
+    "\ue156"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/review.png",
+   "ascent": -59,
+   "height": 16,
+   "chars": [
+    "\ue157"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/review.png",
+   "ascent": -77,
+   "height": 16,
+   "chars": [
+    "\ue158"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/review.png",
+   "ascent": -95,
+   "height": 16,
+   "chars": [
+    "\ue159"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/logs.png",
+   "ascent": -5,
+   "height": 16,
+   "chars": [
+    "\ue15a"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/logs.png",
+   "ascent": -23,
+   "height": 16,
+   "chars": [
+    "\ue15b"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/logs.png",
+   "ascent": -41,
+   "height": 16,
+   "chars": [
+    "\ue15c"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/logs.png",
+   "ascent": -59,
+   "height": 16,
+   "chars": [
+    "\ue15d"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/logs.png",
+   "ascent": -77,
+   "height": 16,
+   "chars": [
+    "\ue15e"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/logs.png",
+   "ascent": -95,
+   "height": 16,
+   "chars": [
+    "\ue15f"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/payments.png",
+   "ascent": -5,
+   "height": 16,
+   "chars": [
+    "\ue160"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/payments.png",
+   "ascent": -23,
+   "height": 16,
+   "chars": [
+    "\ue161"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/payments.png",
+   "ascent": -41,
+   "height": 16,
+   "chars": [
+    "\ue162"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/payments.png",
+   "ascent": -59,
+   "height": 16,
+   "chars": [
+    "\ue163"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/payments.png",
+   "ascent": -77,
+   "height": 16,
+   "chars": [
+    "\ue164"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/payments.png",
+   "ascent": -95,
+   "height": 16,
+   "chars": [
+    "\ue165"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/my-reports.png",
+   "ascent": -5,
+   "height": 16,
+   "chars": [
+    "\ue166"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/my-reports.png",
+   "ascent": -23,
+   "height": 16,
+   "chars": [
+    "\ue167"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/my-reports.png",
+   "ascent": -41,
+   "height": 16,
+   "chars": [
+    "\ue168"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/my-reports.png",
+   "ascent": -59,
+   "height": 16,
+   "chars": [
+    "\ue169"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/my-reports.png",
+   "ascent": -77,
+   "height": 16,
+   "chars": [
+    "\ue16a"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/my-reports.png",
+   "ascent": -95,
+   "height": 16,
+   "chars": [
+    "\ue16b"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/back.png",
+   "ascent": -5,
+   "height": 16,
+   "chars": [
+    "\ue16c"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/back.png",
+   "ascent": -23,
+   "height": 16,
+   "chars": [
+    "\ue16d"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/back.png",
+   "ascent": -41,
+   "height": 16,
+   "chars": [
+    "\ue16e"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/back.png",
+   "ascent": -59,
+   "height": 16,
+   "chars": [
+    "\ue16f"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/back.png",
+   "ascent": -77,
+   "height": 16,
+   "chars": [
+    "\ue170"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/back.png",
+   "ascent": -95,
+   "height": 16,
+   "chars": [
+    "\ue171"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/previous.png",
+   "ascent": -5,
+   "height": 16,
+   "chars": [
+    "\ue172"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/previous.png",
+   "ascent": -23,
+   "height": 16,
+   "chars": [
+    "\ue173"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/previous.png",
+   "ascent": -41,
+   "height": 16,
+   "chars": [
+    "\ue174"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/previous.png",
+   "ascent": -59,
+   "height": 16,
+   "chars": [
+    "\ue175"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/previous.png",
+   "ascent": -77,
+   "height": 16,
+   "chars": [
+    "\ue176"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/previous.png",
+   "ascent": -95,
+   "height": 16,
+   "chars": [
+    "\ue177"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/next.png",
+   "ascent": -5,
+   "height": 16,
+   "chars": [
+    "\ue178"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/next.png",
+   "ascent": -23,
+   "height": 16,
+   "chars": [
+    "\ue179"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/next.png",
+   "ascent": -41,
+   "height": 16,
+   "chars": [
+    "\ue17a"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/next.png",
+   "ascent": -59,
+   "height": 16,
+   "chars": [
+    "\ue17b"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/next.png",
+   "ascent": -77,
+   "height": 16,
+   "chars": [
+    "\ue17c"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/next.png",
+   "ascent": -95,
+   "height": 16,
+   "chars": [
+    "\ue17d"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/prev-1.png",
+   "ascent": -5,
+   "height": 16,
+   "chars": [
+    "\ue17e"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/prev-1.png",
+   "ascent": -23,
+   "height": 16,
+   "chars": [
+    "\ue17f"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/prev-1.png",
+   "ascent": -41,
+   "height": 16,
+   "chars": [
+    "\ue180"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/prev-1.png",
+   "ascent": -59,
+   "height": 16,
+   "chars": [
+    "\ue181"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/prev-1.png",
+   "ascent": -77,
+   "height": 16,
+   "chars": [
+    "\ue182"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/prev-1.png",
+   "ascent": -95,
+   "height": 16,
+   "chars": [
+    "\ue183"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/next-1.png",
+   "ascent": -5,
+   "height": 16,
+   "chars": [
+    "\ue184"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/next-1.png",
+   "ascent": -23,
+   "height": 16,
+   "chars": [
+    "\ue185"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/next-1.png",
+   "ascent": -41,
+   "height": 16,
+   "chars": [
+    "\ue186"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/next-1.png",
+   "ascent": -59,
+   "height": 16,
+   "chars": [
+    "\ue187"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/next-1.png",
+   "ascent": -77,
+   "height": 16,
+   "chars": [
+    "\ue188"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/next-1.png",
+   "ascent": -95,
+   "height": 16,
+   "chars": [
+    "\ue189"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/refresh-1.png",
+   "ascent": -5,
+   "height": 16,
+   "chars": [
+    "\ue18a"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/refresh-1.png",
+   "ascent": -23,
+   "height": 16,
+   "chars": [
+    "\ue18b"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/refresh-1.png",
+   "ascent": -41,
+   "height": 16,
+   "chars": [
+    "\ue18c"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/refresh-1.png",
+   "ascent": -59,
+   "height": 16,
+   "chars": [
+    "\ue18d"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/refresh-1.png",
+   "ascent": -77,
+   "height": 16,
+   "chars": [
+    "\ue18e"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/refresh-1.png",
+   "ascent": -95,
+   "height": 16,
+   "chars": [
+    "\ue18f"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/filter.png",
+   "ascent": -5,
+   "height": 16,
+   "chars": [
+    "\ue190"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/filter.png",
+   "ascent": -23,
+   "height": 16,
+   "chars": [
+    "\ue191"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/filter.png",
+   "ascent": -41,
+   "height": 16,
+   "chars": [
+    "\ue192"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/filter.png",
+   "ascent": -59,
+   "height": 16,
+   "chars": [
+    "\ue193"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/filter.png",
+   "ascent": -77,
+   "height": 16,
+   "chars": [
+    "\ue194"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/filter.png",
+   "ascent": -95,
+   "height": 16,
+   "chars": [
+    "\ue195"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/search.png",
+   "ascent": -5,
+   "height": 16,
+   "chars": [
+    "\ue196"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/search.png",
+   "ascent": -23,
+   "height": 16,
+   "chars": [
+    "\ue197"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/search.png",
+   "ascent": -41,
+   "height": 16,
+   "chars": [
+    "\ue198"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/search.png",
+   "ascent": -59,
+   "height": 16,
+   "chars": [
+    "\ue199"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/search.png",
+   "ascent": -77,
+   "height": 16,
+   "chars": [
+    "\ue19a"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/search.png",
+   "ascent": -95,
+   "height": 16,
+   "chars": [
+    "\ue19b"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/sort.png",
+   "ascent": -5,
+   "height": 16,
+   "chars": [
+    "\ue19c"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/sort.png",
+   "ascent": -23,
+   "height": 16,
+   "chars": [
+    "\ue19d"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/sort.png",
+   "ascent": -41,
+   "height": 16,
+   "chars": [
+    "\ue19e"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/sort.png",
+   "ascent": -59,
+   "height": 16,
+   "chars": [
+    "\ue19f"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/sort.png",
+   "ascent": -77,
+   "height": 16,
+   "chars": [
+    "\ue1a0"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/sort.png",
+   "ascent": -95,
+   "height": 16,
+   "chars": [
+    "\ue1a1"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/assign.png",
+   "ascent": -5,
+   "height": 16,
+   "chars": [
+    "\ue1a2"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/assign.png",
+   "ascent": -23,
+   "height": 16,
+   "chars": [
+    "\ue1a3"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/assign.png",
+   "ascent": -41,
+   "height": 16,
+   "chars": [
+    "\ue1a4"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/assign.png",
+   "ascent": -59,
+   "height": 16,
+   "chars": [
+    "\ue1a5"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/assign.png",
+   "ascent": -77,
+   "height": 16,
+   "chars": [
+    "\ue1a6"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/assign.png",
+   "ascent": -95,
+   "height": 16,
+   "chars": [
+    "\ue1a7"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/refresh.png",
+   "ascent": -5,
+   "height": 16,
+   "chars": [
+    "\ue1a8"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/refresh.png",
+   "ascent": -23,
+   "height": 16,
+   "chars": [
+    "\ue1a9"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/refresh.png",
+   "ascent": -41,
+   "height": 16,
+   "chars": [
+    "\ue1aa"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/refresh.png",
+   "ascent": -59,
+   "height": 16,
+   "chars": [
+    "\ue1ab"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/refresh.png",
+   "ascent": -77,
+   "height": 16,
+   "chars": [
+    "\ue1ac"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/refresh.png",
+   "ascent": -95,
+   "height": 16,
+   "chars": [
+    "\ue1ad"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/summary.png",
+   "ascent": -5,
+   "height": 16,
+   "chars": [
+    "\ue1ae"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/summary.png",
+   "ascent": -23,
+   "height": 16,
+   "chars": [
+    "\ue1af"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/summary.png",
+   "ascent": -41,
+   "height": 16,
+   "chars": [
+    "\ue1b0"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/summary.png",
+   "ascent": -59,
+   "height": 16,
+   "chars": [
+    "\ue1b1"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/summary.png",
+   "ascent": -77,
+   "height": 16,
+   "chars": [
+    "\ue1b2"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/summary.png",
+   "ascent": -95,
+   "height": 16,
+   "chars": [
+    "\ue1b3"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/tasks.png",
+   "ascent": -5,
+   "height": 16,
+   "chars": [
+    "\ue1b4"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/tasks.png",
+   "ascent": -23,
+   "height": 16,
+   "chars": [
+    "\ue1b5"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/tasks.png",
+   "ascent": -41,
+   "height": 16,
+   "chars": [
+    "\ue1b6"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/tasks.png",
+   "ascent": -59,
+   "height": 16,
+   "chars": [
+    "\ue1b7"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/tasks.png",
+   "ascent": -77,
+   "height": 16,
+   "chars": [
+    "\ue1b8"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/tasks.png",
+   "ascent": -95,
+   "height": 16,
+   "chars": [
+    "\ue1b9"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/cabinet.png",
+   "ascent": -5,
+   "height": 16,
+   "chars": [
+    "\ue1ba"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/cabinet.png",
+   "ascent": -23,
+   "height": 16,
+   "chars": [
+    "\ue1bb"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/cabinet.png",
+   "ascent": -41,
+   "height": 16,
+   "chars": [
+    "\ue1bc"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/cabinet.png",
+   "ascent": -59,
+   "height": 16,
+   "chars": [
+    "\ue1bd"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/cabinet.png",
+   "ascent": -77,
+   "height": 16,
+   "chars": [
+    "\ue1be"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/cabinet.png",
+   "ascent": -95,
+   "height": 16,
+   "chars": [
+    "\ue1bf"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/card.png",
+   "ascent": -5,
+   "height": 16,
+   "chars": [
+    "\ue1c0"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/card.png",
+   "ascent": -23,
+   "height": 16,
+   "chars": [
+    "\ue1c1"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/card.png",
+   "ascent": -41,
+   "height": 16,
+   "chars": [
+    "\ue1c2"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/card.png",
+   "ascent": -59,
+   "height": 16,
+   "chars": [
+    "\ue1c3"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/card.png",
+   "ascent": -77,
+   "height": 16,
+   "chars": [
+    "\ue1c4"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/card.png",
+   "ascent": -95,
+   "height": 16,
+   "chars": [
+    "\ue1c5"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/claim.png",
+   "ascent": -5,
+   "height": 16,
+   "chars": [
+    "\ue1c6"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/claim.png",
+   "ascent": -23,
+   "height": 16,
+   "chars": [
+    "\ue1c7"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/claim.png",
+   "ascent": -41,
+   "height": 16,
+   "chars": [
+    "\ue1c8"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/claim.png",
+   "ascent": -59,
+   "height": 16,
+   "chars": [
+    "\ue1c9"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/claim.png",
+   "ascent": -77,
+   "height": 16,
+   "chars": [
+    "\ue1ca"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/claim.png",
+   "ascent": -95,
+   "height": 16,
+   "chars": [
+    "\ue1cb"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/history.png",
+   "ascent": -5,
+   "height": 16,
+   "chars": [
+    "\ue1cc"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/history.png",
+   "ascent": -23,
+   "height": 16,
+   "chars": [
+    "\ue1cd"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/history.png",
+   "ascent": -41,
+   "height": 16,
+   "chars": [
+    "\ue1ce"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/history.png",
+   "ascent": -59,
+   "height": 16,
+   "chars": [
+    "\ue1cf"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/history.png",
+   "ascent": -77,
+   "height": 16,
+   "chars": [
+    "\ue1d0"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/history.png",
+   "ascent": -95,
+   "height": 16,
+   "chars": [
+    "\ue1d1"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/activity.png",
+   "ascent": -5,
+   "height": 16,
+   "chars": [
+    "\ue1d2"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/activity.png",
+   "ascent": -23,
+   "height": 16,
+   "chars": [
+    "\ue1d3"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/activity.png",
+   "ascent": -41,
+   "height": 16,
+   "chars": [
+    "\ue1d4"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/activity.png",
+   "ascent": -59,
+   "height": 16,
+   "chars": [
+    "\ue1d5"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/activity.png",
+   "ascent": -77,
+   "height": 16,
+   "chars": [
+    "\ue1d6"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/activity.png",
+   "ascent": -95,
+   "height": 16,
+   "chars": [
+    "\ue1d7"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/salary.png",
+   "ascent": -5,
+   "height": 16,
+   "chars": [
+    "\ue1d8"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/salary.png",
+   "ascent": -23,
+   "height": 16,
+   "chars": [
+    "\ue1d9"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/salary.png",
+   "ascent": -41,
+   "height": 16,
+   "chars": [
+    "\ue1da"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/salary.png",
+   "ascent": -59,
+   "height": 16,
+   "chars": [
+    "\ue1db"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/salary.png",
+   "ascent": -77,
+   "height": 16,
+   "chars": [
+    "\ue1dc"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/salary.png",
+   "ascent": -95,
+   "height": 16,
+   "chars": [
+    "\ue1dd"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/reports.png",
+   "ascent": -5,
+   "height": 16,
+   "chars": [
+    "\ue1de"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/reports.png",
+   "ascent": -23,
+   "height": 16,
+   "chars": [
+    "\ue1df"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/reports.png",
+   "ascent": -41,
+   "height": 16,
+   "chars": [
+    "\ue1e0"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/reports.png",
+   "ascent": -59,
+   "height": 16,
+   "chars": [
+    "\ue1e1"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/reports.png",
+   "ascent": -77,
+   "height": 16,
+   "chars": [
+    "\ue1e2"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/reports.png",
+   "ascent": -95,
+   "height": 16,
+   "chars": [
+    "\ue1e3"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/strikes.png",
+   "ascent": -5,
+   "height": 16,
+   "chars": [
+    "\ue1e4"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/strikes.png",
+   "ascent": -23,
+   "height": 16,
+   "chars": [
+    "\ue1e5"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/strikes.png",
+   "ascent": -41,
+   "height": 16,
+   "chars": [
+    "\ue1e6"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/strikes.png",
+   "ascent": -59,
+   "height": 16,
+   "chars": [
+    "\ue1e7"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/strikes.png",
+   "ascent": -77,
+   "height": 16,
+   "chars": [
+    "\ue1e8"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/strikes.png",
+   "ascent": -95,
+   "height": 16,
+   "chars": [
+    "\ue1e9"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/role.png",
+   "ascent": -5,
+   "height": 16,
+   "chars": [
+    "\ue1ea"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/role.png",
+   "ascent": -23,
+   "height": 16,
+   "chars": [
+    "\ue1eb"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/role.png",
+   "ascent": -41,
+   "height": 16,
+   "chars": [
+    "\ue1ec"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/role.png",
+   "ascent": -59,
+   "height": 16,
+   "chars": [
+    "\ue1ed"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/role.png",
+   "ascent": -77,
+   "height": 16,
+   "chars": [
+    "\ue1ee"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/role.png",
+   "ascent": -95,
+   "height": 16,
+   "chars": [
+    "\ue1ef"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/fire.png",
+   "ascent": -5,
+   "height": 16,
+   "chars": [
+    "\ue1f0"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/fire.png",
+   "ascent": -23,
+   "height": 16,
+   "chars": [
+    "\ue1f1"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/fire.png",
+   "ascent": -41,
+   "height": 16,
+   "chars": [
+    "\ue1f2"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/fire.png",
+   "ascent": -59,
+   "height": 16,
+   "chars": [
+    "\ue1f3"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/fire.png",
+   "ascent": -77,
+   "height": 16,
+   "chars": [
+    "\ue1f4"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/fire.png",
+   "ascent": -95,
+   "height": 16,
+   "chars": [
+    "\ue1f5"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/approve.png",
+   "ascent": -5,
+   "height": 16,
+   "chars": [
+    "\ue1f6"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/approve.png",
+   "ascent": -23,
+   "height": 16,
+   "chars": [
+    "\ue1f7"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/approve.png",
+   "ascent": -41,
+   "height": 16,
+   "chars": [
+    "\ue1f8"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/approve.png",
+   "ascent": -59,
+   "height": 16,
+   "chars": [
+    "\ue1f9"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/approve.png",
+   "ascent": -77,
+   "height": 16,
+   "chars": [
+    "\ue1fa"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/approve.png",
+   "ascent": -95,
+   "height": 16,
+   "chars": [
+    "\ue1fb"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/extend.png",
+   "ascent": -5,
+   "height": 16,
+   "chars": [
+    "\ue1fc"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/extend.png",
+   "ascent": -23,
+   "height": 16,
+   "chars": [
+    "\ue1fd"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/extend.png",
+   "ascent": -41,
+   "height": 16,
+   "chars": [
+    "\ue1fe"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/extend.png",
+   "ascent": -59,
+   "height": 16,
+   "chars": [
+    "\ue1ff"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/extend.png",
+   "ascent": -77,
+   "height": 16,
+   "chars": [
+    "\ue200"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/extend.png",
+   "ascent": -95,
+   "height": 16,
+   "chars": [
+    "\ue201"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/yes.png",
+   "ascent": -5,
+   "height": 16,
+   "chars": [
+    "\ue202"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/yes.png",
+   "ascent": -23,
+   "height": 16,
+   "chars": [
+    "\ue203"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/yes.png",
+   "ascent": -41,
+   "height": 16,
+   "chars": [
+    "\ue204"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/yes.png",
+   "ascent": -59,
+   "height": 16,
+   "chars": [
+    "\ue205"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/yes.png",
+   "ascent": -77,
+   "height": 16,
+   "chars": [
+    "\ue206"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/yes.png",
+   "ascent": -95,
+   "height": 16,
+   "chars": [
+    "\ue207"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/no.png",
+   "ascent": -5,
+   "height": 16,
+   "chars": [
+    "\ue208"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/no.png",
+   "ascent": -23,
+   "height": 16,
+   "chars": [
+    "\ue209"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/no.png",
+   "ascent": -41,
+   "height": 16,
+   "chars": [
+    "\ue20a"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/no.png",
+   "ascent": -59,
+   "height": 16,
+   "chars": [
+    "\ue20b"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/no.png",
+   "ascent": -77,
+   "height": 16,
+   "chars": [
+    "\ue20c"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/no.png",
+   "ascent": -95,
+   "height": 16,
+   "chars": [
+    "\ue20d"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/submit.png",
+   "ascent": -5,
+   "height": 16,
+   "chars": [
+    "\ue20e"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/submit.png",
+   "ascent": -23,
+   "height": 16,
+   "chars": [
+    "\ue20f"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/submit.png",
+   "ascent": -41,
+   "height": 16,
+   "chars": [
+    "\ue210"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/submit.png",
+   "ascent": -59,
+   "height": 16,
+   "chars": [
+    "\ue211"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/submit.png",
+   "ascent": -77,
+   "height": 16,
+   "chars": [
+    "\ue212"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/submit.png",
+   "ascent": -95,
+   "height": 16,
+   "chars": [
+    "\ue213"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/days-3.png",
+   "ascent": -5,
+   "height": 16,
+   "chars": [
+    "\ue214"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/days-3.png",
+   "ascent": -23,
+   "height": 16,
+   "chars": [
+    "\ue215"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/days-3.png",
+   "ascent": -41,
+   "height": 16,
+   "chars": [
+    "\ue216"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/days-3.png",
+   "ascent": -59,
+   "height": 16,
+   "chars": [
+    "\ue217"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/days-3.png",
+   "ascent": -77,
+   "height": 16,
+   "chars": [
+    "\ue218"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/days-3.png",
+   "ascent": -95,
+   "height": 16,
+   "chars": [
+    "\ue219"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/days-7.png",
+   "ascent": -5,
+   "height": 16,
+   "chars": [
+    "\ue21a"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/days-7.png",
+   "ascent": -23,
+   "height": 16,
+   "chars": [
+    "\ue21b"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/days-7.png",
+   "ascent": -41,
+   "height": 16,
+   "chars": [
+    "\ue21c"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/days-7.png",
+   "ascent": -59,
+   "height": 16,
+   "chars": [
+    "\ue21d"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/days-7.png",
+   "ascent": -77,
+   "height": 16,
+   "chars": [
+    "\ue21e"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/days-7.png",
+   "ascent": -95,
+   "height": 16,
+   "chars": [
+    "\ue21f"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/days-14.png",
+   "ascent": -5,
+   "height": 16,
+   "chars": [
+    "\ue220"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/days-14.png",
+   "ascent": -23,
+   "height": 16,
+   "chars": [
+    "\ue221"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/days-14.png",
+   "ascent": -41,
+   "height": 16,
+   "chars": [
+    "\ue222"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/days-14.png",
+   "ascent": -59,
+   "height": 16,
+   "chars": [
+    "\ue223"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/days-14.png",
+   "ascent": -77,
+   "height": 16,
+   "chars": [
+    "\ue224"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/days-14.png",
+   "ascent": -95,
+   "height": 16,
+   "chars": [
+    "\ue225"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/days.png",
+   "ascent": -5,
+   "height": 16,
+   "chars": [
+    "\ue226"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/days.png",
+   "ascent": -23,
+   "height": 16,
+   "chars": [
+    "\ue227"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/days.png",
+   "ascent": -41,
+   "height": 16,
+   "chars": [
+    "\ue228"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/days.png",
+   "ascent": -59,
+   "height": 16,
+   "chars": [
+    "\ue229"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/days.png",
+   "ascent": -77,
+   "height": 16,
+   "chars": [
+    "\ue22a"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/days.png",
+   "ascent": -95,
+   "height": 16,
+   "chars": [
+    "\ue22b"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/cancel.png",
+   "ascent": -5,
+   "height": 16,
+   "chars": [
+    "\ue22c"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/cancel.png",
+   "ascent": -23,
+   "height": 16,
+   "chars": [
+    "\ue22d"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/cancel.png",
+   "ascent": -41,
+   "height": 16,
+   "chars": [
+    "\ue22e"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/cancel.png",
+   "ascent": -59,
+   "height": 16,
+   "chars": [
+    "\ue22f"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/cancel.png",
+   "ascent": -77,
+   "height": 16,
+   "chars": [
+    "\ue230"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/cancel.png",
+   "ascent": -95,
+   "height": 16,
+   "chars": [
+    "\ue231"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/keep.png",
+   "ascent": -5,
+   "height": 16,
+   "chars": [
+    "\ue232"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/keep.png",
+   "ascent": -23,
+   "height": 16,
+   "chars": [
+    "\ue233"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/keep.png",
+   "ascent": -41,
+   "height": 16,
+   "chars": [
+    "\ue234"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/keep.png",
+   "ascent": -59,
+   "height": 16,
+   "chars": [
+    "\ue235"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/keep.png",
+   "ascent": -77,
+   "height": 16,
+   "chars": [
+    "\ue236"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/keep.png",
+   "ascent": -95,
+   "height": 16,
+   "chars": [
+    "\ue237"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/strike.png",
+   "ascent": -5,
+   "height": 16,
+   "chars": [
+    "\ue238"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/strike.png",
+   "ascent": -23,
+   "height": 16,
+   "chars": [
+    "\ue239"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/strike.png",
+   "ascent": -41,
+   "height": 16,
+   "chars": [
+    "\ue23a"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/strike.png",
+   "ascent": -59,
+   "height": 16,
+   "chars": [
+    "\ue23b"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/strike.png",
+   "ascent": -77,
+   "height": 16,
+   "chars": [
+    "\ue23c"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/staff/strike.png",
+   "ascent": -95,
+   "height": 16,
+   "chars": [
+    "\ue23d"
+   ]
+  }
+ ]
+}

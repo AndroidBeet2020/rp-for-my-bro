@@ -1,0 +1,236 @@
+{
+ "providers": [
+  {
+   "type": "space",
+   "advances": {
+    "\uf801": -1,
+    "\uf802": -2,
+    "\uf803": -4,
+    "\uf804": -8,
+    "\uf805": -16,
+    "\uf806": -32,
+    "\uf807": -64,
+    "\uf808": -128,
+    "\uf809": -256,
+    "\uf80a": -512,
+    "\uf820": 1,
+    "\uf821": 2,
+    "\uf822": 4,
+    "\uf823": 8,
+    "\uf824": 16,
+    "\uf825": 32,
+    "\uf826": 64,
+    "\uf827": 128,
+    "\uf828": 256,
+    "\uf829": 512
+   }
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/frame/storm_5.png",
+   "ascent": 36,
+   "height": 141,
+   "chars": [
+    "\ue000"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/frame/storm_6.png",
+   "ascent": 36,
+   "height": 159,
+   "chars": [
+    "\ue001"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/stash/loot.png",
+   "ascent": -3,
+   "height": 110,
+   "chars": [
+    "\ue002"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/stash/slot.png",
+   "ascent": -75,
+   "height": 20,
+   "chars": [
+    "\ue003"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/stash/title_shop.png",
+   "ascent": 17,
+   "height": 21,
+   "chars": [
+    "\ue010"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/stash/title_loot.png",
+   "ascent": 17,
+   "height": 21,
+   "chars": [
+    "\ue011"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/stash/title_resources.png",
+   "ascent": 17,
+   "height": 21,
+   "chars": [
+    "\ue012"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/stash/title_tools.png",
+   "ascent": 17,
+   "height": 21,
+   "chars": [
+    "\ue013"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/stash/title_armor.png",
+   "ascent": 17,
+   "height": 21,
+   "chars": [
+    "\ue014"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/stash/title_weapon.png",
+   "ascent": 17,
+   "height": 21,
+   "chars": [
+    "\ue015"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/stash/title_orbs.png",
+   "ascent": 17,
+   "height": 21,
+   "chars": [
+    "\ue016"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/stash/resources.png",
+   "ascent": -5,
+   "height": 34,
+   "chars": [
+    "\ue020"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/stash/resources.png",
+   "ascent": -41,
+   "height": 34,
+   "chars": [
+    "\ue021"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/stash/tools.png",
+   "ascent": -5,
+   "height": 34,
+   "chars": [
+    "\ue022"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/stash/tools.png",
+   "ascent": -41,
+   "height": 34,
+   "chars": [
+    "\ue023"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/stash/armor.png",
+   "ascent": -5,
+   "height": 34,
+   "chars": [
+    "\ue024"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/stash/armor.png",
+   "ascent": -41,
+   "height": 34,
+   "chars": [
+    "\ue025"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/stash/weapon.png",
+   "ascent": -5,
+   "height": 34,
+   "chars": [
+    "\ue026"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/stash/weapon.png",
+   "ascent": -41,
+   "height": 34,
+   "chars": [
+    "\ue027"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/stash/orbs.png",
+   "ascent": -5,
+   "height": 34,
+   "chars": [
+    "\ue028"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/stash/orbs.png",
+   "ascent": -41,
+   "height": 34,
+   "chars": [
+    "\ue029"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/stash/other.png",
+   "ascent": -5,
+   "height": 34,
+   "chars": [
+    "\ue02a"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "stormrise:gui/menu/stash/other.png",
+   "ascent": -41,
+   "height": 34,
+   "chars": [
+    "\ue02b"
+   ]
+  }
+ ]
+}

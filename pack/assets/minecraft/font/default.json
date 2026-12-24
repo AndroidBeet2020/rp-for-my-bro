@@ -10,6 +10,8 @@
     {"type": "bitmap", "file": "stormrise:gui/menu/plugins/ench_catalog_title.png", "ascent": 17, "height": 21, "chars": ["\ue957"]},
     {"type": "bitmap", "file": "stormrise:gui/menu/plugins/ench_list.png", "ascent": 36, "height": 159, "chars": ["\ue958"]},
     {"type": "bitmap", "file": "stormrise:gui/menu/plugins/ench_list_title.png", "ascent": 17, "height": 21, "chars": ["\ue959"]},
+    {"type": "bitmap", "file": "stormrise:gui/menu/plugins/casino.png", "ascent": 36, "height": 141, "chars": ["\ue95a"]},
+    {"type": "bitmap", "file": "stormrise:gui/menu/plugins/casino_title.png", "ascent": 17, "height": 21, "chars": ["\ue95b"]},
     {"type": "space", "advances": {"\ue025": 8000, "\ue026": 8000}},
     {"type": "bitmap", "file": "stormrise:gui/menu/buyer/main.png", "ascent": 36, "height": 141, "chars": ["\ue940"]},
     {"type": "bitmap", "file": "stormrise:gui/menu/buyer/main_title.png", "ascent": 17, "height": 21, "chars": ["\ue941"]},

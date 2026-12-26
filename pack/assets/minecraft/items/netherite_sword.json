@@ -1,0 +1,1 @@
+{"model":{"type":"range_dispatch","property":"custom_model_data","entries":[{"threshold":1,"model":{"type":"model","model":"z:_/8f24c6f57ac196"}},{"threshold":2,"model":{"type":"model","model":"z:_/6a5c7cbcad51a9"}},{"threshold":3,"model":{"type":"model","model":"z:_/7b00dece528cfa"}}],"fallback":{"type":"model","model":"item/netherite_sword"}}}

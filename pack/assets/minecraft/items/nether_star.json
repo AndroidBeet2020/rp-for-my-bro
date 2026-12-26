@@ -1,0 +1,1 @@
+{"model":{"type":"range_dispatch","property":"custom_model_data","index":0,"fallback":{"type":"minecraft:model","model":"minecraft:item/nether_star"},"entries":[{"threshold":1,"model":{"type":"model","model":"z:_/3478c003e35e7d"}}]},"oversized_in_gui":true}

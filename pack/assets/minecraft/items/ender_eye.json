@@ -1,0 +1,1 @@
+{"model":{"type":"range_dispatch","property":"custom_model_data","index":0,"fallback":{"type":"minecraft:model","model":"minecraft:item/ender_eye"},"entries":[{"threshold":1,"model":{"type":"model","model":"z:_/eb98e19cdc2f5b"}}]},"oversized_in_gui":true}

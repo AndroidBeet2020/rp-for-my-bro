@@ -1,0 +1,1 @@
+{"model":{"type":"range_dispatch","property":"custom_model_data","entries":[{"threshold":1,"model":{"type":"model","model":"z:_/e71efdab492f95"}},{"threshold":2,"model":{"type":"model","model":"z:_/f88c5e4b1f0ac9"}},{"threshold":3,"model":{"type":"model","model":"z:_/89faeb5fecb13e"}}],"fallback":{"type":"model","model":"item/netherite_pickaxe"}}}

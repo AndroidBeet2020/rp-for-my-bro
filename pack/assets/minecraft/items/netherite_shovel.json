@@ -1,0 +1,1 @@
+{"model":{"type":"range_dispatch","property":"custom_model_data","entries":[{"threshold":1,"model":{"type":"model","model":"z:_/2bd83b416b0d8a"}}],"fallback":{"type":"model","model":"item/netherite_shovel"}}}

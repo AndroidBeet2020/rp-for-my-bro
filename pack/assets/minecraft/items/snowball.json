@@ -1,0 +1,1 @@
+{"model":{"type":"minecraft:range_dispatch","property":"minecraft:custom_model_data","index":0,"fallback":{"type":"minecraft:model","model":"minecraft:item/snowball"},"entries":[{"threshold":1,"model":{"type":"minecraft:model","model":"z:_/3e59765b4217a5"}},{"threshold":2,"model":{"type":"minecraft:model","model":"minecraft:item/snowball"}}]}}

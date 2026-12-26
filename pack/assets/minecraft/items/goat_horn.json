@@ -1,0 +1,1 @@
+{"model":{"type":"range_dispatch","property":"custom_model_data","index":0,"fallback":{"type":"minecraft:model","model":"minecraft:item/goat_horn"},"entries":[{"threshold":1,"model":{"type":"model","model":"z:_/2d578a2645c47e"}}]},"oversized_in_gui":true}

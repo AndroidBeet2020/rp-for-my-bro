@@ -1,0 +1,1 @@
+{"model":{"type":"range_dispatch","property":"custom_model_data","entries":[{"threshold":1,"model":{"type":"model","model":"z:_/4a1a6605b6a8de"}},{"threshold":2,"model":{"type":"model","model":"z:_/3bb6726cf2126f"}}],"fallback":{"type":"model","model":"block/jigsaw"}}}

@@ -1,0 +1,1 @@
+{"model":{"type":"minecraft:range_dispatch","property":"minecraft:custom_model_data","index":0,"fallback":{"type":"minecraft:model","model":"minecraft:item/stick"},"entries":[{"threshold":1,"model":{"type":"minecraft:model","model":"z:_/85d86c1e6dfaf7"}},{"threshold":2,"model":{"type":"minecraft:model","model":"minecraft:item/stick"}}]}}

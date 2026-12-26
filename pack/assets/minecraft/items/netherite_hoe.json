@@ -1,0 +1,1 @@
+{"model":{"type":"range_dispatch","property":"custom_model_data","entries":[{"threshold":1,"model":{"type":"model","model":"z:_/a67a4195b5e2cd"}}],"fallback":{"type":"model","model":"item/netherite_hoe"}}}

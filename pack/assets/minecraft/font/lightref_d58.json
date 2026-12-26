@@ -1,0 +1,1 @@
+{"providers":[{"type":"bitmap","file":"funtime:menu/lightref/lightref_digits.png","ascent":-45,"height":12,"chars":["0123456789/"]},{"type":"bitmap","file":"funtime:menu/lightref/lightref_check.png","ascent":-45,"height":12,"chars":["v"]},{"type":"space","advances":{" ":2}}]}

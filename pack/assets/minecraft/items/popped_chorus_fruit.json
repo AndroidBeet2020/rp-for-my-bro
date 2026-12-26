@@ -1,0 +1,1 @@
+{"model":{"type":"range_dispatch","property":"custom_model_data","index":0,"fallback":{"type":"minecraft:model","model":"minecraft:item/popped_chorus_fruit"},"entries":[{"threshold":1,"model":{"type":"model","model":"z:_/bb8503f0a22ba9"}}]},"oversized_in_gui":true}

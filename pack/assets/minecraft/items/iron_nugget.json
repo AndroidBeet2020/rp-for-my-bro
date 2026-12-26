@@ -1,0 +1,1 @@
+{"model":{"type":"minecraft:range_dispatch","property":"minecraft:custom_model_data","index":0,"fallback":{"type":"minecraft:model","model":"minecraft:item/iron_nugget"},"entries":[{"threshold":1,"model":{"type":"minecraft:model","model":"z:_/289cc5fb95bf91"}},{"threshold":2,"model":{"type":"minecraft:model","model":"minecraft:item/iron_nugget"}}]}}

@@ -1,0 +1,1 @@
+{"hand_animation_on_swap":false,"model":{"type":"minecraft:select","property":"minecraft:display_context","cases":[{"when":"gui","model":{"type":"minecraft:model","model":"z:_/2830e319d7445e"}}],"fallback":{"type":"minecraft:model","model":"z:_/ceefb57d91c914","tints":[{"type":"minecraft:firework","default":16747036}]}}}

@@ -1,0 +1,1 @@
+{"ambientocclusion":false,"textures":{"2":"stormft:item/35b25b3b0ff194c9","particle":"stormft:item/35b25b3b0ff194c9"},"elements":[{"from":[6.85,6.85,7.978],"to":[9.15,9.15,8.022],"faces":{"north":{"uv":[5.0,10.0,10.0,15.0],"texture":"#2"},"south":{"uv":[10.0,10.0,5.0,15.0],"texture":"#2"}},"rotation":{"origin":[8,8,8],"axis":"x","angle":0}}]}
